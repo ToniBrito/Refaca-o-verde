@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useTranslation, Trans } from 'react-i18next';
 import { 
   X, 
   Leaf, 
@@ -21,6 +22,7 @@ import {
 import authorImg from '../assets/author.jpg';
 
 export default function InfoModal({ activeModal, onClose }) {
+  const { t } = useTranslation();
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   if (!activeModal) return null;
@@ -29,87 +31,8 @@ export default function InfoModal({ activeModal, onClose }) {
     setOpenFaqIndex(openFaqIndex === index ? -1 : index);
   };
 
-  const faqs = [
-    {
-      q: 'O que é a plataforma Refaça o Verde?',
-      a: 'É uma plataforma interativa de inteligência ambiental e conscientização ecológica focada no território brasileiro. Ela consolida dados geográficos de biomas, monitoramento de queimadas e desmatamento (INPE), condições meteorológicas em tempo real (Open-Meteo) e guias práticos de espécies nativas recomendadas para restauração florestal em cada estado.'
-    },
-    {
-      q: 'De onde vêm os dados exibidos no mapa?',
-      a: 'Os dados meteorológicos (temperatura, umidade, vento e precipitação) são obtidos via Open-Meteo em tempo real. As informações territoriais e demográficas são estruturadas a partir de bases públicas do IBGE. Os alertas e taxas de desmatamento e queimadas baseiam-se em estimativas consolidadas pelo INPE (PRODES/DETER/BDQueimadas).'
-    },
-    {
-      q: 'Como posso saber quais árvores plantar na minha cidade/estado?',
-      a: 'Ao selecionar seu estado no Mapa do Brasil, você terá acesso à aba "🌱 Espécies Recomendadas". Lá você encontra espécies nativas ideais para o bioma local (ex: Mogno, Pau-Brasil, Carnaúba, Araucária, Ipê), seus nomes científicos, tempo de crescimento e benefícios ecológicos.'
-    },
-    {
-      q: 'O que são os Núcleos de Desertificação destacados no mapa?',
-      a: 'São áreas com processo crítico e severo de degradação da terra e perda da vegetação nativa no Semiárido brasileiro (regiões como Gilbués/PI, Irauçuba/CE, Seridó/RN-PB e Cabrobó/PE). Essas áreas exigem atenção prioritária em manejo sustentável, retenção hídrica e espécies resistentes como Caatinga nativa.'
-    },
-    {
-      q: 'Como denunciar desmatamento ou queimada ilegal?',
-      a: 'Você pode registrar denúncias anônimas através do Linha Verde do IBAMA (telefone 0800 061 8080) ou pelo sistema Fala.BR do Governo Federal. Para focos de incêndio ativos, acione imediatamente o Corpo de Bombeiros (193).'
-    }
-  ];
-
-  const organizations = [
-    {
-      name: 'IBAMA - Instituto Brasileiro do Meio Ambiente',
-      category: 'Órgão Federal / Fiscalização',
-      desc: 'Executa a política nacional de meio ambiente, licenciamento ambiental, controle de qualidade e fiscalização contra o desmatamento ilegal.',
-      link: 'https://www.gov.br/ibama/pt-br',
-      tag: 'Federal'
-    },
-    {
-      name: 'ICMBio - Instituto Chico Mendes',
-      category: 'Unidades de Conservação',
-      desc: 'Responsável por propor, implantar, gerir, proteger e monitorar as Unidades de Conservação federais e a biodiversidade brasileira.',
-      link: 'https://www.gov.br/icmbio/pt-br',
-      tag: 'Federal'
-    },
-    {
-      name: 'INPE - Instituto Nacional de Pesquisas Espaciais',
-      category: 'Monitoramento & Satélites',
-      desc: 'Desenvolve os sistemas PRODES, DETER e TerraBrasilis, que monitoram em tempo real o desmatamento e queimadas na Amazônia e Cerrado.',
-      link: 'https://terrabrasilis.dpi.inpe.br/',
-      tag: 'Pesquisa'
-    },
-    {
-      name: 'Serviço Florestal Brasileiro (SFB)',
-      category: 'Gestão Florestal & CAR',
-      desc: 'Órgão responsável pela gestão das Florestas Públicas federais e pelo Cadastro Ambiental Rural (CAR).',
-      link: 'https://www.gov.br/florestal/pt-br',
-      tag: 'Federal'
-    },
-    {
-      name: 'SOS Mata Atlântica',
-      category: 'ONG & Restauração',
-      desc: 'Atua na preservação e recuperação do bioma mais ameaçado do país, com projetos de restauração florestal e plantio de mudas.',
-      link: 'https://www.sosma.org.br/',
-      tag: 'ONG / Sociedade'
-    },
-    {
-      name: 'Instituto Terra',
-      category: 'ONG & Reflorestamento',
-      desc: 'Iniciativa fundada por Sebastião Salgado no Vale do Rio Doce, referência global em regeneração de ecossistemas da Mata Atlântica.',
-      link: 'https://institutoterra.org/',
-      tag: 'ONG / Sociedade'
-    },
-    {
-      name: 'Pacto pela Restauração da Mata Atlântica',
-      category: 'Rede de Articulação',
-      desc: 'Coalizão com mais de 300 instituições que busca recuperar 15 milhões de hectares até 2050.',
-      link: 'https://www.pactomataatlantica.org.br/',
-      tag: 'Aliança'
-    },
-    {
-      name: 'Iniciativa 20x20',
-      category: 'Cooperação Internacional',
-      desc: 'Esforço liderado por países da América Latina e Caribe para proteger e restaurar mais de 50 milhões de hectares de terras degradadas.',
-      link: 'https://initiative20x20.org/',
-      tag: 'Internacional'
-    }
-  ];
+  const faqs = t('modal.faq.items', { returnObjects: true });
+  const organizations = t('modal.orgs.items', { returnObjects: true });
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -122,18 +45,18 @@ export default function InfoModal({ activeModal, onClose }) {
             {activeModal === 'faq' && <HelpCircle className="modal-icon text-emerald" size={24} />}
             <div>
               <h2 className="modal-title">
-                {activeModal === 'about' && 'Sobre o Refaça o Verde'}
-                {activeModal === 'orgs' && 'Órgãos e Entidades de Reflorestamento'}
-                {activeModal === 'faq' && 'Perguntas e Dúvidas Frequentes'}
+                {activeModal === 'about' && t('modal.titles.about')}
+                {activeModal === 'orgs' && t('modal.titles.orgs')}
+                {activeModal === 'faq' && t('modal.titles.faq')}
               </h2>
               <p className="modal-subtitle">
-                {activeModal === 'about' && 'Conheça o propósito, missão e responsabilidade técnica da nossa iniciativa'}
-                {activeModal === 'orgs' && 'Instituições oficiais, ONGs e projetos de proteção ambiental no Brasil'}
-                {activeModal === 'faq' && 'Tudo o que você precisa saber sobre o mapa, biomas e preservação'}
+                {activeModal === 'about' && t('modal.subtitles.about')}
+                {activeModal === 'orgs' && t('modal.subtitles.orgs')}
+                {activeModal === 'faq' && t('modal.subtitles.faq')}
               </p>
             </div>
           </div>
-          <button className="modal-close-btn" onClick={onClose} aria-label="Fechar modal">
+          <button className="modal-close-btn" onClick={onClose} aria-label={t('modal.closeAria')}>
             <X size={20} />
           </button>
         </div>
@@ -148,20 +71,20 @@ export default function InfoModal({ activeModal, onClose }) {
                 <div className="author-photo-wrapper">
                   <img 
                     src={authorImg} 
-                    alt="Responsável Técnico do Site" 
+                    alt={t('modal.about.authorAlt')} 
                     className="author-avatar-img"
                   />
-                  <div className="author-verified-badge" title="Responsável Técnico">
+                  <div className="author-verified-badge" title={t('modal.about.authorBadgeTitle')}>
                     <UserCheck size={14} />
                   </div>
                 </div>
                 <div className="author-details">
                   <div className="author-header-tag">
                     <GraduationCap size={15} className="text-emerald" />
-                    <span>Responsável Técnico do Site</span>
+                    <span>{t('modal.about.authorRole')}</span>
                   </div>
                   <p className="author-bio-text">
-                    Com o objetivo de juntar suas formações de <strong>Engenharia Ambiental</strong> e <strong>Análise e Desenvolvimento de Sistemas</strong> em um único projeto, o site <strong>"Refaça o Verde"</strong> desenvolvido por Antonio Brito traz um assunto de extrema importância no que diz respeito às pautas ambientais, e também organiza de maneira técnica os componentes e lógica para trazer ao usuário as informações relacionadas à conservação e regeneração de ecossistemas da melhor maneira possível.
+                    <Trans i18nKey="modal.about.authorBio" components={{ strong: <strong /> }} />
                   </p>
                 </div>
               </div>
@@ -171,9 +94,9 @@ export default function InfoModal({ activeModal, onClose }) {
                   <Leaf size={30} />
                 </div>
                 <div>
-                  <h3 className="hero-title">Nossa Missão: Conectar Dados à Regeneração Ecológica</h3>
+                  <h3 className="hero-title">{t('modal.about.missionTitle')}</h3>
                   <p className="hero-text">
-                    O <strong>Refaça o Verde</strong> transforma dados de satélites, meteorologia em tempo real e bases ecológicas em informação clara, acessível e acionável para qualquer cidadão, estudante, produtor rural ou pesquisador brasileiro.
+                    <Trans i18nKey="modal.about.missionText" components={{ strong: <strong /> }} />
                   </p>
                 </div>
               </div>
@@ -182,33 +105,33 @@ export default function InfoModal({ activeModal, onClose }) {
                 <div className="about-pillar-card">
                   <div className="pillar-header">
                     <Globe2 className="text-emerald" size={20} />
-                    <h4>Visão Territorial Integrada</h4>
+                    <h4>{t('modal.about.pillars.territorial.title')}</h4>
                   </div>
-                  <p>Apresentamos os 27 estados e seus 6 grandes biomas, demonstrando a riqueza e as particularidades de cada ecossistema nacional.</p>
+                  <p>{t('modal.about.pillars.territorial.desc')}</p>
                 </div>
 
                 <div className="about-pillar-card">
                   <div className="pillar-header">
                     <Flame className="text-orange" size={20} />
-                    <h4>Combate à Degradação</h4>
+                    <h4>{t('modal.about.pillars.degradation.title')}</h4>
                   </div>
-                  <p>Mapeamos os núcleos críticos de desertificação e os índices de desmatamento para dar visibilidade às áreas que mais precisam de socorro.</p>
+                  <p>{t('modal.about.pillars.degradation.desc')}</p>
                 </div>
 
                 <div className="about-pillar-card">
                   <div className="pillar-header">
                     <TreePine className="text-emerald" size={20} />
-                    <h4>Guia de Espécies Nativas</h4>
+                    <h4>{t('modal.about.pillars.species.title')}</h4>
                   </div>
-                  <p>Incentivamos o plantio inteligente recomendando árvores adaptadas a cada região, evitando monoculturas e espécies invasoras.</p>
+                  <p>{t('modal.about.pillars.species.desc')}</p>
                 </div>
 
                 <div className="about-pillar-card">
                   <div className="pillar-header">
                     <HeartHandshake className="text-blue" size={20} />
-                    <h4>Acesso Aberto & Cidadania</h4>
+                    <h4>{t('modal.about.pillars.openAccess.title')}</h4>
                   </div>
-                  <p>Uma plataforma 100% livre e aberta, desenhada para apoiar a educação ambiental e políticas públicas de conservação da natureza.</p>
+                  <p>{t('modal.about.pillars.openAccess.desc')}</p>
                 </div>
               </div>
             </div>
@@ -219,20 +142,18 @@ export default function InfoModal({ activeModal, onClose }) {
             <div className="modal-orgs-content">
               <div className="orgs-alert-box">
                 <ShieldCheck size={22} className="text-emerald" />
-                <p>
-                  Conheça os principais órgãos governamentais e instituições do terceiro setor que lideram a fiscalização, restauração florestal e pesquisa ambiental no Brasil.
-                </p>
+                <p>{t('modal.orgs.intro')}</p>
               </div>
 
               <div className="orgs-grid">
                 {organizations.map((org, idx) => (
                   <div key={idx} className="org-card">
                     <div className="org-card-top">
-                      <span className={`org-badge ${org.tag === 'Federal' ? 'badge-federal' : org.tag === 'ONG / Sociedade' ? 'badge-ong' : 'badge-network'}`}>
+                      <span className={`org-badge ${org.tag === 'Federal' ? 'badge-federal' : (org.tag === 'ONG / Sociedade' || org.tag === 'NGO / Society') ? 'badge-ong' : 'badge-network'}`}>
                         {org.tag}
                       </span>
-                      <a href={org.link} target="_blank" rel="noopener noreferrer" className="org-link-btn" title="Acessar site oficial">
-                        <span>Acessar</span>
+                      <a href={org.link} target="_blank" rel="noopener noreferrer" className="org-link-btn" title={t('modal.orgs.accessTitle')}>
+                        <span>{t('modal.orgs.access')}</span>
                         <ExternalLink size={14} />
                       </a>
                     </div>
@@ -250,7 +171,7 @@ export default function InfoModal({ activeModal, onClose }) {
             <div className="modal-faq-content">
               <div className="faq-intro">
                 <BookOpen size={20} className="text-emerald" />
-                <span>Confira respostas para as principais dúvidas sobre o mapa e a preservação florestal:</span>
+                <span>{t('modal.faq.intro')}</span>
               </div>
 
               <div className="faq-accordion-list">
@@ -277,9 +198,9 @@ export default function InfoModal({ activeModal, onClose }) {
 
         {/* Modal Footer */}
         <div className="modal-footer">
-          <span className="modal-footer-note">🌿 Refaça o Verde — Pela conservação e regeneração dos ecossistemas brasileiros</span>
+          <span className="modal-footer-note">{t('modal.footerNote')}</span>
           <button className="btn-close-modal" onClick={onClose}>
-            Fechar
+            {t('modal.close')}
           </button>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { BRAZIL_MAP_PATHS } from '../data/brazilMapPaths';
 import { 
   ZoomIn, 
@@ -20,6 +21,7 @@ export default function BrazilMap({
   viewMode = 'biome', // 'biome' | 'deforestation' | 'desertification' | 'reforestation'
   onChangeViewMode
 }) {
+  const { t } = useTranslation();
   const [zoomLevel, setZoomLevel] = useState(1);
   const [panOffset, setPanOffset] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
@@ -99,32 +101,32 @@ export default function BrazilMap({
       {/* Controles de Modo de Visualização do Mapa */}
       <div className="map-viewmode-bar">
         <span className="viewmode-title">
-          <Layers size={15} /> Modo do Mapa:
+          <Layers size={15} /> {t('map.viewModeTitle')}
         </span>
         <div className="viewmode-buttons">
           <button 
             className={`viewmode-btn ${viewMode === 'biome' ? 'active' : ''}`}
             onClick={() => onChangeViewMode('biome')}
           >
-            <TreePine size={15} /> Biomas Predominantes
+            <TreePine size={15} /> {t('map.modes.biome')}
           </button>
           <button 
             className={`viewmode-btn ${viewMode === 'desertification' ? 'active' : ''}`}
             onClick={() => onChangeViewMode('desertification')}
           >
-            <Flame size={15} /> Grau de Desertificação
+            <Flame size={15} /> {t('map.modes.desertification')}
           </button>
           <button 
             className={`viewmode-btn ${viewMode === 'deforestation' ? 'active' : ''}`}
             onClick={() => onChangeViewMode('deforestation')}
           >
-            <AlertTriangle size={15} /> Alerta de Desmatamento
+            <AlertTriangle size={15} /> {t('map.modes.deforestation')}
           </button>
           <button 
             className={`viewmode-btn ${viewMode === 'reforestation' ? 'active' : ''}`}
             onClick={() => onChangeViewMode('reforestation')}
           >
-            <Sparkles size={15} /> Reflorestamento
+            <Sparkles size={15} /> {t('map.modes.reforestation')}
           </button>
         </div>
       </div>
@@ -219,13 +221,13 @@ export default function BrazilMap({
 
         {/* Controles de Zoom Flutuantes */}
         <div className="map-zoom-controls">
-          <button onClick={handleZoomIn} title="Aumentar Zoom" className="zoom-btn">
+          <button onClick={handleZoomIn} title={t('map.zoom.in')} className="zoom-btn">
             <ZoomIn size={18} />
           </button>
-          <button onClick={handleZoomOut} title="Diminuir Zoom" className="zoom-btn">
+          <button onClick={handleZoomOut} title={t('map.zoom.out')} className="zoom-btn">
             <ZoomOut size={18} />
           </button>
-          <button onClick={handleResetZoom} title="Resetar Visualização" className="zoom-btn">
+          <button onClick={handleResetZoom} title={t('map.zoom.reset')} className="zoom-btn">
             <RotateCcw size={16} />
           </button>
         </div>
@@ -233,47 +235,47 @@ export default function BrazilMap({
         {/* Legenda Dinâmica no Canto Inferior Esquerdo */}
         <div className="map-legend-card">
           <h5 className="legend-title">
-            {viewMode === 'biome' && 'Legenda de Biomas'}
-            {viewMode === 'desertification' && 'Risco de Desertificação'}
-            {viewMode === 'deforestation' && 'Taxa de Desmatamento'}
-            {viewMode === 'reforestation' && 'Urgência de Reflorestamento'}
+            {viewMode === 'biome' && t('map.legend.biome')}
+            {viewMode === 'desertification' && t('map.legend.desertification')}
+            {viewMode === 'deforestation' && t('map.legend.deforestation')}
+            {viewMode === 'reforestation' && t('map.legend.reforestation')}
           </h5>
 
           <div className="legend-items">
             {viewMode === 'biome' && (
               <>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> Amazônia</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#eab308' }}></span> Cerrado</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#059669' }}></span> Mata Atlântica</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#f97316' }}></span> Caatinga</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#84cc16' }}></span> Pampa</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#06b6d4' }}></span> Pantanal</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> {t('map.legend.biomes.amazon')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#eab308' }}></span> {t('map.legend.biomes.cerrado')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#059669' }}></span> {t('map.legend.biomes.atlanticForest')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#f97316' }}></span> {t('map.legend.biomes.caatinga')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#84cc16' }}></span> {t('map.legend.biomes.pampa')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#06b6d4' }}></span> {t('map.legend.biomes.pantanal')}</div>
               </>
             )}
 
             {viewMode === 'desertification' && (
               <>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#dc2626' }}></span> Crítico (&gt;80%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#ea580c' }}></span> Alto (60-79%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#f59e0b' }}></span> Moderado (40-59%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> Baixo (&lt;40%)</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#dc2626' }}></span> {t('map.legend.desertificationLevels.critical')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#ea580c' }}></span> {t('map.legend.desertificationLevels.high')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#f59e0b' }}></span> {t('map.legend.desertificationLevels.moderate')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> {t('map.legend.desertificationLevels.low')}</div>
               </>
             )}
 
             {viewMode === 'deforestation' && (
               <>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#b91c1c' }}></span> Crítico (&gt;85%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#ef4444' }}></span> Alto (65-84%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#f59e0b' }}></span> Moderado (45-64%)</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> Baixo (&lt;45%)</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#b91c1c' }}></span> {t('map.legend.deforestationLevels.critical')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#ef4444' }}></span> {t('map.legend.deforestationLevels.high')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#f59e0b' }}></span> {t('map.legend.deforestationLevels.moderate')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> {t('map.legend.deforestationLevels.low')}</div>
               </>
             )}
 
             {viewMode === 'reforestation' && (
               <>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#047857' }}></span> Urgente</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> Alta</div>
-                <div className="legend-item"><span className="legend-box" style={{ background: '#34d399' }}></span> Média</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#047857' }}></span> {t('map.legend.reforestationLevels.urgent')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#10b981' }}></span> {t('map.legend.reforestationLevels.high')}</div>
+                <div className="legend-item"><span className="legend-box" style={{ background: '#34d399' }}></span> {t('map.legend.reforestationLevels.medium')}</div>
               </>
             )}
           </div>
