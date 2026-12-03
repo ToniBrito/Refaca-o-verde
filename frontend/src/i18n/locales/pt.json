@@ -1,0 +1,276 @@
+{
+  "header": {
+    "brandName": "Refaça o Verde",
+    "brandBadge": "Brasil",
+    "tagline": "Monitoramento Ecológico, Clima & Restauração Florestal por Estado",
+    "nav": {
+      "about": "Quem Somos",
+      "orgs": "Órgãos & Entidades",
+      "faq": "Dúvidas Frequentes"
+    }
+  },
+  "app": {
+    "apiStatus": {
+      "loading": "Carregando dados das APIs ambientais...",
+      "connected": "FastAPI Conectado: Consumindo dados ao vivo do INPE, IBGE e Open-Meteo",
+      "disconnected": "Aguardando conexão com o servidor backend FastAPI (http://127.0.0.1:8000)...",
+      "live": "AO VIVO"
+    },
+    "regionFilter": {
+      "label": "Filtrar por Região:",
+      "all": "Todos",
+      "north": "Norte",
+      "northeast": "Nordeste",
+      "centerWest": "Centro-Oeste",
+      "southeast": "Sudeste",
+      "south": "Sul"
+    },
+    "search": {
+      "placeholder": "Buscar estado, bioma ou sigla (ex: Bahia, Amazônia, SP)...",
+      "moreStates": "+{{count}} estados"
+    },
+    "mapHeader": {
+      "stateInFocus": "Estado em Foco: {{name}} ({{code}})",
+      "hoverPrompt": "Passe o mouse sobre o mapa",
+      "tip": "💡 Dica: Passe o mouse para ver o resumo e clique para fixar os dados detalhados"
+    },
+    "overview": {
+      "biomes": {
+        "title": "6 Biomas Continentais",
+        "desc": "Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal"
+      },
+      "desertification": {
+        "title": "Núcleos de Desertificação",
+        "desc": "Semiárido nordestino (Irauçuba, Seridó, Gilbués e Cabrobó)"
+      },
+      "deforestation": {
+        "title": "Monitoramento INPE",
+        "desc": "Taxas relativas de corte, queimadas e alertas ao vivo"
+      }
+    }
+  },
+  "map": {
+    "viewModeTitle": "Modo do Mapa:",
+    "modes": {
+      "biome": "Biomas Predominantes",
+      "desertification": "Grau de Desertificação",
+      "deforestation": "Alerta de Desmatamento",
+      "reforestation": "Reflorestamento"
+    },
+    "zoom": {
+      "in": "Aumentar Zoom",
+      "out": "Diminuir Zoom",
+      "reset": "Resetar Visualização"
+    },
+    "legend": {
+      "biome": "Legenda de Biomas",
+      "desertification": "Risco de Desertificação",
+      "deforestation": "Taxa de Desmatamento",
+      "reforestation": "Urgência de Reflorestamento",
+      "biomes": {
+        "amazon": "Amazônia",
+        "cerrado": "Cerrado",
+        "atlanticForest": "Mata Atlântica",
+        "caatinga": "Caatinga",
+        "pampa": "Pampa",
+        "pantanal": "Pantanal"
+      },
+      "desertificationLevels": {
+        "critical": "Crítico (>80%)",
+        "high": "Alto (60-79%)",
+        "moderate": "Moderado (40-59%)",
+        "low": "Baixo (<40%)"
+      },
+      "deforestationLevels": {
+        "critical": "Crítico (>85%)",
+        "high": "Alto (65-84%)",
+        "moderate": "Moderado (45-64%)",
+        "low": "Baixo (<45%)"
+      },
+      "reforestationLevels": {
+        "urgent": "Urgente",
+        "high": "Alta",
+        "medium": "Média"
+      }
+    }
+  },
+  "tooltip": {
+    "primaryBiome": "Bioma Predominante:",
+    "climate": "Clima:",
+    "desertification": "Desertificação:",
+    "deforestation": "Desmatamento:",
+    "recommendedTree": "Árvore recomendada:",
+    "clickHint": "Clique para ver todos os dados e espécies"
+  },
+  "details": {
+    "empty": {
+      "title": "Selecione um Estado",
+      "description": "Passe o mouse ou clique sobre qualquer estado no mapa para explorar dados detalhados de clima, biomas, desertificação, desmatamento e espécies recomendadas para reflorestamento.",
+      "guideTitle": "Dica de Navegação",
+      "guideText": "Você pode alternar os modos de visualização no mapa no topo para comparar os indicadores nacionais."
+    },
+    "subtitle": "{{capital}} • Região {{region}} • {{area}} km²",
+    "closePanel": "Fechar painel",
+    "biomesTitle": "Biomas Presentes",
+    "climate": {
+      "title": "Clima & Meteorologia",
+      "liveTag": "Open-Meteo Ao Vivo",
+      "liveCapital": "Condições Atuais na Capital ({{capital}}):",
+      "temp": "Temp:",
+      "humidity": "Umidade:",
+      "rain": "Chuva:",
+      "wind": "Vento:",
+      "avgTemp": "Temp. Média Histórica",
+      "annualRainfall": "Precipitação Anual",
+      "drySeason": "Estação Seca / Estiagem"
+    },
+    "desertification": {
+      "title": "Desertificação",
+      "mainFactors": "Principais fatores:"
+    },
+    "deforestation": {
+      "title": "Desmatamento (INPE)",
+      "activeFires": "🔥 Focos Ativos (24h):",
+      "trend": "Tendência:",
+      "alert": "Alerta:"
+    },
+    "reforestation": {
+      "title": "Plantas Recomendadas para Reflorestamento",
+      "priority": "Prioridade:",
+      "intro": "Espécies nativas selecionadas para recuperação da biodiversidade, restauração de mananciais e conservação do solo:",
+      "ecologicalBenefit": "Benefício Ecológico:",
+      "growth": "Crescimento:",
+      "idealSoil": "Solo Ideal:",
+      "guidelinesTitle": "Diretrizes de Recuperação para o Estado"
+    }
+  },
+  "modal": {
+    "closeAria": "Fechar modal",
+    "close": "Fechar",
+    "footerNote": "🌿 Refaça o Verde — Pela conservação e regeneração dos ecossistemas brasileiros",
+    "titles": {
+      "about": "Sobre o Refaça o Verde",
+      "orgs": "Órgãos e Entidades de Reflorestamento",
+      "faq": "Perguntas e Dúvidas Frequentes"
+    },
+    "subtitles": {
+      "about": "Conheça o propósito, missão e responsabilidade técnica da nossa iniciativa",
+      "orgs": "Instituições oficiais, ONGs e projetos de proteção ambiental no Brasil",
+      "faq": "Tudo o que você precisa saber sobre o mapa, biomas e preservação"
+    },
+    "about": {
+      "authorAlt": "Responsável Técnico do Site",
+      "authorBadgeTitle": "Responsável Técnico",
+      "authorRole": "Responsável Técnico do Site",
+      "authorBio": "Com o objetivo de juntar suas formações de <strong>Engenharia Ambiental</strong> e <strong>Análise e Desenvolvimento de Sistemas</strong> em um único projeto, o site <strong>\"Refaça o Verde\"</strong> desenvolvido por Antonio Brito traz um assunto de extrema importância no que diz respeito às pautas ambientais, e também organiza de maneira técnica os componentes e lógica para trazer ao usuário as informações relacionadas à conservação e regeneração de ecossistemas da melhor maneira possível.",
+      "missionTitle": "Nossa Missão: Conectar Dados à Regeneração Ecológica",
+      "missionText": "O <strong>Refaça o Verde</strong> transforma dados de satélites, meteorologia em tempo real e bases ecológicas em informação clara, acessível e acionável para qualquer cidadão, estudante, produtor rural ou pesquisador brasileiro.",
+      "pillars": {
+        "territorial": {
+          "title": "Visão Territorial Integrada",
+          "desc": "Apresentamos os 27 estados e seus 6 grandes biomas, demonstrando a riqueza e as particularidades de cada ecossistema nacional."
+        },
+        "degradation": {
+          "title": "Combate à Degradação",
+          "desc": "Mapeamos os núcleos críticos de desertificação e os índices de desmatamento para dar visibilidade às áreas que mais precisam de socorro."
+        },
+        "species": {
+          "title": "Guia de Espécies Nativas",
+          "desc": "Incentivamos o plantio inteligente recomendando árvores adaptadas a cada região, evitando monoculturas e espécies invasoras."
+        },
+        "openAccess": {
+          "title": "Acesso Aberto & Cidadania",
+          "desc": "Uma plataforma 100% livre e aberta, desenhada para apoiar a educação ambiental e políticas públicas de conservação da natureza."
+        }
+      }
+    },
+    "orgs": {
+      "intro": "Conheça os principais órgãos governamentais e instituições do terceiro setor que lideram a fiscalização, restauração florestal e pesquisa ambiental no Brasil.",
+      "accessTitle": "Acessar site oficial",
+      "access": "Acessar",
+      "items": [
+        {
+          "name": "IBAMA - Instituto Brasileiro do Meio Ambiente",
+          "category": "Órgão Federal / Fiscalização",
+          "desc": "Executa a política nacional de meio ambiente, licenciamento ambiental, controle de qualidade e fiscalização contra o desmatamento ilegal.",
+          "link": "https://www.gov.br/ibama/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "ICMBio - Instituto Chico Mendes",
+          "category": "Unidades de Conservação",
+          "desc": "Responsável por propor, implantar, gerir, proteger e monitorar as Unidades de Conservação federais e a biodiversidade brasileira.",
+          "link": "https://www.gov.br/icmbio/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "INPE - Instituto Nacional de Pesquisas Espaciais",
+          "category": "Monitoramento & Satélites",
+          "desc": "Desenvolve os sistemas PRODES, DETER e TerraBrasilis, que monitoram em tempo real o desmatamento e queimadas na Amazônia e Cerrado.",
+          "link": "https://terrabrasilis.dpi.inpe.br/",
+          "tag": "Pesquisa"
+        },
+        {
+          "name": "Serviço Florestal Brasileiro (SFB)",
+          "category": "Gestão Florestal & CAR",
+          "desc": "Órgão responsável pela gestão das Florestas Públicas federais e pelo Cadastro Ambiental Rural (CAR).",
+          "link": "https://www.gov.br/florestal/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "SOS Mata Atlântica",
+          "category": "ONG & Restauração",
+          "desc": "Atua na preservação e recuperação do bioma mais ameaçado do país, com projetos de restauração florestal e plantio de mudas.",
+          "link": "https://www.sosma.org.br/",
+          "tag": "ONG / Sociedade"
+        },
+        {
+          "name": "Instituto Terra",
+          "category": "ONG & Reflorestamento",
+          "desc": "Iniciativa fundada por Sebastião Salgado no Vale do Rio Doce, referência global em regeneração de ecossistemas da Mata Atlântica.",
+          "link": "https://institutoterra.org/",
+          "tag": "ONG / Sociedade"
+        },
+        {
+          "name": "Pacto pela Restauração da Mata Atlântica",
+          "category": "Rede de Articulação",
+          "desc": "Coalizão com mais de 300 instituições que busca recuperar 15 milhões de hectares até 2050.",
+          "link": "https://www.pactomataatlantica.org.br/",
+          "tag": "Aliança"
+        },
+        {
+          "name": "Iniciativa 20x20",
+          "category": "Cooperação Internacional",
+          "desc": "Esforço liderado por países da América Latina e Caribe para proteger e restaurar mais de 50 milhões de hectares de terras degradadas.",
+          "link": "https://initiative20x20.org/",
+          "tag": "Internacional"
+        }
+      ]
+    },
+    "faq": {
+      "intro": "Confira respostas para as principais dúvidas sobre o mapa e a preservação florestal:",
+      "items": [
+        {
+          "q": "O que é a plataforma Refaça o Verde?",
+          "a": "É uma plataforma interativa de inteligência ambiental e conscientização ecológica focada no território brasileiro. Ela consolida dados geográficos de biomas, monitoramento de queimadas e desmatamento (INPE), condições meteorológicas em tempo real (Open-Meteo) e guias práticos de espécies nativas recomendadas para restauração florestal em cada estado."
+        },
+        {
+          "q": "De onde vêm os dados exibidos no mapa?",
+          "a": "Os dados meteorológicos (temperatura, umidade, vento e precipitação) são obtidos via Open-Meteo em tempo real. As informações territoriais e demográficas são estruturadas a partir de bases públicas do IBGE. Os alertas e taxas de desmatamento e queimadas baseiam-se em estimativas consolidadas pelo INPE (PRODES/DETER/BDQueimadas)."
+        },
+        {
+          "q": "Como posso saber quais árvores plantar na minha cidade/estado?",
+          "a": "Ao selecionar seu estado no Mapa do Brasil, você terá acesso à aba \"🌱 Espécies Recomendadas\". Lá você encontra espécies nativas ideais para o bioma local (ex: Mogno, Pau-Brasil, Carnaúba, Araucária, Ipê), seus nomes científicos, tempo de crescimento e benefícios ecológicos."
+        },
+        {
+          "q": "O que são os Núcleos de Desertificação destacados no mapa?",
+          "a": "São áreas com processo crítico e severo de degradação da terra e perda da vegetação nativa no Semiárido brasileiro (regiões como Gilbués/PI, Irauçuba/CE, Seridó/RN-PB e Cabrobó/PE). Essas áreas exigem atenção prioritária em manejo sustentável, retenção hídrica e espécies resistentes como Caatinga nativa."
+        },
+        {
+          "q": "Como denunciar desmatamento ou queimada ilegal?",
+          "a": "Você pode registrar denúncias anônimas através do Linha Verde do IBAMA (telefone 0800 061 8080) ou pelo sistema Fala.BR do Governo Federal. Para focos de incêndio ativos, acione imediatamente o Corpo de Bombeiros (193)."
+        }
+      ]
+    }
+  }
+}

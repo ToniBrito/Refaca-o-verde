@@ -1,0 +1,276 @@
+{
+  "header": {
+    "brandName": "Refaça o Verde",
+    "brandBadge": "Brazil",
+    "tagline": "Ecological Monitoring, Climate & Forest Restoration by State",
+    "nav": {
+      "about": "About Us",
+      "orgs": "Agencies & Entities",
+      "faq": "FAQ"
+    }
+  },
+  "app": {
+    "apiStatus": {
+      "loading": "Loading data from environmental APIs...",
+      "connected": "FastAPI Connected: Consuming live data from INPE, IBGE, and Open-Meteo",
+      "disconnected": "Waiting for connection to FastAPI backend server (http://127.0.0.1:8000)...",
+      "live": "LIVE"
+    },
+    "regionFilter": {
+      "label": "Filter by Region:",
+      "all": "All",
+      "north": "North",
+      "northeast": "Northeast",
+      "centerWest": "Center-West",
+      "southeast": "Southeast",
+      "south": "South"
+    },
+    "search": {
+      "placeholder": "Search state, biome, or code (e.g. Bahia, Amazon, SP)...",
+      "moreStates": "+{{count}} states"
+    },
+    "mapHeader": {
+      "stateInFocus": "State in Focus: {{name}} ({{code}})",
+      "hoverPrompt": "Hover over the map",
+      "tip": "💡 Tip: Hover to view summary and click to pin detailed data"
+    },
+    "overview": {
+      "biomes": {
+        "title": "6 Continental Biomes",
+        "desc": "Amazon, Cerrado, Atlantic Forest, Caatinga, Pampa, and Pantanal"
+      },
+      "desertification": {
+        "title": "Desertification Nuclei",
+        "desc": "Northeastern Semi-arid (Irauçuba, Seridó, Gilbués, and Cabrobó)"
+      },
+      "deforestation": {
+        "title": "INPE Monitoring",
+        "desc": "Relative logging rates, wildfires, and live alerts"
+      }
+    }
+  },
+  "map": {
+    "viewModeTitle": "Map Mode:",
+    "modes": {
+      "biome": "Predominant Biomes",
+      "desertification": "Desertification Level",
+      "deforestation": "Deforestation Alert",
+      "reforestation": "Reforestation"
+    },
+    "zoom": {
+      "in": "Zoom In",
+      "out": "Zoom Out",
+      "reset": "Reset View"
+    },
+    "legend": {
+      "biome": "Biomes Legend",
+      "desertification": "Desertification Risk",
+      "deforestation": "Deforestation Rate",
+      "reforestation": "Reforestation Urgency",
+      "biomes": {
+        "amazon": "Amazon",
+        "cerrado": "Cerrado",
+        "atlanticForest": "Atlantic Forest",
+        "caatinga": "Caatinga",
+        "pampa": "Pampa",
+        "pantanal": "Pantanal"
+      },
+      "desertificationLevels": {
+        "critical": "Critical (>80%)",
+        "high": "High (60-79%)",
+        "moderate": "Moderate (40-59%)",
+        "low": "Low (<40%)"
+      },
+      "deforestationLevels": {
+        "critical": "Critical (>85%)",
+        "high": "High (65-84%)",
+        "moderate": "Moderate (45-64%)",
+        "low": "Low (<45%)"
+      },
+      "reforestationLevels": {
+        "urgent": "Urgent",
+        "high": "High",
+        "medium": "Medium"
+      }
+    }
+  },
+  "tooltip": {
+    "primaryBiome": "Predominant Biome:",
+    "climate": "Climate:",
+    "desertification": "Desertification:",
+    "deforestation": "Deforestation:",
+    "recommendedTree": "Recommended tree:",
+    "clickHint": "Click to view all data and species"
+  },
+  "details": {
+    "empty": {
+      "title": "Select a State",
+      "description": "Hover or click on any state on the map to explore detailed data on climate, biomes, desertification, deforestation, and recommended species for reforestation.",
+      "guideTitle": "Navigation Tip",
+      "guideText": "You can switch map view modes at the top to compare national indicators."
+    },
+    "subtitle": "{{capital}} • {{region}} Region • {{area}} km²",
+    "closePanel": "Close panel",
+    "biomesTitle": "Present Biomes",
+    "climate": {
+      "title": "Climate & Meteorology",
+      "liveTag": "Open-Meteo Live",
+      "liveCapital": "Current Conditions in the Capital ({{capital}}):",
+      "temp": "Temp:",
+      "humidity": "Humidity:",
+      "rain": "Rain:",
+      "wind": "Wind:",
+      "avgTemp": "Historical Avg. Temp",
+      "annualRainfall": "Annual Rainfall",
+      "drySeason": "Dry Season"
+    },
+    "desertification": {
+      "title": "Desertification",
+      "mainFactors": "Main factors:"
+    },
+    "deforestation": {
+      "title": "Deforestation (INPE)",
+      "activeFires": "🔥 Active Fires (24h):",
+      "trend": "Trend:",
+      "alert": "Alert:"
+    },
+    "reforestation": {
+      "title": "Recommended Plants for Reforestation",
+      "priority": "Priority:",
+      "intro": "Native species selected for biodiversity recovery, watershed restoration, and soil conservation:",
+      "ecologicalBenefit": "Ecological Benefit:",
+      "growth": "Growth:",
+      "idealSoil": "Ideal Soil:",
+      "guidelinesTitle": "Recovery Guidelines for the State"
+    }
+  },
+  "modal": {
+    "closeAria": "Close modal",
+    "close": "Close",
+    "footerNote": "🌿 Refaça o Verde — For the conservation and regeneration of Brazilian ecosystems",
+    "titles": {
+      "about": "About Refaça o Verde",
+      "orgs": "Reforestation Agencies & Entities",
+      "faq": "Frequently Asked Questions"
+    },
+    "subtitles": {
+      "about": "Learn about the purpose, mission, and technical responsibility of our initiative",
+      "orgs": "Official institutions, NGOs, and environmental protection projects in Brazil",
+      "faq": "Everything you need to know about the map, biomes, and preservation"
+    },
+    "about": {
+      "authorAlt": "Site Technical Lead",
+      "authorBadgeTitle": "Technical Lead",
+      "authorRole": "Site Technical Lead",
+      "authorBio": "Aiming to combine his backgrounds in <strong>Environmental Engineering</strong> and <strong>Systems Analysis and Development</strong> into a single project, the <strong>\"Refaça o Verde\"</strong> website developed by Antonio Brito addresses a critically important topic regarding environmental agendas, while technically organizing components and logic to bring users information related to ecosystem conservation and regeneration in the best possible way.",
+      "missionTitle": "Our Mission: Connecting Data to Ecological Regeneration",
+      "missionText": "<strong>Refaça o Verde</strong> transforms satellite data, real-time meteorology, and ecological databases into clear, accessible, and actionable information for any Brazilian citizen, student, rural producer, or researcher.",
+      "pillars": {
+        "territorial": {
+          "title": "Integrated Territorial Vision",
+          "desc": "We present all 27 states and their 6 major biomes, showcasing the richness and uniqueness of each national ecosystem."
+        },
+        "degradation": {
+          "title": "Combating Degradation",
+          "desc": "We map critical desertification nuclei and deforestation rates to bring visibility to the areas that need help the most."
+        },
+        "species": {
+          "title": "Native Species Guide",
+          "desc": "We encourage smart planting by recommending trees adapted to each region, avoiding monocultures and invasive species."
+        },
+        "openAccess": {
+          "title": "Open Access & Citizenship",
+          "desc": "A 100% free and open platform, designed to support environmental education and public nature conservation policies."
+        }
+      }
+    },
+    "orgs": {
+      "intro": "Meet the main government agencies and third-sector institutions leading inspection, forest restoration, and environmental research in Brazil.",
+      "accessTitle": "Visit official website",
+      "access": "Visit",
+      "items": [
+        {
+          "name": "IBAMA - Brazilian Institute of Environment",
+          "category": "Federal Agency / Inspection",
+          "desc": "Executes national environmental policy, environmental licensing, quality control, and inspection against illegal deforestation.",
+          "link": "https://www.gov.br/ibama/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "ICMBio - Chico Mendes Institute",
+          "category": "Conservation Units",
+          "desc": "Responsible for proposing, implementing, managing, protecting, and monitoring federal Conservation Units and Brazilian biodiversity.",
+          "link": "https://www.gov.br/icmbio/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "INPE - National Institute for Space Research",
+          "category": "Monitoring & Satellites",
+          "desc": "Develops the PRODES, DETER, and TerraBrasilis systems, which monitor deforestation and wildfires in the Amazon and Cerrado in real time.",
+          "link": "https://terrabrasilis.dpi.inpe.br/",
+          "tag": "Research"
+        },
+        {
+          "name": "Brazilian Forest Service (SFB)",
+          "category": "Forest Management & CAR",
+          "desc": "Agency responsible for managing federal Public Forests and the Rural Environmental Registry (CAR).",
+          "link": "https://www.gov.br/florestal/pt-br",
+          "tag": "Federal"
+        },
+        {
+          "name": "SOS Mata Atlântica",
+          "category": "NGO & Restoration",
+          "desc": "Works to preserve and recover the country's most threatened biome, with forest restoration and seedling planting projects.",
+          "link": "https://www.sosma.org.br/",
+          "tag": "NGO / Society"
+        },
+        {
+          "name": "Instituto Terra",
+          "category": "NGO & Reforestation",
+          "desc": "Initiative founded by Sebastião Salgado in the Rio Doce Valley, a global reference in Atlantic Forest ecosystem regeneration.",
+          "link": "https://institutoterra.org/",
+          "tag": "NGO / Society"
+        },
+        {
+          "name": "Atlantic Forest Restoration Pact",
+          "category": "Articulation Network",
+          "desc": "Coalition with over 300 institutions aiming to recover 15 million hectares by 2050.",
+          "link": "https://www.pactomataatlantica.org.br/",
+          "tag": "Alliance"
+        },
+        {
+          "name": "Initiative 20x20",
+          "category": "International Cooperation",
+          "desc": "Effort led by Latin American and Caribbean countries to protect and restore over 50 million hectares of degraded land.",
+          "link": "https://initiative20x20.org/",
+          "tag": "International"
+        }
+      ]
+    },
+    "faq": {
+      "intro": "Check out answers to the main questions about the map and forest preservation:",
+      "items": [
+        {
+          "q": "What is the Refaça o Verde platform?",
+          "a": "It is an interactive environmental intelligence and ecological awareness platform focused on Brazilian territory. It consolidates geographic biome data, wildfire and deforestation monitoring (INPE), real-time weather conditions (Open-Meteo), and practical guides of native species recommended for forest restoration in each state."
+        },
+        {
+          "q": "Where does the data displayed on the map come from?",
+          "a": "Weather data (temperature, humidity, wind, and precipitation) is obtained via Open-Meteo in real time. Territorial and demographic information is structured from public IBGE databases. Deforestation and wildfire alerts and rates are based on estimates consolidated by INPE (PRODES/DETER/BDQueimadas)."
+        },
+        {
+          "q": "How can I know which trees to plant in my city/state?",
+          "a": "By selecting your state on the Map of Brazil, you will have access to the \"🌱 Recommended Species\" section. There you will find native species ideal for the local biome (e.g., Mahogany, Brazilwood, Carnauba, Araucaria, Ipê), their scientific names, growth time, and ecological benefits."
+        },
+        {
+          "q": "What are the Desertification Nuclei highlighted on the map?",
+          "a": "They are areas with critical and severe land degradation and loss of native vegetation in the Brazilian Semi-arid (regions such as Gilbués/PI, Irauçuba/CE, Seridó/RN-PB, and Cabrobó/PE). These areas require priority attention in sustainable management, water retention, and resistant species such as native Caatinga."
+        },
+        {
+          "q": "How to report illegal deforestation or wildfires?",
+          "a": "You can submit anonymous reports through IBAMA's Linha Verde (phone 0800 061 8080) or through the Federal Government's Fala.BR system. For active fire outbreaks, immediately contact the Fire Department (193)."
+        }
+      ]
+    }
+  }
+}

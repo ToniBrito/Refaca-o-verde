@@ -1,7 +1,10 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { TreePine, Flame, AlertTriangle, Droplets } from 'lucide-react';
 
 export default function StateTooltip({ stateData, position }) {
+  const { t } = useTranslation();
+
   if (!stateData || !position) return null;
 
   return (
@@ -24,7 +27,7 @@ export default function StateTooltip({ stateData, position }) {
         <div className="tooltip-row">
           <div className="row-label">
             <TreePine size={14} className="text-emerald" />
-            <span>Bioma Predominante:</span>
+            <span>{t('tooltip.primaryBiome')}</span>
           </div>
           <span className="row-value font-bold">{stateData.primaryBiome}</span>
         </div>
@@ -32,7 +35,7 @@ export default function StateTooltip({ stateData, position }) {
         <div className="tooltip-row">
           <div className="row-label">
             <Droplets size={14} className="text-blue" />
-            <span>Clima:</span>
+            <span>{t('tooltip.climate')}</span>
           </div>
           <span className="row-value">{stateData.climate.type}</span>
         </div>
@@ -40,7 +43,7 @@ export default function StateTooltip({ stateData, position }) {
         <div className="tooltip-row">
           <div className="row-label">
             <Flame size={14} className="text-orange" />
-            <span>Desertificação:</span>
+            <span>{t('tooltip.desertification')}</span>
           </div>
           <span className={`row-tag desert-${stateData.desertification.score > 60 ? 'high' : 'normal'}`}>
             {stateData.desertification.level}
@@ -50,7 +53,7 @@ export default function StateTooltip({ stateData, position }) {
         <div className="tooltip-row">
           <div className="row-label">
             <AlertTriangle size={14} className="text-red" />
-            <span>Desmatamento:</span>
+            <span>{t('tooltip.deforestation')}</span>
           </div>
           <span className={`row-tag deforest-${stateData.deforestation.rateScore > 60 ? 'high' : 'normal'}`}>
             {stateData.deforestation.level}
@@ -58,11 +61,11 @@ export default function StateTooltip({ stateData, position }) {
         </div>
 
         <div className="tooltip-plant-preview">
-          <span className="plant-label">Árvore recomendada:</span>
+          <span className="plant-label">{t('tooltip.recommendedTree')}</span>
           <span className="plant-name">🌱 {stateData.reforestation.recommendedPlants[0]?.name}</span>
         </div>
       </div>
-      <div className="tooltip-hint">Clique para ver todos os dados e espécies</div>
+      <div className="tooltip-hint">{t('tooltip.clickHint')}</div>
     </div>
   );
 }

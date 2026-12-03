@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { 
   Sprout, 
   Flame, 
@@ -18,6 +19,8 @@ import {
 } from 'lucide-react';
 
 export default function StateDetails({ stateData, onClose, activeViewMode, onChangeViewMode }) {
+  const { t, i18n } = useTranslation();
+
   if (!stateData) {
     return (
       <aside className="details-panel empty-state">
@@ -25,15 +28,13 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div className="empty-icon-pulse">
             <Compass size={48} className="text-emerald" />
           </div>
-          <h3>Selecione um Estado</h3>
-          <p>
-            Passe o mouse ou clique sobre qualquer estado no mapa para explorar dados detalhados de clima, biomas, desertificação, desmatamento e espécies recomendadas para reflorestamento.
-          </p>
+          <h3>{t('details.empty.title')}</h3>
+          <p>{t('details.empty.description')}</p>
           <div className="quick-guide-box">
             <span className="guide-title">
-              <Sparkles size={16} /> Dica de Navegação
+              <Sparkles size={16} /> {t('details.empty.guideTitle')}
             </span>
-            <p>Você pode alternar os modos de visualização no mapa no topo para comparar os indicadores nacionais.</p>
+            <p>{t('details.empty.guideText')}</p>
           </div>
         </div>
       </aside>
@@ -65,12 +66,16 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div>
             <h2>{stateData.name}</h2>
             <span className="state-subtitle">
-              {stateData.capital} • Região {stateData.region} • {(stateData.areaKm2).toLocaleString('pt-BR')} km²
+              {t('details.subtitle', {
+                capital: stateData.capital,
+                region: stateData.region,
+                area: stateData.areaKm2.toLocaleString(i18n.language === 'en' ? 'en-US' : 'pt-BR')
+              })}
             </span>
           </div>
         </div>
         {onClose && (
-          <button className="close-btn" onClick={onClose} title="Fechar painel">
+          <button className="close-btn" onClick={onClose} title={t('details.closePanel')}>
             <X size={20} />
           </button>
         )}
@@ -81,7 +86,7 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
         <section className="detail-section">
           <div className="section-title">
             <Layers size={18} className="text-emerald" />
-            <h3>Biomas Presentes</h3>
+            <h3>{t('details.biomesTitle')}</h3>
           </div>
           <div className="biome-bars-container">
             {stateData.biomes.map((biome) => (
@@ -107,11 +112,11 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div className="section-title space-between">
             <div className="title-with-icon">
               <SunMedium size={18} className="text-amber" />
-              <h3>Clima & Meteorologia</h3>
+              <h3>{t('details.climate.title')}</h3>
             </div>
             {stateData.climate?.liveConditions && (
               <span className="live-weather-tag">
-                <Radio size={12} className="pulse-icon" /> Open-Meteo Ao Vivo
+                <Radio size={12} className="pulse-icon" /> {t('details.climate.liveTag')}
               </span>
             )}
           </div>
@@ -124,23 +129,23 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
             {/* Bloco de Condições Meteorológicas ao Vivo */}
             {stateData.climate?.liveConditions && (
               <div className="live-weather-box">
-                <span className="live-title">Condições Atuais na Capital ({stateData.capital}):</span>
+                <span className="live-title">{t('details.climate.liveCapital', { capital: stateData.capital })}</span>
                 <div className="live-grid">
                   <div className="live-item">
                     <SunMedium size={15} className="text-amber" />
-                    <span>Temp: <strong>{stateData.climate.liveConditions.currentTemp}</strong></span>
+                    <span>{t('details.climate.temp')} <strong>{stateData.climate.liveConditions.currentTemp}</strong></span>
                   </div>
                   <div className="live-item">
                     <Droplets size={15} className="text-blue" />
-                    <span>Umidade: <strong>{stateData.climate.liveConditions.currentHumidity}</strong></span>
+                    <span>{t('details.climate.humidity')} <strong>{stateData.climate.liveConditions.currentHumidity}</strong></span>
                   </div>
                   <div className="live-item">
                     <CloudRain size={15} className="text-blue" />
-                    <span>Chuva: <strong>{stateData.climate.liveConditions.currentPrecipitation}</strong></span>
+                    <span>{t('details.climate.rain')} <strong>{stateData.climate.liveConditions.currentPrecipitation}</strong></span>
                   </div>
                   <div className="live-item">
                     <Wind size={15} className="text-emerald" />
-                    <span>Vento: <strong>{stateData.climate.liveConditions.currentWindSpeed}</strong></span>
+                    <span>{t('details.climate.wind')} <strong>{stateData.climate.liveConditions.currentWindSpeed}</strong></span>
                   </div>
                 </div>
               </div>
@@ -148,15 +153,15 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
 
             <div className="climate-metrics-grid">
               <div className="metric-box">
-                <span className="metric-label">Temp. Média Histórica</span>
+                <span className="metric-label">{t('details.climate.avgTemp')}</span>
                 <span className="metric-val">{stateData.climate.avgTemp}</span>
               </div>
               <div className="metric-box">
-                <span className="metric-label">Precipitação Anual</span>
+                <span className="metric-label">{t('details.climate.annualRainfall')}</span>
                 <span className="metric-val">{stateData.climate.annualRainfall}</span>
               </div>
               <div className="metric-box full-width">
-                <span className="metric-label">Estação Seca / Estiagem</span>
+                <span className="metric-label">{t('details.climate.drySeason')}</span>
                 <span className="metric-val">{stateData.climate.drySeason}</span>
               </div>
             </div>
@@ -169,7 +174,7 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div className="metric-card desert-card">
             <div className="card-header-mini">
               <Flame size={18} className="text-orange" />
-              <h4>Desertificação</h4>
+              <h4>{t('details.desertification.title')}</h4>
             </div>
             <div className="status-row">
               <span className={`status-badge ${getDesertificationBadgeColor(stateData.desertification.score)}`}>
@@ -185,7 +190,7 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
             </div>
             <p className="micro-summary">{stateData.desertification.riskSummary}</p>
             <div className="causes-list">
-              <span className="sub-title">Principais fatores:</span>
+              <span className="sub-title">{t('details.desertification.mainFactors')}</span>
               <ul>
                 {stateData.desertification.causes.map((c, i) => (
                   <li key={i}>{c}</li>
@@ -198,7 +203,7 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div className="metric-card deforest-card">
             <div className="card-header-mini">
               <AlertTriangle size={18} className="text-red" />
-              <h4>Desmatamento (INPE)</h4>
+              <h4>{t('details.deforestation.title')}</h4>
             </div>
             <div className="status-row">
               <span className={`status-badge ${getDeforestationBadgeColor(stateData.deforestation.level)}`}>
@@ -216,13 +221,13 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
             {/* Informação de Focos de Calor se disponível */}
             {typeof stateData.deforestation.activeFiresLast24h === 'number' && (
               <div className="inpe-fires-tag">
-                🔥 Focos Ativos (24h): <strong>{stateData.deforestation.activeFiresLast24h}</strong>
+                {t('details.deforestation.activeFires')} <strong>{stateData.deforestation.activeFiresLast24h}</strong>
               </div>
             )}
 
             <div className="rate-info">
-              <span className="trend-tag">Tendência: <strong>{stateData.deforestation.recentTrend}</strong></span>
-              <span className="area-tag">Alerta: <strong>{stateData.deforestation.alertAreaKm2}</strong></span>
+              <span className="trend-tag">{t('details.deforestation.trend')} <strong>{stateData.deforestation.recentTrend}</strong></span>
+              <span className="area-tag">{t('details.deforestation.alert')} <strong>{stateData.deforestation.alertAreaKm2}</strong></span>
             </div>
           </div>
         </section>
@@ -232,15 +237,15 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           <div className="section-title space-between">
             <div className="title-with-icon">
               <Sprout size={20} className="text-emerald" />
-              <h3>Plantas Recomendadas para Reflorestamento</h3>
+              <h3>{t('details.reforestation.title')}</h3>
             </div>
             <span className="priority-pill">
-              Prioridade: <strong>{stateData.reforestation.priorityLevel}</strong>
+              {t('details.reforestation.priority')} <strong>{stateData.reforestation.priorityLevel}</strong>
             </span>
           </div>
 
           <p className="reforest-intro">
-            Espécies nativas selecionadas para recuperação da biodiversidade, restauração de mananciais e conservação do solo:
+            {t('details.reforestation.intro')}
           </p>
 
           <div className="plants-list">
@@ -263,16 +268,16 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
 
                 <div className="plant-details-grid">
                   <div className="plant-benefit">
-                    <span className="label">Benefício Ecológico:</span>
+                    <span className="label">{t('details.reforestation.ecologicalBenefit')}</span>
                     <span className="value">{plant.benefits}</span>
                   </div>
                   <div className="plant-specs">
                     <div>
-                      <span className="label">Crescimento:</span>
+                      <span className="label">{t('details.reforestation.growth')}</span>
                       <span className="badge-growth">{plant.growthRate}</span>
                     </div>
                     <div>
-                      <span className="label">Solo Ideal:</span>
+                      <span className="label">{t('details.reforestation.idealSoil')}</span>
                       <span className="soil-text">{plant.idealSoil}</span>
                     </div>
                   </div>
@@ -284,7 +289,7 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
           {/* Diretrizes Ecológicas */}
           <div className="guidelines-box">
             <div className="guidelines-title">
-              <Award size={16} /> Diretrizes de Recuperação para o Estado
+              <Award size={16} /> {t('details.reforestation.guidelinesTitle')}
             </div>
             <ul>
               {stateData.reforestation.ecologicalGuidelines.map((guideline, i) => (

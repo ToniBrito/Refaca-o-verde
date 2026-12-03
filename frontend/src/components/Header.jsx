@@ -1,10 +1,13 @@
 import React from 'react';
-import { Leaf, MapPin, Users, Building2, HelpCircle } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { Leaf, Users, Building2, HelpCircle } from 'lucide-react';
 
 export default function Header({ 
   onOpenModal,
   activeModal 
 }) {
+  const { t } = useTranslation();
+
   return (
     <header className="main-navbar">
       <div className="navbar-container">
@@ -15,10 +18,10 @@ export default function Header({
           </div>
           <div>
             <div className="brand-title">
-              Refaça o Verde <span className="brand-badge">Brasil</span>
+              {t('header.brandName')} <span className="brand-badge">{t('header.brandBadge')}</span>
             </div>
             <p className="brand-tagline">
-              Monitoramento Ecológico, Clima & Restauração Florestal por Estado
+              {t('header.tagline')}
             </p>
           </div>
         </div>
@@ -30,7 +33,7 @@ export default function Header({
             onClick={() => onOpenModal('about')}
           >
             <Users size={16} />
-            <span>Quem Somos</span>
+            <span>{t('header.nav.about')}</span>
           </button>
 
           <button 
@@ -38,7 +41,7 @@ export default function Header({
             onClick={() => onOpenModal('orgs')}
           >
             <Building2 size={16} />
-            <span>Órgãos & Entidades</span>
+            <span>{t('header.nav.orgs')}</span>
           </button>
 
           <button 
@@ -46,7 +49,7 @@ export default function Header({
             onClick={() => onOpenModal('faq')}
           >
             <HelpCircle size={16} />
-            <span>Dúvidas Frequentes</span>
+            <span>{t('header.nav.faq')}</span>
           </button>
         </nav>
       </div>

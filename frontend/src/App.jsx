@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { useTranslation } from 'react-i18next';
 import Header from './components/Header';
 import BrazilMap from './components/BrazilMap';
 import StateDetails from './components/StateDetails';
@@ -22,6 +23,8 @@ import {
 } from 'lucide-react';
 
 export default function App() {
+  const { t } = useTranslation();
+
   // Estado dos dados (carregados dinamicamente via FastAPI)
   const [statesData, setStatesData] = useState({});
   const [isBackendConnected, setIsBackendConnected] = useState(false);
@@ -129,32 +132,39 @@ export default function App() {
               <Server size={15} />
               <span className="status-text">
                 {isLoadingBackend ? (
-                  <>Carregando dados das APIs ambientais...</>
+                  <>{t('app.apiStatus.loading')}</>
                 ) : isBackendConnected ? (
-                  <>FastAPI Conectado: Consumindo dados ao vivo do INPE, IBGE e Open-Meteo</>
+                  <>{t('app.apiStatus.connected')}</>
                 ) : (
-                  <>Aguardando conexão com o servidor backend FastAPI (http://127.0.0.1:8000)...</>
+                  <>{t('app.apiStatus.disconnected')}</>
                 )}
               </span>
             </div>
             {isBackendConnected && (
               <span className="live-tag">
-                <Radio size={12} className="pulse-icon" /> AO VIVO
+                <Radio size={12} className="pulse-icon" /> {t('app.apiStatus.live')}
               </span>
             )}
           </div>
 
           {/* Filtro Rápido por Região (Reposicionado abaixo do FastAPI Status) */}
           <div className="region-filter-bar">
-            <span className="region-label">Filtrar por Região:</span>
+            <span className="region-label">{t('app.regionFilter.label')}</span>
             <div className="region-pills">
-              {['Todos', 'Norte', 'Nordeste', 'Centro-Oeste', 'Sudeste', 'Sul'].map((region) => (
+              {[
+                { key: 'Todos', label: t('app.regionFilter.all') },
+                { key: 'Norte', label: t('app.regionFilter.north') },
+                { key: 'Nordeste', label: t('app.regionFilter.northeast') },
+                { key: 'Centro-Oeste', label: t('app.regionFilter.centerWest') },
+                { key: 'Sudeste', label: t('app.regionFilter.southeast') },
+                { key: 'Sul', label: t('app.regionFilter.south') },
+              ].map((region) => (
                 <button
-                  key={region}
-                  className={`region-pill ${currentRegion === region ? 'active' : ''}`}
-                  onClick={() => setCurrentRegion(region)}
+                  key={region.key}
+                  className={`region-pill ${currentRegion === region.key ? 'active' : ''}`}
+                  onClick={() => setCurrentRegion(region.key)}
                 >
-                  {region}
+                  {region.label}
                 </button>
               ))}
             </div>
@@ -166,7 +176,7 @@ export default function App() {
               <Search size={18} className="search-icon" />
               <input
                 type="text"
-                placeholder="Buscar estado, bioma ou sigla (ex: Bahia, Amazônia, SP)..."
+                placeholder={t('app.search.placeholder')}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="search-input"
@@ -199,7 +209,7 @@ export default function App() {
                 </button>
               ))}
               {filteredStatesList.length > 10 && (
-                <span className="more-states-tag">+{filteredStatesList.length - 10} estados</span>
+                <span className="more-states-tag">{t('app.search.moreStates', { count: filteredStatesList.length - 10 })}</span>
               )}
             </div>
           </div>
@@ -210,11 +220,13 @@ export default function App() {
               <div className="map-badge-status">
                 <MapPin size={16} className="text-emerald" />
                 <span>
-                  {selectedState ? `Estado em Foco: ${selectedState.name} (${selectedState.code})` : 'Passe o mouse sobre o mapa'}
+                  {selectedState
+                    ? t('app.mapHeader.stateInFocus', { name: selectedState.name, code: selectedState.code })
+                    : t('app.mapHeader.hoverPrompt')}
                 </span>
               </div>
               <div className="map-instruction">
-                <span>💡 Dica: Passe o mouse para ver o resumo e clique para fixar os dados detalhados</span>
+                <span>{t('app.mapHeader.tip')}</span>
               </div>
             </div>
 
@@ -236,8 +248,8 @@ export default function App() {
                 <Trees size={22} className="text-emerald" />
               </div>
               <div>
-                <h4>6 Biomas Continentais</h4>
-                <p>Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal</p>
+                <h4>{t('app.overview.biomes.title')}</h4>
+                <p>{t('app.overview.biomes.desc')}</p>
               </div>
             </div>
 
@@ -246,8 +258,8 @@ export default function App() {
                 <Flame size={22} className="text-orange" />
               </div>
               <div>
-                <h4>Núcleos de Desertificação</h4>
-                <p>Semiárido nordestino (Irauçuba, Seridó, Gilbués e Cabrobó)</p>
+                <h4>{t('app.overview.desertification.title')}</h4>
+                <p>{t('app.overview.desertification.desc')}</p>
               </div>
             </div>
 
@@ -256,8 +268,8 @@ export default function App() {
                 <AlertTriangle size={22} className="text-red" />
               </div>
               <div>
-                <h4>Monitoramento INPE</h4>
-                <p>Taxas relativas de corte, queimadas e alertas ao vivo</p>
+                <h4>{t('app.overview.deforestation.title')}</h4>
+                <p>{t('app.overview.deforestation.desc')}</p>
               </div>
             </div>
           </div>
