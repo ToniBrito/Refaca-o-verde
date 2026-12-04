@@ -2,10 +2,16 @@
   "AC": {
     "code": "AC",
     "name": "Acre",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 100,
         "color": "#10b981"
       }
@@ -14,15 +20,24 @@
   "AL": {
     "code": "AL",
     "name": "Alagoas",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 52,
         "color": "#059669"
       },
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 48,
         "color": "#d97706"
       }
@@ -31,15 +46,24 @@
   "AP": {
     "code": "AP",
     "name": "Amapá",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 93,
         "color": "#10b981"
       },
       {
-        "name": "Cerrado (Campos)",
+        "name": {
+          "pt": "Cerrado (Campos)",
+          "en": "Cerrado (Campos)"
+        },
         "percentage": 7,
         "color": "#eab308"
       }
@@ -48,10 +72,16 @@
   "AM": {
     "code": "AM",
     "name": "Amazonas",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 100,
         "color": "#10b981"
       }
@@ -60,20 +90,32 @@
   "BA": {
     "code": "BA",
     "name": "Bahia",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 54,
         "color": "#d97706"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 27,
         "color": "#eab308"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 19,
         "color": "#059669"
       }
@@ -82,15 +124,24 @@
   "CE": {
     "code": "CE",
     "name": "Ceará",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 95,
         "color": "#d97706"
       },
       {
-        "name": "Mata Atlântica (Serras)",
+        "name": {
+          "pt": "Mata Atlântica (Serras)",
+          "en": "Mata Atlântica (Serras)"
+        },
         "percentage": 5,
         "color": "#059669"
       }
@@ -99,10 +150,16 @@
   "DF": {
     "code": "DF",
     "name": "Distrito Federal",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 100,
         "color": "#eab308"
       }
@@ -111,10 +168,16 @@
   "ES": {
     "code": "ES",
     "name": "Espírito Santo",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 100,
         "color": "#059669"
       }
@@ -123,10 +186,16 @@
   "GO": {
     "code": "GO",
     "name": "Goiás",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 100,
         "color": "#eab308"
       }
@@ -135,20 +204,32 @@
   "MA": {
     "code": "MA",
     "name": "Maranhão",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 64,
         "color": "#eab308"
       },
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 35,
         "color": "#10b981"
       },
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 1,
         "color": "#d97706"
       }
@@ -157,20 +238,32 @@
   "MT": {
     "code": "MT",
     "name": "Mato Grosso",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 53,
         "color": "#10b981"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 40,
         "color": "#eab308"
       },
       {
-        "name": "Pantanal",
+        "name": {
+          "pt": "Pantanal",
+          "en": "Pantanal"
+        },
         "percentage": 7,
         "color": "#06b6d4"
       }
@@ -179,20 +272,32 @@
   "MS": {
     "code": "MS",
     "name": "Mato Grosso do Sul",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 61,
         "color": "#eab308"
       },
       {
-        "name": "Pantanal",
+        "name": {
+          "pt": "Pantanal",
+          "en": "Pantanal"
+        },
         "percentage": 25,
         "color": "#06b6d4"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 14,
         "color": "#059669"
       }
@@ -201,20 +306,32 @@
   "MG": {
     "code": "MG",
     "name": "Minas Gerais",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 54,
         "color": "#eab308"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 41,
         "color": "#059669"
       },
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 5,
         "color": "#d97706"
       }
@@ -223,15 +340,24 @@
   "PA": {
     "code": "PA",
     "name": "Pará",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 99,
         "color": "#10b981"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 1,
         "color": "#eab308"
       }
@@ -240,15 +366,24 @@
   "PB": {
     "code": "PB",
     "name": "Paraíba",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 92,
         "color": "#d97706"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 8,
         "color": "#059669"
       }
@@ -257,15 +392,24 @@
   "PR": {
     "code": "PR",
     "name": "Paraná",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica (Mata de Araucária)",
+        "name": {
+          "pt": "Mata Atlântica (Mata de Araucária)",
+          "en": "Mata Atlântica (Mata de Araucária)"
+        },
         "percentage": 98,
         "color": "#059669"
       },
       {
-        "name": "Cerrado (Campos Gerais)",
+        "name": {
+          "pt": "Cerrado (Campos Gerais)",
+          "en": "Cerrado (Campos Gerais)"
+        },
         "percentage": 2,
         "color": "#eab308"
       }
@@ -274,15 +418,24 @@
   "PE": {
     "code": "PE",
     "name": "Pernambuco",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 80,
         "color": "#d97706"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 20,
         "color": "#059669"
       }
@@ -291,15 +444,24 @@
   "PI": {
     "code": "PI",
     "name": "Piauí",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 53,
         "color": "#d97706"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 47,
         "color": "#eab308"
       }
@@ -308,10 +470,16 @@
   "RJ": {
     "code": "RJ",
     "name": "Rio de Janeiro",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 100,
         "color": "#059669"
       }
@@ -320,15 +488,24 @@
   "RN": {
     "code": "RN",
     "name": "Rio Grande do Norte",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 93,
         "color": "#d97706"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 7,
         "color": "#059669"
       }
@@ -337,15 +514,24 @@
   "RS": {
     "code": "RS",
     "name": "Rio Grande do Sul",
-    "primaryBiome": "Pampa",
+    "primaryBiome": {
+      "pt": "Pampa",
+      "en": "Pampa"
+    },
     "biomes": [
       {
-        "name": "Pampa",
+        "name": {
+          "pt": "Pampa",
+          "en": "Pampa"
+        },
         "percentage": 63,
         "color": "#84cc16"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 37,
         "color": "#059669"
       }
@@ -354,15 +540,24 @@
   "RO": {
     "code": "RO",
     "name": "Rondônia",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 99,
         "color": "#10b981"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 1,
         "color": "#eab308"
       }
@@ -371,15 +566,24 @@
   "RR": {
     "code": "RR",
     "name": "Roraima",
-    "primaryBiome": "Amazônia",
+    "primaryBiome": {
+      "pt": "Amazônia",
+      "en": "Amazon"
+    },
     "biomes": [
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 75,
         "color": "#10b981"
       },
       {
-        "name": "Cerrado (Lavrado)",
+        "name": {
+          "pt": "Cerrado (Lavrado)",
+          "en": "Cerrado (Lavrado)"
+        },
         "percentage": 25,
         "color": "#eab308"
       }
@@ -388,15 +592,24 @@
   "SC": {
     "code": "SC",
     "name": "Santa Catarina",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica (Serra e Litoral)",
+        "name": {
+          "pt": "Mata Atlântica (Serra e Litoral)",
+          "en": "Mata Atlântica (Serra e Litoral)"
+        },
         "percentage": 99,
         "color": "#059669"
       },
       {
-        "name": "Pampa (Campos de Cima da Serra)",
+        "name": {
+          "pt": "Pampa (Campos de Cima da Serra)",
+          "en": "Pampa (Campos de Cima da Serra)"
+        },
         "percentage": 1,
         "color": "#84cc16"
       }
@@ -405,15 +618,24 @@
   "SP": {
     "code": "SP",
     "name": "São Paulo",
-    "primaryBiome": "Mata Atlântica",
+    "primaryBiome": {
+      "pt": "Mata Atlântica",
+      "en": "Atlantic Forest"
+    },
     "biomes": [
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 70,
         "color": "#059669"
       },
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 30,
         "color": "#eab308"
       }
@@ -422,15 +644,24 @@
   "SE": {
     "code": "SE",
     "name": "Sergipe",
-    "primaryBiome": "Caatinga",
+    "primaryBiome": {
+      "pt": "Caatinga",
+      "en": "Caatinga"
+    },
     "biomes": [
       {
-        "name": "Caatinga",
+        "name": {
+          "pt": "Caatinga",
+          "en": "Caatinga"
+        },
         "percentage": 50,
         "color": "#d97706"
       },
       {
-        "name": "Mata Atlântica",
+        "name": {
+          "pt": "Mata Atlântica",
+          "en": "Atlantic Forest"
+        },
         "percentage": 50,
         "color": "#059669"
       }
@@ -439,15 +670,24 @@
   "TO": {
     "code": "TO",
     "name": "Tocantins",
-    "primaryBiome": "Cerrado",
+    "primaryBiome": {
+      "pt": "Cerrado",
+      "en": "Cerrado"
+    },
     "biomes": [
       {
-        "name": "Cerrado",
+        "name": {
+          "pt": "Cerrado",
+          "en": "Cerrado"
+        },
         "percentage": 87,
         "color": "#eab308"
       },
       {
-        "name": "Amazônia",
+        "name": {
+          "pt": "Amazônia",
+          "en": "Amazon"
+        },
         "percentage": 13,
         "color": "#10b981"
       }

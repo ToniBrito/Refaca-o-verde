@@ -21,8 +21,19 @@ REFORESTATION_DATA = load_json("reforestation_plants.json")
 DESERTIFICATION_DATA = load_json("desertification_zones.json")
 BIOMES_DATA = load_json("biomes_reference.json")
 
-def get_base_state_data(code: str) -> Optional[Dict[str, Any]]:
+def localize_data(obj: Any, lang: str = "pt") -> Any:
+    """Resolve recursivamente objetos {"pt": ..., "en": ...} para o idioma solicitado."""
+    if isinstance(obj, dict):
+        if "pt" in obj and "en" in obj and len(obj) <= 3:
+            return obj.get(lang, obj["pt"])
+        return {k: localize_data(v, lang) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [localize_data(item, lang) for item in obj]
+    return obj
+
+def get_base_state_data(code: str, lang: str = "pt") -> Optional[Dict[str, Any]]:
     """Gera instantaneamente a estrutura de dados base do estado a partir do banco local."""
+    lang = "en" if lang.lower().startswith("en") else "pt"
     code = code.upper()
     geo_info = get_state_geo_info(code)
     biomes_info = BIOMES_DATA.get(code)
@@ -34,7 +45,7 @@ def get_base_state_data(code: str) -> Optional[Dict[str, Any]]:
     climate_info = get_baseline_climate(code)
     deforest_info = get_baseline_deforestation(code)
 
-    return {
+    base = {
         "id": code,
         "name": biomes_info["name"],
         "code": code,
@@ -46,28 +57,30 @@ def get_base_state_data(code: str) -> Optional[Dict[str, Any]]:
         "biomes": biomes_info["biomes"],
         "climate": climate_info,
         "desertification": {
-            "level": desert_info.get("level", "Baixo"),
+            "level": desert_info.get("level", {"pt": "Baixo", "en": "Low"}),
             "score": desert_info.get("score", 20),
             "affectedArea": desert_info.get("affectedArea", "< 5%"),
             "causes": desert_info.get("causes", []),
-            "riskSummary": desert_info.get("riskSummary", "Sem vulnerabilidade crítica."),
+            "riskSummary": desert_info.get("riskSummary", {"pt": "Sem vulnerabilidade crítica.", "en": "No critical vulnerability."}),
             "source": "PAN-Brasil (MMA) / Lapis-UFAL"
         },
         "deforestation": deforest_info,
         "reforestation": {
-            "priorityLevel": reforest_info.get("priorityLevel", "Média"),
+            "priorityLevel": reforest_info.get("priorityLevel", {"pt": "Média", "en": "Medium"}),
             "recommendedPlants": reforest_info.get("recommendedPlants", []),
             "ecologicalGuidelines": reforest_info.get("ecologicalGuidelines", []),
             "source": "Embrapa Florestas / Flora e Funga do Brasil"
         }
     }
+    return localize_data(base, lang)
 
-async def get_aggregated_state_data(state_code: str) -> Optional[Dict[str, Any]]:
+async def get_aggregated_state_data(state_code: str, lang: str = "pt") -> Optional[Dict[str, Any]]:
     """
     Agrega de forma assíncrona dados ao vivo (INPE Queimadas + Open-Meteo Clima) para o estado selecionado.
     """
+    lang = "en" if lang.lower().startswith("en") else "pt"
     code = state_code.upper()
-    base = get_base_state_data(code)
+    base = get_base_state_data(code, lang=lang)
     if not base:
         return None
 
@@ -77,21 +90,22 @@ async def get_aggregated_state_data(state_code: str) -> Optional[Dict[str, Any]]
         climate_task = fetch_realtime_climate(code)
         inpe_data, climate_data = await asyncio.gather(inpe_task, climate_task)
         if inpe_data:
-            base["deforestation"] = inpe_data
+            base["deforestation"] = localize_data(inpe_data, lang)
         if climate_data:
-            base["climate"] = climate_data
+            base["climate"] = localize_data(climate_data, lang)
     except Exception:
         pass
 
     return base
 
-async def get_all_aggregated_states() -> Dict[str, Any]:
+async def get_all_aggregated_states(lang: str = "pt") -> Dict[str, Any]:
     """
     Retorna o dicionário completo de todos os 27 estados instantaneamente (< 10ms).
     """
+    lang = "en" if lang.lower().startswith("en") else "pt"
     all_data = {}
     for code in BIOMES_DATA.keys():
-        st = get_base_state_data(code)
+        st = get_base_state_data(code, lang=lang)
         if st:
             all_data[st["code"]] = st
     return all_data

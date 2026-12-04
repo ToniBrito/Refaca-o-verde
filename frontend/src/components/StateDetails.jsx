@@ -43,10 +43,17 @@ export default function StateDetails({ stateData, onClose, activeViewMode, onCha
 
   const getDeforestationBadgeColor = (level) => {
     switch (level) {
-      case 'Crítico': return 'badge-danger';
-      case 'Alto': return 'badge-warning';
-      case 'Moderado': return 'badge-caution';
-      default: return 'badge-good';
+      case 'Crítico':
+      case 'Critical':
+        return 'badge-danger';
+      case 'Alto':
+      case 'High':
+        return 'badge-warning';
+      case 'Moderado':
+      case 'Moderate':
+        return 'badge-caution';
+      default:
+        return 'badge-good';
     }
   };
 
