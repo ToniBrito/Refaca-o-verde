@@ -2,244 +2,649 @@
   "AC": {
     "code": "AC",
     "name": "Acre",
-    "type": "Equatorial Úmido",
-    "description": "Quente e úmido com elevada precipitação e curto período de estiagem.",
-    "avgTemp": "25°C a 27°C",
-    "annualRainfall": "1.800 a 2.200 mm",
-    "drySeason": "Junho a Agosto"
+    "type": {
+      "pt": "Equatorial Úmido",
+      "en": "Humid Equatorial"
+    },
+    "description": {
+      "pt": "Quente e úmido com elevada precipitação e curto período de estiagem.",
+      "en": "Hot and humid with high precipitation and a short dry period."
+    },
+    "avgTemp": {
+      "pt": "25°C a 27°C",
+      "en": "25°C to 27°C"
+    },
+    "annualRainfall": {
+      "pt": "1.800 a 2.200 mm",
+      "en": "1,800 to 2,200 mm"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto",
+      "en": "June to August"
+    }
   },
   "AL": {
     "code": "AL",
     "name": "Alagoas",
-    "type": "Tropical Litorâneo e Semiárido",
-    "description": "Litoral úmido com chuvas no outono/inverno e interior sertanejo com estiagens severas.",
-    "avgTemp": "24°C a 28°C",
-    "annualRainfall": "600 mm (Sertão) a 1.600 mm (Litoral)",
-    "drySeason": "Setembro a Fevereiro"
+    "type": {
+      "pt": "Tropical Litorâneo e Semiárido",
+      "en": "Coastal Tropical and Semi-arid"
+    },
+    "description": {
+      "pt": "Litoral úmido com chuvas no outono/inverno e interior sertanejo com estiagens severas.",
+      "en": "Humid coast with autumn/winter rains and a semi-arid interior with severe droughts."
+    },
+    "avgTemp": {
+      "pt": "24°C a 28°C",
+      "en": "24°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "600 mm (Sertão) a 1.600 mm (Litoral)",
+      "en": "600 mm (Sertão) to 1,600 mm (Coast)"
+    },
+    "drySeason": {
+      "pt": "Setembro a Fevereiro",
+      "en": "September to February"
+    }
   },
   "AP": {
     "code": "AP",
     "name": "Amapá",
-    "type": "Equatorial Superúmido",
-    "description": "Altas temperaturas e índices pluviométricos elevadíssimos durante todo o ano.",
-    "avgTemp": "26°C a 28°C",
-    "annualRainfall": "2.500 a 3.200 mm",
-    "drySeason": "Setembro a Novembro"
+    "type": {
+      "pt": "Equatorial Superúmido",
+      "en": "Super-humid Equatorial"
+    },
+    "description": {
+      "pt": "Altas temperaturas e índices pluviométricos elevadíssimos durante todo o ano.",
+      "en": "High temperatures and extremely high rainfall levels throughout the year."
+    },
+    "avgTemp": {
+      "pt": "26°C a 28°C",
+      "en": "26°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "2.500 a 3.200 mm",
+      "en": "2,500 to 3,200 mm"
+    },
+    "drySeason": {
+      "pt": "Setembro a Novembro",
+      "en": "September to November"
+    }
   },
   "AM": {
     "code": "AM",
     "name": "Amazonas",
-    "type": "Equatorial Úmido",
-    "description": "Clima quente e chuvoso o ano todo; floresta densa gerando os \"rios voadores\".",
-    "avgTemp": "26°C a 29°C",
-    "annualRainfall": "2.200 a 3.000 mm",
-    "drySeason": "Julho a Setembro (estiagem leve)"
+    "type": {
+      "pt": "Equatorial Úmido",
+      "en": "Humid Equatorial"
+    },
+    "description": {
+      "pt": "Clima quente e chuvoso o ano todo; floresta densa gerando os \"rios voadores\".",
+      "en": "Hot and rainy climate all year round; dense forest generating the \"flying rivers\"."
+    },
+    "avgTemp": {
+      "pt": "26°C a 29°C",
+      "en": "26°C to 29°C"
+    },
+    "annualRainfall": {
+      "pt": "2.200 a 3.000 mm",
+      "en": "2,200 to 3,000 mm"
+    },
+    "drySeason": {
+      "pt": "Julho a Setembro (estiagem leve)",
+      "en": "July to September (mild dry season)"
+    }
   },
   "BA": {
     "code": "BA",
     "name": "Bahia",
-    "type": "Semiárido, Tropical e Tropical Úmido",
-    "description": "Litoral úmido florestado, platôs centrais de cerrado e amplo sertão semiárido quente.",
-    "avgTemp": "22°C a 27°C",
-    "annualRainfall": "400 mm (Sertão) a 2.000 mm (Litoral Sul)",
-    "drySeason": "Maio a Novembro no Semiárido"
+    "type": {
+      "pt": "Semiárido, Tropical e Tropical Úmido",
+      "en": "Semi-arid, Tropical, and Humid Tropical"
+    },
+    "description": {
+      "pt": "Litoral úmido florestado, platôs centrais de cerrado e amplo sertão semiárido quente.",
+      "en": "Forested humid coast, central cerrado plateaus, and a vast hot semi-arid sertão."
+    },
+    "avgTemp": {
+      "pt": "22°C a 27°C",
+      "en": "22°C to 27°C"
+    },
+    "annualRainfall": {
+      "pt": "400 mm (Sertão) a 2.000 mm (Litoral Sul)",
+      "en": "400 mm (Sertão) to 2,000 mm (South Coast)"
+    },
+    "drySeason": {
+      "pt": "Maio a Novembro no Semiárido",
+      "en": "May to November in the Semi-arid"
+    }
   },
   "CE": {
     "code": "CE",
     "name": "Ceará",
-    "type": "Semiárido Tropical",
-    "description": "Altas temperaturas, forte radiação solar e chuvas irregulares concentradas de fev a mai.",
-    "avgTemp": "26°C a 28°C",
-    "annualRainfall": "500 a 900 mm",
-    "drySeason": "Julho a Dezembro"
+    "type": {
+      "pt": "Semiárido Tropical",
+      "en": "Tropical Semi-arid"
+    },
+    "description": {
+      "pt": "Altas temperaturas, forte radiação solar e chuvas irregulares concentradas de fev a mai.",
+      "en": "High temperatures, strong solar radiation, and irregular rains concentrated from Feb to May."
+    },
+    "avgTemp": {
+      "pt": "26°C a 28°C",
+      "en": "26°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "500 a 900 mm",
+      "en": "500 to 900 mm"
+    },
+    "drySeason": {
+      "pt": "Julho a Dezembro",
+      "en": "July to December"
+    }
   },
   "DF": {
     "code": "DF",
     "name": "Distrito Federal",
-    "type": "Tropical de Altitude",
-    "description": "Verões chuvosos e amenos; invernos frios e secos com umidade abaixo de 15%.",
-    "avgTemp": "19°C a 24°C",
-    "annualRainfall": "1.400 a 1.600 mm",
-    "drySeason": "Maio a Setembro"
+    "type": {
+      "pt": "Tropical de Altitude",
+      "en": "Highland Tropical"
+    },
+    "description": {
+      "pt": "Verões chuvosos e amenos; invernos frios e secos com umidade abaixo de 15%.",
+      "en": "Rainy and mild summers; cold and dry winters with humidity below 15%."
+    },
+    "avgTemp": {
+      "pt": "19°C a 24°C",
+      "en": "19°C to 24°C"
+    },
+    "annualRainfall": {
+      "pt": "1.400 a 1.600 mm",
+      "en": "1,400 to 1,600 mm"
+    },
+    "drySeason": {
+      "pt": "Maio a Setembro",
+      "en": "May to September"
+    }
   },
   "ES": {
     "code": "ES",
     "name": "Espírito Santo",
-    "type": "Tropical Úmido e de Altitude",
-    "description": "Litoral quente com chuvas regulares; região serrana amena e fria no inverno.",
-    "avgTemp": "20°C a 26°C",
-    "annualRainfall": "1.100 a 1.800 mm",
-    "drySeason": "Junho a Agosto"
+    "type": {
+      "pt": "Tropical Úmido e de Altitude",
+      "en": "Humid Tropical and Highland Tropical"
+    },
+    "description": {
+      "pt": "Litoral quente com chuvas regulares; região serrana amena e fria no inverno.",
+      "en": "Hot coast with regular rains; mountainous region mild and cold in winter."
+    },
+    "avgTemp": {
+      "pt": "20°C a 26°C",
+      "en": "20°C to 26°C"
+    },
+    "annualRainfall": {
+      "pt": "1.100 a 1.800 mm",
+      "en": "1,100 to 1,800 mm"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto",
+      "en": "June to August"
+    }
   },
   "GO": {
     "code": "GO",
     "name": "Goiás",
-    "type": "Tropical Típico",
-    "description": "Estação chuvosa de outubro a abril e estação seca marcada de maio a setembro.",
-    "avgTemp": "22°C a 26°C",
-    "annualRainfall": "1.300 a 1.800 mm",
-    "drySeason": "Maio a Setembro"
+    "type": {
+      "pt": "Tropical Típico",
+      "en": "Typical Tropical"
+    },
+    "description": {
+      "pt": "Estação chuvosa de outubro a abril e estação seca marcada de maio a setembro.",
+      "en": "Rainy season from October to April and a distinct dry season from May to September."
+    },
+    "avgTemp": {
+      "pt": "22°C a 26°C",
+      "en": "22°C to 26°C"
+    },
+    "annualRainfall": {
+      "pt": "1.300 a 1.800 mm",
+      "en": "1,300 to 1,800 mm"
+    },
+    "drySeason": {
+      "pt": "Maio a Setembro",
+      "en": "May to September"
+    }
   },
   "MA": {
     "code": "MA",
     "name": "Maranhão",
-    "type": "Tropical e Equatorial de Transição",
-    "description": "Ponto de encontro entre a umidade amazônica e o semiárido nordestino.",
-    "avgTemp": "26°C a 28°C",
-    "annualRainfall": "1.400 a 2.400 mm",
-    "drySeason": "Julho a Novembro"
+    "type": {
+      "pt": "Tropical e Equatorial de Transição",
+      "en": "Transitional Tropical and Equatorial"
+    },
+    "description": {
+      "pt": "Ponto de encontro entre a umidade amazônica e o semiárido nordestino.",
+      "en": "Meeting point between Amazonian humidity and the northeastern semi-arid."
+    },
+    "avgTemp": {
+      "pt": "26°C a 28°C",
+      "en": "26°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "1.400 a 2.400 mm",
+      "en": "1,400 to 2,400 mm"
+    },
+    "drySeason": {
+      "pt": "Julho a Novembro",
+      "en": "July to November"
+    }
   },
   "MT": {
     "code": "MT",
     "name": "Mato Grosso",
-    "type": "Tropical Continental e Equatorial",
-    "description": "Clima quente com verões torrenciais e invernos secos com altas temperaturas.",
-    "avgTemp": "24°C a 27°C",
-    "annualRainfall": "1.500 a 2.500 mm",
-    "drySeason": "Maio a Setembro"
+    "type": {
+      "pt": "Tropical Continental e Equatorial",
+      "en": "Continental Tropical and Equatorial"
+    },
+    "description": {
+      "pt": "Clima quente com verões torrenciais e invernos secos com altas temperaturas.",
+      "en": "Hot climate with torrential summers and dry winters with high temperatures."
+    },
+    "avgTemp": {
+      "pt": "24°C a 27°C",
+      "en": "24°C to 27°C"
+    },
+    "annualRainfall": {
+      "pt": "1.500 a 2.500 mm",
+      "en": "1,500 to 2,500 mm"
+    },
+    "drySeason": {
+      "pt": "Maio a Setembro",
+      "en": "May to September"
+    }
   },
   "MS": {
     "code": "MS",
     "name": "Mato Grosso do Sul",
-    "type": "Tropical e Subtropical",
-    "description": "Verões quentes e chuvosos; invernos amenos com entradas de frentes polares no sul.",
-    "avgTemp": "20°C a 25°C",
-    "annualRainfall": "1.200 a 1.700 mm",
-    "drySeason": "Junho a Agosto"
+    "type": {
+      "pt": "Tropical e Subtropical",
+      "en": "Tropical and Subtropical"
+    },
+    "description": {
+      "pt": "Verões quentes e chuvosos; invernos amenos com entradas de frentes polares no sul.",
+      "en": "Hot and rainy summers; mild winters with polar fronts entering from the south."
+    },
+    "avgTemp": {
+      "pt": "20°C a 25°C",
+      "en": "20°C to 25°C"
+    },
+    "annualRainfall": {
+      "pt": "1.200 a 1.700 mm",
+      "en": "1,200 to 1,700 mm"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto",
+      "en": "June to August"
+    }
   },
   "MG": {
     "code": "MG",
     "name": "Minas Gerais",
-    "type": "Tropical, de Altitude e Semiárido",
-    "description": "Norte semiárido; centro/oeste de cerrado com verão úmido; sul montanhoso com invernos frios.",
-    "avgTemp": "18°C a 24°C",
-    "annualRainfall": "800 mm (Norte) a 1.800 mm (Sul)",
-    "drySeason": "Maio a Setembro"
+    "type": {
+      "pt": "Tropical, de Altitude e Semiárido",
+      "en": "Tropical, Highland, and Semi-arid"
+    },
+    "description": {
+      "pt": "Norte semiárido; centro/oeste de cerrado com verão úmido; sul montanhoso com invernos frios.",
+      "en": "Semi-arid north; cerrado center/west with humid summer; mountainous south with cold winters."
+    },
+    "avgTemp": {
+      "pt": "18°C a 24°C",
+      "en": "18°C to 24°C"
+    },
+    "annualRainfall": {
+      "pt": "800 mm (Norte) a 1.800 mm (Sul)",
+      "en": "800 mm (North) to 1,800 mm (South)"
+    },
+    "drySeason": {
+      "pt": "Maio a Setembro",
+      "en": "May to September"
+    }
   },
   "PA": {
     "code": "PA",
     "name": "Pará",
-    "type": "Equatorial Quente e Úmido",
-    "description": "Volume intenso de chuva, umidade elevada e calor permanente ao longo de todo o ano.",
-    "avgTemp": "26°C a 29°C",
-    "annualRainfall": "2.000 a 3.200 mm",
-    "drySeason": "Agosto a Novembro (estiagem curta)"
+    "type": {
+      "pt": "Equatorial Quente e Úmido",
+      "en": "Hot and Humid Equatorial"
+    },
+    "description": {
+      "pt": "Volume intenso de chuva, umidade elevada e calor permanente ao longo de todo o ano.",
+      "en": "Intense rainfall volume, high humidity, and permanent heat throughout the year."
+    },
+    "avgTemp": {
+      "pt": "26°C a 29°C",
+      "en": "26°C to 29°C"
+    },
+    "annualRainfall": {
+      "pt": "2.000 a 3.200 mm",
+      "en": "2,000 to 3,200 mm"
+    },
+    "drySeason": {
+      "pt": "Agosto a Novembro (estiagem curta)",
+      "en": "August to November (short dry season)"
+    }
   },
   "PB": {
     "code": "PB",
     "name": "Paraíba",
-    "type": "Semiárido Quente e Tropical Úmido",
-    "description": "Litoral chuvoso com mata e o interior Cariri, a região de menor pluviosidade de todo o Brasil.",
-    "avgTemp": "24°C a 28°C",
-    "annualRainfall": "350 mm (Cariri) a 1.600 mm (Litoral)",
-    "drySeason": "Junho a Janeiro"
+    "type": {
+      "pt": "Semiárido Quente e Tropical Úmido",
+      "en": "Hot Semi-arid and Humid Tropical"
+    },
+    "description": {
+      "pt": "Litoral chuvoso com mata e o interior Cariri, a região de menor pluviosidade de todo o Brasil.",
+      "en": "Rainy coast with forest and the Cariri interior, the lowest rainfall region in all of Brazil."
+    },
+    "avgTemp": {
+      "pt": "24°C a 28°C",
+      "en": "24°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "350 mm (Cariri) a 1.600 mm (Litoral)",
+      "en": "350 mm (Cariri) to 1,600 mm (Coast)"
+    },
+    "drySeason": {
+      "pt": "Junho a Janeiro",
+      "en": "June to January"
+    }
   },
   "PR": {
     "code": "PR",
     "name": "Paraná",
-    "type": "Subtropical Úmido (Cfa e Cfb)",
-    "description": "Verões amenos a quentes, invernos frios com geadas nas serras e chuvas sem estiagem marcada.",
-    "avgTemp": "16°C a 22°C",
-    "annualRainfall": "1.400 a 2.000 mm",
-    "drySeason": "Sem estação seca definida"
+    "type": {
+      "pt": "Subtropical Úmido (Cfa e Cfb)",
+      "en": "Humid Subtropical (Cfa and Cfb)"
+    },
+    "description": {
+      "pt": "Verões amenos a quentes, invernos frios com geadas nas serras e chuvas sem estiagem marcada.",
+      "en": "Mild to hot summers, cold winters with frost in the highlands, and rain without a marked dry season."
+    },
+    "avgTemp": {
+      "pt": "16°C a 22°C",
+      "en": "16°C to 22°C"
+    },
+    "annualRainfall": {
+      "pt": "1.400 a 2.000 mm",
+      "en": "1,400 to 2,000 mm"
+    },
+    "drySeason": {
+      "pt": "Sem estação seca definida",
+      "en": "No defined dry season"
+    }
   },
   "PE": {
     "code": "PE",
     "name": "Pernambuco",
-    "type": "Semiárido e Tropical Litorâneo",
-    "description": "Litoral úmido; agreste serrano e sertão semiárido sujeito a secas crônicas.",
-    "avgTemp": "23°C a 28°C",
-    "annualRainfall": "450 mm (Sertão) a 2.000 mm (Recife)",
-    "drySeason": "Agosto a Fevereiro"
+    "type": {
+      "pt": "Semiárido e Tropical Litorâneo",
+      "en": "Semi-arid and Coastal Tropical"
+    },
+    "description": {
+      "pt": "Litoral úmido; agreste serrano e sertão semiárido sujeito a secas crônicas.",
+      "en": "Humid coast; mountainous agreste and semi-arid sertão subject to chronic droughts."
+    },
+    "avgTemp": {
+      "pt": "23°C a 28°C",
+      "en": "23°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "450 mm (Sertão) a 2.000 mm (Recife)",
+      "en": "450 mm (Sertão) to 2,000 mm (Recife)"
+    },
+    "drySeason": {
+      "pt": "Agosto a Fevereiro",
+      "en": "August to February"
+    }
   },
   "PI": {
     "code": "PI",
     "name": "Piauí",
-    "type": "Semiárido e Tropical Típico",
-    "description": "Clima quente com temperaturas muito elevadas no verão; sudeste semiárido e sudoeste de cerrado.",
-    "avgTemp": "27°C a 30°C",
-    "annualRainfall": "600 mm (Sudeste) a 1.400 mm (Sudoeste)",
-    "drySeason": "Junho a Novembro"
+    "type": {
+      "pt": "Semiárido e Tropical Típico",
+      "en": "Semi-arid and Typical Tropical"
+    },
+    "description": {
+      "pt": "Clima quente com temperaturas muito elevadas no verão; sudeste semiárido e sudoeste de cerrado.",
+      "en": "Hot climate with very high summer temperatures; semi-arid southeast and cerrado southwest."
+    },
+    "avgTemp": {
+      "pt": "27°C a 30°C",
+      "en": "27°C to 30°C"
+    },
+    "annualRainfall": {
+      "pt": "600 mm (Sudeste) a 1.400 mm (Sudoeste)",
+      "en": "600 mm (Southeast) to 1,400 mm (Southwest)"
+    },
+    "drySeason": {
+      "pt": "Junho a Novembro",
+      "en": "June to November"
+    }
   },
   "RJ": {
     "code": "RJ",
     "name": "Rio de Janeiro",
-    "type": "Tropical Úmido e Tropical de Altitude",
-    "description": "Litoral quente e úmido com chuvas no verão; serra com clima ameno e nevoeiros constantes.",
-    "avgTemp": "21°C a 26°C",
-    "annualRainfall": "1.200 a 2.500 mm (Serra dos Órgãos)",
-    "drySeason": "Junho a Agosto"
+    "type": {
+      "pt": "Tropical Úmido e Tropical de Altitude",
+      "en": "Humid Tropical and Highland Tropical"
+    },
+    "description": {
+      "pt": "Litoral quente e úmido com chuvas no verão; serra com clima ameno e nevoeiros constantes.",
+      "en": "Hot and humid coast with summer rains; highlands with mild climate and constant fog."
+    },
+    "avgTemp": {
+      "pt": "21°C a 26°C",
+      "en": "21°C to 26°C"
+    },
+    "annualRainfall": {
+      "pt": "1.200 a 2.500 mm (Serra dos Órgãos)",
+      "en": "1,200 to 2,500 mm (Serra dos Órgãos)"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto",
+      "en": "June to August"
+    }
   },
   "RN": {
     "code": "RN",
     "name": "Rio Grande do Norte",
-    "type": "Semiárido e Tropical Litorâneo",
-    "description": "Litoral arejado e úmido; interior semiárido quente com alta insolação e secas frequentes.",
-    "avgTemp": "26°C a 28°C",
-    "annualRainfall": "400 mm (Seridó) a 1.400 mm (Leste)",
-    "drySeason": "Junho a Janeiro"
+    "type": {
+      "pt": "Semiárido e Tropical Litorâneo",
+      "en": "Semi-arid and Coastal Tropical"
+    },
+    "description": {
+      "pt": "Litoral arejado e úmido; interior semiárido quente com alta insolação e secas frequentes.",
+      "en": "Breezy and humid coast; hot semi-arid interior with high sunshine and frequent droughts."
+    },
+    "avgTemp": {
+      "pt": "26°C a 28°C",
+      "en": "26°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "400 mm (Seridó) a 1.400 mm (Leste)",
+      "en": "400 mm (Seridó) to 1,400 mm (East)"
+    },
+    "drySeason": {
+      "pt": "Junho a Janeiro",
+      "en": "June to January"
+    }
   },
   "RS": {
     "code": "RS",
     "name": "Rio Grande do Sul",
-    "type": "Subtropical Úmido (Cfa e Cfb)",
-    "description": "Quatro estações bem definidas, verões quentes, invernos frios com geadas e eventos de chuvas extremas.",
-    "avgTemp": "15°C a 20°C",
-    "annualRainfall": "1.300 a 1.900 mm",
-    "drySeason": "Sem seca sazonal rígida (estiagens ligadas ao La Niña)"
+    "type": {
+      "pt": "Subtropical Úmido (Cfa e Cfb)",
+      "en": "Humid Subtropical (Cfa and Cfb)"
+    },
+    "description": {
+      "pt": "Quatro estações bem definidas, verões quentes, invernos frios com geadas e eventos de chuvas extremas.",
+      "en": "Four well-defined seasons, hot summers, cold winters with frost, and extreme rainfall events."
+    },
+    "avgTemp": {
+      "pt": "15°C a 20°C",
+      "en": "15°C to 20°C"
+    },
+    "annualRainfall": {
+      "pt": "1.300 a 1.900 mm",
+      "en": "1,300 to 1,900 mm"
+    },
+    "drySeason": {
+      "pt": "Sem seca sazonal rígida (estiagens ligadas ao La Niña)",
+      "en": "No strict seasonal drought (droughts linked to La Niña)"
+    }
   },
   "RO": {
     "code": "RO",
     "name": "Rondônia",
-    "type": "Equatorial e Tropical Úmido",
-    "description": "Quente e chuvoso no verão, com estiagem curta e expressiva entre junho e agosto.",
-    "avgTemp": "24°C a 27°C",
-    "annualRainfall": "1.800 a 2.300 mm",
-    "drySeason": "Junho a Agosto"
+    "type": {
+      "pt": "Equatorial e Tropical Úmido",
+      "en": "Equatorial and Humid Tropical"
+    },
+    "description": {
+      "pt": "Quente e chuvoso no verão, com estiagem curta e expressiva entre junho e agosto.",
+      "en": "Hot and rainy in summer, with a short and pronounced dry season between June and August."
+    },
+    "avgTemp": {
+      "pt": "24°C a 27°C",
+      "en": "24°C to 27°C"
+    },
+    "annualRainfall": {
+      "pt": "1.800 a 2.300 mm",
+      "en": "1,800 to 2,300 mm"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto",
+      "en": "June to August"
+    }
   },
   "RR": {
     "code": "RR",
     "name": "Roraima",
-    "type": "Equatorial e Tropical com Estação Seca",
-    "description": "Regime invertido de chuvas em relação ao restante do Brasil (chuvas concentradas de mai a ago).",
-    "avgTemp": "26°C a 29°C",
-    "annualRainfall": "1.500 a 2.300 mm",
-    "drySeason": "Dezembro a Março"
+    "type": {
+      "pt": "Equatorial e Tropical com Estação Seca",
+      "en": "Equatorial and Tropical with Dry Season"
+    },
+    "description": {
+      "pt": "Regime invertido de chuvas em relação ao restante do Brasil (chuvas concentradas de mai a ago).",
+      "en": "Inverted rainfall regime compared to the rest of Brazil (rains concentrated from May to Aug)."
+    },
+    "avgTemp": {
+      "pt": "26°C a 29°C",
+      "en": "26°C to 29°C"
+    },
+    "annualRainfall": {
+      "pt": "1.500 a 2.300 mm",
+      "en": "1,500 to 2,300 mm"
+    },
+    "drySeason": {
+      "pt": "Dezembro a Março",
+      "en": "December to March"
+    }
   },
   "SC": {
     "code": "SC",
     "name": "Santa Catarina",
-    "type": "Subtropical Úmido (Cfa e Cfb)",
-    "description": "Clima ameno, invernos frios com geadas e neve nas serras; chuvas regulares o ano todo.",
-    "avgTemp": "15°C a 20°C",
-    "annualRainfall": "1.400 a 2.100 mm",
-    "drySeason": "Sem estação seca"
+    "type": {
+      "pt": "Subtropical Úmido (Cfa e Cfb)",
+      "en": "Humid Subtropical (Cfa and Cfb)"
+    },
+    "description": {
+      "pt": "Clima ameno, invernos frios com geadas e neve nas serras; chuvas regulares o ano todo.",
+      "en": "Mild climate, cold winters with frost and snow in the highlands; regular rain all year round."
+    },
+    "avgTemp": {
+      "pt": "15°C a 20°C",
+      "en": "15°C to 20°C"
+    },
+    "annualRainfall": {
+      "pt": "1.400 a 2.100 mm",
+      "en": "1,400 to 2,100 mm"
+    },
+    "drySeason": {
+      "pt": "Sem estação seca",
+      "en": "No dry season"
+    }
   },
   "SP": {
     "code": "SP",
     "name": "São Paulo",
-    "type": "Tropical de Altitude e Subtropical",
-    "description": "Litoral muito chuvoso; planalto com verões quentes e chuvosos e invernos secos.",
-    "avgTemp": "18°C a 23°C",
-    "annualRainfall": "1.200 a 2.500 mm (Litoral/Serra)",
-    "drySeason": "Junho a Agosto no Interior"
+    "type": {
+      "pt": "Tropical de Altitude e Subtropical",
+      "en": "Highland Tropical and Subtropical"
+    },
+    "description": {
+      "pt": "Litoral muito chuvoso; planalto com verões quentes e chuvosos e invernos secos.",
+      "en": "Very rainy coast; plateau with hot, rainy summers and dry winters."
+    },
+    "avgTemp": {
+      "pt": "18°C a 23°C",
+      "en": "18°C to 23°C"
+    },
+    "annualRainfall": {
+      "pt": "1.200 a 2.500 mm (Litoral/Serra)",
+      "en": "1,200 to 2,500 mm (Coast/Highlands)"
+    },
+    "drySeason": {
+      "pt": "Junho a Agosto no Interior",
+      "en": "June to August in the Interior"
+    }
   },
   "SE": {
     "code": "SE",
     "name": "Sergipe",
-    "type": "Tropical Úmido e Semiárido",
-    "description": "Litoral úmido com chuvas de outono/inverno; semiárido sertanejo ao longo do Baixo São Francisco.",
-    "avgTemp": "25°C a 28°C",
-    "annualRainfall": "500 mm (Sertão) a 1.600 mm (Litoral)",
-    "drySeason": "Setembro a Fevereiro"
+    "type": {
+      "pt": "Tropical Úmido e Semiárido",
+      "en": "Humid Tropical and Semi-arid"
+    },
+    "description": {
+      "pt": "Litoral úmido com chuvas de outono/inverno; semiárido sertanejo ao longo do Baixo São Francisco.",
+      "en": "Humid coast with autumn/winter rains; semi-arid sertão along the Lower São Francisco."
+    },
+    "avgTemp": {
+      "pt": "25°C a 28°C",
+      "en": "25°C to 28°C"
+    },
+    "annualRainfall": {
+      "pt": "500 mm (Sertão) a 1.600 mm (Litoral)",
+      "en": "500 mm (Sertão) to 1,600 mm (Coast)"
+    },
+    "drySeason": {
+      "pt": "Setembro a Fevereiro",
+      "en": "September to February"
+    }
   },
   "TO": {
     "code": "TO",
     "name": "Tocantins",
-    "type": "Tropical com Estação Seca Pronunciada",
-    "description": "Altas temperaturas com 5 meses de seca rigorosa e verões torrenciais.",
-    "avgTemp": "26°C a 30°C",
-    "annualRainfall": "1.400 a 1.900 mm",
-    "drySeason": "Maio a Setembro"
+    "type": {
+      "pt": "Tropical com Estação Seca Pronunciada",
+      "en": "Tropical with Pronounced Dry Season"
+    },
+    "description": {
+      "pt": "Altas temperaturas com 5 meses de seca rigorosa e verões torrenciais.",
+      "en": "High temperatures with 5 months of severe drought and torrential summers."
+    },
+    "avgTemp": {
+      "pt": "26°C a 30°C",
+      "en": "26°C to 30°C"
+    },
+    "annualRainfall": {
+      "pt": "1.400 a 1.900 mm",
+      "en": "1,400 to 1,900 mm"
+    },
+    "drySeason": {
+      "pt": "Maio a Setembro",
+      "en": "May to September"
+    }
   }
 }

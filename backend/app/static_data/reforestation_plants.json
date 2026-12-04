@@ -2,1053 +2,2592 @@
   "AC": {
     "code": "AC",
     "name": "Acre",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Implantar Sistemas Agroflorestais (SAFs) com espécies nativas de alto valor",
-      "Priorizar recuperação de Matas Ciliares nas bacias dos rios Acre e Juruá",
-      "Uso de espécies fixadoras de nitrogênio em pastagens degradadas"
+      {
+        "pt": "Implantar Sistemas Agroflorestais (SAFs) com espécies nativas de alto valor",
+        "en": "Implement Agroforestry Systems (SAFs) with high-value native species"
+      },
+      {
+        "pt": "Priorizar recuperação de Matas Ciliares nas bacias dos rios Acre e Juruá",
+        "en": "Prioritize recovery of Riparian Forests in the Acre and Juruá river basins"
+      },
+      {
+        "pt": "Uso de espécies fixadoras de nitrogênio em pastagens degradadas",
+        "en": "Use nitrogen-fixing species in degraded pastures"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Castanheira-do-Brasil",
         "scientificName": "Bertholletia excelsa",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Produção sustentável de castanhas, retenção massiva de carbono e restauração de dossel florestal.",
-        "description": "Árvore monumental nativa da Amazônia, protegida por lei e essencial para a fauna.",
-        "idealSoil": "Solos profundos e bem drenados (Latossolos)"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Produção sustentável de castanhas, retenção massiva de carbono e restauração de dossel florestal.",
+          "en": "Sustainable nut production, massive carbon retention, and forest canopy restoration."
+        },
+        "description": {
+          "pt": "Árvore monumental nativa da Amazônia, protegida por lei e essencial para a fauna.",
+          "en": "Monumental tree native to the Amazon, protected by law and essential for wildlife."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e bem drenados (Latossolos)",
+          "en": "Deep, well-drained soils (Oxisols)"
+        }
       },
       {
         "name": "Seringueira",
         "scientificName": "Hevea brasiliensis",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Geração de renda com látex, rápida cobertura de solo e preservação hídrica.",
-        "description": "Símbolo histórico do Acre, ideal para consórcios agroflorestais.",
-        "idealSoil": "Solos argilosos e úmidos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Geração de renda com látex, rápida cobertura de solo e preservação hídrica.",
+          "en": "Income generation with latex, rapid soil cover, and water preservation."
+        },
+        "description": {
+          "pt": "Símbolo histórico do Acre, ideal para consórcios agroflorestais.",
+          "en": "Historical symbol of Acre, ideal for agroforestry intercropping."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e úmidos",
+          "en": "Clayey and humid soils"
+        }
       },
       {
         "name": "Açaí-da-Mata",
         "scientificName": "Euterpe precatoria",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Alimento para avifauna, contenção de encostas e recuperação de várzeas.",
-        "description": "Palmeira solitária nativa de fácil adaptação em áreas úmidas e reflorestamento de igarapés.",
-        "idealSoil": "Solos úmidos e ricos em matéria orgânica"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Alimento para avifauna, contenção de encostas e recuperação de várzeas.",
+          "en": "Food for birdlife, slope stabilization, and floodplain recovery."
+        },
+        "description": {
+          "pt": "Palmeira solitária nativa de fácil adaptação em áreas úmidas e reflorestamento de igarapés.",
+          "en": "Native solitary palm easily adapted to wetlands and stream reforestation."
+        },
+        "idealSoil": {
+          "pt": "Solos úmidos e ricos em matéria orgânica",
+          "en": "Humid soils rich in organic matter"
+        }
       }
     ]
   },
   "AL": {
     "code": "AL",
     "name": "Alagoas",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Criação de corredores ecológicos na Zona da Mata",
-      "Técnicas de contenção de erosão e terraceamento no Sertão",
-      "Reintrodução de espécies endêmicas da Mata Atlântica Nordestina"
+      {
+        "pt": "Criação de corredores ecológicos na Zona da Mata",
+        "en": "Creation of ecological corridors in the Zona da Mata"
+      },
+      {
+        "pt": "Técnicas de contenção de erosão e terraceamento no Sertão",
+        "en": "Erosion containment and terracing techniques in the Sertão"
+      },
+      {
+        "pt": "Reintrodução de espécies endêmicas da Mata Atlântica Nordestina",
+        "en": "Reintroduction of endemic species of the Northeastern Atlantic Forest"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Pau-Brasil",
         "scientificName": "Paubrasilia echinata",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Restauração da Mata Atlântica original, conservação genética e atrativo para polinizadores.",
-        "description": "Árvore símbolo nacional, nativa da floresta estacional e ombrófila costeira.",
-        "idealSoil": "Solos profundos e bem drenados"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Restauração da Mata Atlântica original, conservação genética e atrativo para polinizadores.",
+          "en": "Restoration of the original Atlantic Forest, genetic conservation, and pollinator attraction."
+        },
+        "description": {
+          "pt": "Árvore símbolo nacional, nativa da floresta estacional e ombrófila costeira.",
+          "en": "National symbol tree, native to seasonal and coastal ombrophilous forests."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e bem drenados",
+          "en": "Deep, well-drained soils"
+        }
       },
       {
         "name": "Umbuzeiro",
         "scientificName": "Spondias tuberosa",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Reserva hídrica subterrânea, combate severo à desertificação e segurança alimentar.",
-        "description": "A \"árvore sagrada do sertão\", acumula água em batatas subterrâneas.",
-        "idealSoil": "Solos secos, pedregosos ou arenosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Reserva hídrica subterrânea, combate severo à desertificação e segurança alimentar.",
+          "en": "Underground water reserve, severe desertification combat, and food security."
+        },
+        "description": {
+          "pt": "A \"árvore sagrada do sertão\", acumula água em batatas subterrâneas.",
+          "en": "The \"sacred tree of the sertão\", stores water in underground tubers."
+        },
+        "idealSoil": {
+          "pt": "Solos secos, pedregosos ou arenosos",
+          "en": "Dry, stony, or sandy soils"
+        }
       },
       {
         "name": "Craibeira",
         "scientificName": "Tabebuia aurea",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Sombra, fixação de margens de rios temporários e exuberante florada amarela.",
-        "description": "Árvore símbolo de Alagoas, muito resistente ao estresse hídrico.",
-        "idealSoil": "Várzeas e solos aluviais"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Sombra, fixação de margens de rios temporários e exuberante florada amarela.",
+          "en": "Shade, stabilization of temporary riverbanks, and exuberant yellow flowering."
+        },
+        "description": {
+          "pt": "Árvore símbolo de Alagoas, muito resistente ao estresse hídrico.",
+          "en": "Symbol tree of Alagoas, very resistant to water stress."
+        },
+        "idealSoil": {
+          "pt": "Várzeas e solos aluviais",
+          "en": "Floodplains and alluvial soils"
+        }
       }
     ]
   },
   "AP": {
     "code": "AP",
     "name": "Amapá",
-    "priorityLevel": "Média",
+    "priorityLevel": {
+      "pt": "Média",
+      "en": "Medium"
+    },
     "ecologicalGuidelines": [
-      "Recuperação de áreas de manguezais e restingas",
-      "Restauração de antigas clareiras com bioengenharia",
-      "Enriquecimento de florestas secundárias (capoeiras)"
+      {
+        "pt": "Recuperação de áreas de manguezais e restingas",
+        "en": "Recovery of mangrove and restinga areas"
+      },
+      {
+        "pt": "Restauração de antigas clareiras com bioengenharia",
+        "en": "Restoration of old clearings with bioengineering"
+      },
+      {
+        "pt": "Enriquecimento de florestas secundárias (capoeiras)",
+        "en": "Enrichment of secondary forests (capoeiras)"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Andiroba",
         "scientificName": "Carapa guianensis",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Óleo medicinal de alto valor, tolerância a inundações e recomposição de várzeas.",
-        "description": "Árvore de grande porte muito valorizada pelas comunidades ribeirinhas.",
-        "idealSoil": "Solos alagados ou margens fluviais"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Óleo medicinal de alto valor, tolerância a inundações e recomposição de várzeas.",
+          "en": "High-value medicinal oil, flood tolerance, and floodplain restoration."
+        },
+        "description": {
+          "pt": "Árvore de grande porte muito valorizada pelas comunidades ribeirinhas.",
+          "en": "Large tree highly valued by riverside communities."
+        },
+        "idealSoil": {
+          "pt": "Solos alagados ou margens fluviais",
+          "en": "Waterlogged soils or riverbanks"
+        }
       },
       {
         "name": "Pracaxi",
         "scientificName": "Pentaclethra macroloba",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Fixação de nitrogênio, sementes ricas em óleos nobres e rápida cobertura.",
-        "description": "Espécie-chave em ecossistemas estuarinos e florestas inundáveis.",
-        "idealSoil": "Solos úmidos e argilosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio, sementes ricas em óleos nobres e rápida cobertura.",
+          "en": "Nitrogen fixation, seeds rich in noble oils, and rapid cover."
+        },
+        "description": {
+          "pt": "Espécie-chave em ecossistemas estuarinos e florestas inundáveis.",
+          "en": "Keystone species in estuarine ecosystems and flooded forests."
+        },
+        "idealSoil": {
+          "pt": "Solos úmidos e argilosos",
+          "en": "Humid and clayey soils"
+        }
       },
       {
         "name": "Ucuúba",
         "scientificName": "Virola surinamensis",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Espécie ameaçada, restauração de matas ciliares e manteiga vegetal.",
-        "description": "Nativa das várzeas amazônicas, essencial para a fauna de igapó.",
-        "idealSoil": "Solos inundáveis"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Espécie ameaçada, restauração de matas ciliares e manteiga vegetal.",
+          "en": "Threatened species, riparian forest restoration, and vegetable butter."
+        },
+        "description": {
+          "pt": "Nativa das várzeas amazônicas, essencial para a fauna de igapó.",
+          "en": "Native to Amazonian floodplains, essential for igapó wildlife."
+        },
+        "idealSoil": {
+          "pt": "Solos inundáveis",
+          "en": "Floodable soils"
+        }
       }
     ]
   },
   "AM": {
     "code": "AM",
     "name": "Amazonas",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Restauração emergencial do arco sul amazônico (AMACRO)",
-      "Fomento a cadeias sustentáveis de produtos não madeireiros",
-      "Reconexão de corredores ecológicos entre TIs e UCs"
+      {
+        "pt": "Restauração emergencial do arco sul amazônico (AMACRO)",
+        "en": "Emergency restoration of the southern Amazon arc (AMACRO)"
+      },
+      {
+        "pt": "Fomento a cadeias sustentáveis de produtos não madeireiros",
+        "en": "Promotion of sustainable non-timber forest product chains"
+      },
+      {
+        "pt": "Reconexão de corredores ecológicos entre TIs e UCs",
+        "en": "Reconnection of ecological corridors between Indigenous Lands and Conservation Units"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Sumaúma",
         "scientificName": "Ceiba pentandra",
-        "type": "Clímax",
-        "growthRate": "Rápido",
-        "benefits": "Regulação de microclima e umidade, abrigo para centenas de espécies e biomassa massiva.",
-        "description": "A rainha da floresta, uma das maiores árvores do planeta.",
-        "idealSoil": "Solos profundos e várzeas"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Regulação de microclima e umidade, abrigo para centenas de espécies e biomassa massiva.",
+          "en": "Microclimate and humidity regulation, shelter for hundreds of species, and massive biomass."
+        },
+        "description": {
+          "pt": "A rainha da floresta, uma das maiores árvores do planeta.",
+          "en": "The queen of the forest, one of the largest trees on the planet."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e várzeas",
+          "en": "Deep soils and floodplains"
+        }
       },
       {
         "name": "Copaíba",
         "scientificName": "Copaifera multijuga",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Óleo-resina de alto valor curativo, fixação duradoura de carbono.",
-        "description": "Árvore nobre de dossel contínuo, pilar da biodiversidade florestal.",
-        "idealSoil": "Solos argilosos e terra firme"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Óleo-resina de alto valor curativo, fixação duradoura de carbono.",
+          "en": "High-healing-value oleoresin, lasting carbon fixation."
+        },
+        "description": {
+          "pt": "Árvore nobre de dossel contínuo, pilar da biodiversidade florestal.",
+          "en": "Noble continuous-canopy tree, pillar of forest biodiversity."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e terra firme",
+          "en": "Clayey soils and terra firme"
+        }
       },
       {
         "name": "Ingá-Cipó",
         "scientificName": "Inga edulis",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Fixação intensa de nitrogênio, sombreamento rápido de clareiras e frutos comestíveis.",
-        "description": "Pioneira imbatível na recuperação inicial de solos compactados e SAFs.",
-        "idealSoil": "Adapta-se a solos ácidos e degradados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Fixação intensa de nitrogênio, sombreamento rápido de clareiras e frutos comestíveis.",
+          "en": "Intense nitrogen fixation, rapid shading of clearings, and edible fruits."
+        },
+        "description": {
+          "pt": "Pioneira imbatível na recuperação inicial de solos compactados e SAFs.",
+          "en": "Unbeatable pioneer in the initial recovery of compacted soils and SAFs."
+        },
+        "idealSoil": {
+          "pt": "Adapta-se a solos ácidos e degradados",
+          "en": "Adapts to acidic and degraded soils"
+        }
       }
     ]
   },
   "BA": {
     "code": "BA",
     "name": "Bahia",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Recuperação de nascentes das bacias do São Francisco e Paraguaçu",
-      "Implantação de quebra-ventos biológicos e barragens sucessivas de retenção",
-      "Reflorestamento consorciado através do sistema agroflorestal Cabruca no sul"
+      {
+        "pt": "Recuperação de nascentes das bacias do São Francisco e Paraguaçu",
+        "en": "Recovery of springs in the São Francisco and Paraguaçu basins"
+      },
+      {
+        "pt": "Implantação de quebra-ventos biológicos e barragens sucessivas de retenção",
+        "en": "Implementation of biological windbreaks and successive retention dams"
+      },
+      {
+        "pt": "Reflorestamento consorciado através do sistema agroflorestal Cabruca no sul",
+        "en": "Intercropped reforestation through the Cabruca agroforestry system in the south"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Juazeiro",
         "scientificName": "Sarcomphalus joazeiro",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Mantém folhas verdes na seca extrema, fixa solos áridos e fornece frutos para a fauna.",
-        "description": "Símbolo de resistência do sertão, com raízes de até 15 metros.",
-        "idealSoil": "Solos secos, pedregosos e arenosos"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Mantém folhas verdes na seca extrema, fixa solos áridos e fornece frutos para a fauna.",
+          "en": "Keeps green leaves in extreme drought, stabilizes arid soils, and provides fruit for wildlife."
+        },
+        "description": {
+          "pt": "Símbolo de resistência do sertão, com raízes de até 15 metros.",
+          "en": "Symbol of sertão resilience, with roots up to 15 meters deep."
+        },
+        "idealSoil": {
+          "pt": "Solos secos, pedregosos e arenosos",
+          "en": "Dry, stony, and sandy soils"
+        }
       },
       {
         "name": "Aroeira-do-Sertão",
         "scientificName": "Myracrodruon urundeuva",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Madeira incorruptível, alta resiliência a solos erodidos e excelente melífera.",
-        "description": "Árvore nobre de proteção rigorosa contra desmatamento.",
-        "idealSoil": "Solos calcários e encostas secas"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Madeira incorruptível, alta resiliência a solos erodidos e excelente melífera.",
+          "en": "Incorruptible wood, high resilience to eroded soils, and excellent melliferous species."
+        },
+        "description": {
+          "pt": "Árvore nobre de proteção rigorosa contra desmatamento.",
+          "en": "Noble tree under strict protection against deforestation."
+        },
+        "idealSoil": {
+          "pt": "Solos calcários e encostas secas",
+          "en": "Calcareous soils and dry slopes"
+        }
       },
       {
         "name": "Ipê-Roxo-da-Mata",
         "scientificName": "Handroanthus impetiginosus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Floração ornamental de inverno, restauração de áreas de transição e apoio a polinizadores.",
-        "description": "Árvore de tronco reto com deslumbrante copa púrpura.",
-        "idealSoil": "Solos bem drenados"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Floração ornamental de inverno, restauração de áreas de transição e apoio a polinizadores.",
+          "en": "Winter ornamental flowering, restoration of transition areas, and pollinator support."
+        },
+        "description": {
+          "pt": "Árvore de tronco reto com deslumbrante copa púrpura.",
+          "en": "Straight-trunked tree with a dazzling purple crown."
+        },
+        "idealSoil": {
+          "pt": "Solos bem drenados",
+          "en": "Well-drained soils"
+        }
       }
     ]
   },
   "CE": {
     "code": "CE",
     "name": "Ceará",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Bioengenharia com curvas de nível e barramentos de pedra em Irauçuba",
-      "Preservação dos \"brejos de altitude\" (Guaramiranga, Baturité)",
-      "Mudas nativas irrigadas com microaçudes de retenção pluvial"
+      {
+        "pt": "Bioengenharia com curvas de nível e barramentos de pedra em Irauçuba",
+        "en": "Bioengineering with contour lines and stone check dams in Irauçuba"
+      },
+      {
+        "pt": "Preservação dos \"brejos de altitude\" (Guaramiranga, Baturité)",
+        "en": "Preservation of highland humid enclaves (\"brejos de altitude\" - Guaramiranga, Baturité)"
+      },
+      {
+        "pt": "Mudas nativas irrigadas com microaçudes de retenção pluvial",
+        "en": "Native seedlings irrigated with rainwater retention micro-reservoirs"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Carnaúba (Árvore da Vida)",
         "scientificName": "Copernicia prunifera",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Protege calhas fluviais do assoreamento, cera sustentável e altíssima rusticidade.",
-        "description": "Símbolo cearense que sobrevive a ciclos de inundação e secas bravas.",
-        "idealSoil": "Solos aluviais e várzeas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Protege calhas fluviais do assoreamento, cera sustentável e altíssima rusticidade.",
+          "en": "Protects river channels from siltation, sustainable wax, and extremely high hardiness."
+        },
+        "description": {
+          "pt": "Símbolo cearense que sobrevive a ciclos de inundação e secas bravas.",
+          "en": "Ceará symbol that survives cycles of flooding and severe droughts."
+        },
+        "idealSoil": {
+          "pt": "Solos aluviais e várzeas",
+          "en": "Alluvial soils and floodplains"
+        }
       },
       {
         "name": "Sabiá",
         "scientificName": "Mimosa caesalpiniifolia",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Fixação de nitrogênio, regeneração acelerada de solos degradados e excelente rebrota.",
-        "description": "Pioneira nativa imprescindível para recomposição florestal no semiárido.",
-        "idealSoil": "Solos pobres, degradados e pedregosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio, regeneração acelerada de solos degradados e excelente rebrota.",
+          "en": "Nitrogen fixation, accelerated regeneration of degraded soils, and excellent resprouting."
+        },
+        "description": {
+          "pt": "Pioneira nativa imprescindível para recomposição florestal no semiárido.",
+          "en": "Essential native pioneer for forest restoration in the semi-arid."
+        },
+        "idealSoil": {
+          "pt": "Solos pobres, degradados e pedregosos",
+          "en": "Poor, degraded, and stony soils"
+        }
       },
       {
         "name": "Mandacaru",
         "scientificName": "Cereus jamacaru",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Retém umidade subterrânea, pioneira em solos rochosos e alimento hídrico para fauna.",
-        "description": "Cacto colunar icônico que coloniza terrenos áridos desprovidos de terra arável.",
-        "idealSoil": "Solos rasos e pedregosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Retém umidade subterrânea, pioneira em solos rochosos e alimento hídrico para fauna.",
+          "en": "Retains underground moisture, pioneer in rocky soils, and water-rich food for wildlife."
+        },
+        "description": {
+          "pt": "Cacto colunar icônico que coloniza terrenos áridos desprovidos de terra arável.",
+          "en": "Iconic columnar cactus that colonizes arid lands devoid of arable soil."
+        },
+        "idealSoil": {
+          "pt": "Solos rasos e pedregosos",
+          "en": "Shallow and stony soils"
+        }
       }
     ]
   },
   "DF": {
     "code": "DF",
     "name": "Distrito Federal",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração das matas de galeria para segurança hídrica",
-      "Paisagismo urbano com espécies nativas do Cerrado",
-      "Substituição de gramíneas exóticas por vegetação nativa do bioma"
+      {
+        "pt": "Restauração das matas de galeria para segurança hídrica",
+        "en": "Restoration of gallery forests for water security"
+      },
+      {
+        "pt": "Paisagismo urbano com espécies nativas do Cerrado",
+        "en": "Urban landscaping with native Cerrado species"
+      },
+      {
+        "pt": "Substituição de gramíneas exóticas por vegetação nativa do bioma",
+        "en": "Replacement of exotic grasses with native biome vegetation"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Pequizeiro",
         "scientificName": "Caryocar brasiliense",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Símbolo culinário e ecológico, casca resistente ao fogo e frutos nutritivos.",
-        "description": "Árvore de galhos retorcidos adaptada aos solos ácidos do Planalto Central.",
-        "idealSoil": "Latossolos vermelhos profundos"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Símbolo culinário e ecológico, casca resistente ao fogo e frutos nutritivos.",
+          "en": "Culinary and ecological symbol, fire-resistant bark, and nutritious fruits."
+        },
+        "description": {
+          "pt": "Árvore de galhos retorcidos adaptada aos solos ácidos do Planalto Central.",
+          "en": "Tree with twisted branches adapted to the acidic soils of the Central Plateau."
+        },
+        "idealSoil": {
+          "pt": "Latossolos vermelhos profundos",
+          "en": "Deep red Oxisols"
+        }
       },
       {
         "name": "Ipê-Amarelo-do-Cerrado",
         "scientificName": "Handroanthus ochraceus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Floração magnífica na estiagem de agosto/setembro, polinização e beleza cênica.",
-        "description": "A árvore mais fotografada de Brasília.",
-        "idealSoil": "Solos bem drenados"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Floração magnífica na estiagem de agosto/setembro, polinização e beleza cênica.",
+          "en": "Magnificent flowering in the August/September dry season, pollination, and scenic beauty."
+        },
+        "description": {
+          "pt": "A árvore mais fotografada de Brasília.",
+          "en": "The most photographed tree in Brasília."
+        },
+        "idealSoil": {
+          "pt": "Solos bem drenados",
+          "en": "Well-drained soils"
+        }
       },
       {
         "name": "Buriti",
         "scientificName": "Mauritia flexuosa",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Árvore indicadora de água, garante a sobrevivência de veredas e nascentes.",
-        "description": "Palmeira soberba indispensável para o equilíbrio hidrológico do Cerrado.",
-        "idealSoil": "Solos saturados em água (veredas)"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Árvore indicadora de água, garante a sobrevivência de veredas e nascentes.",
+          "en": "Water-indicator tree, ensures the survival of palm swamps (veredas) and springs."
+        },
+        "description": {
+          "pt": "Palmeira soberba indispensável para o equilíbrio hidrológico do Cerrado.",
+          "en": "Superb palm indispensable for the hydrological balance of the Cerrado."
+        },
+        "idealSoil": {
+          "pt": "Solos saturados em água (veredas)",
+          "en": "Water-saturated soils (veredas)"
+        }
       }
     ]
   },
   "ES": {
     "code": "ES",
     "name": "Espírito Santo",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração das sub-bacias do Rio Doce e Santa Maria da Vitória",
-      "Consórcios de café conilon com árvores nativas de sombra",
-      "Conexão de fragmentos da Floresta de Tabuleiros"
+      {
+        "pt": "Restauração das sub-bacias do Rio Doce e Santa Maria da Vitória",
+        "en": "Restoration of the Doce and Santa Maria da Vitória river sub-basins"
+      },
+      {
+        "pt": "Consórcios de café conilon com árvores nativas de sombra",
+        "en": "Conilon coffee intercropping with native shade trees"
+      },
+      {
+        "pt": "Conexão de fragmentos da Floresta de Tabuleiros",
+        "en": "Connection of Tableland Forest fragments"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Jequitibá-Rosa",
         "scientificName": "Cariniana legalis",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "O gigante da Mata Atlântica capixaba, retenção maciça de carbono e abrigo de epífitas.",
-        "description": "Árvore secular de grande imponência e valor biológico.",
-        "idealSoil": "Solos profundos e férteis"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "O gigante da Mata Atlântica capixaba, retenção maciça de carbono e abrigo de epífitas.",
+          "en": "The giant of Espírito Santo Atlantic Forest, massive carbon retention, and epiphyte shelter."
+        },
+        "description": {
+          "pt": "Árvore secular de grande imponência e valor biológico.",
+          "en": "Centuries-old tree of great grandeur and biological value."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e férteis",
+          "en": "Deep and fertile soils"
+        }
       },
       {
         "name": "Palmito-Juçara",
         "scientificName": "Euterpe edulis",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Alimento primário para mais de 50 espécies de pássaros e mamíferos.",
-        "description": "Espécie-chave ameaçada, hoje preservada pelo extrativismo da polpa de seu fruto.",
-        "idealSoil": "Subosque úmido e sombreado"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Alimento primário para mais de 50 espécies de pássaros e mamíferos.",
+          "en": "Primary food for over 50 species of birds and mammals."
+        },
+        "description": {
+          "pt": "Espécie-chave ameaçada, hoje preservada pelo extrativismo da polpa de seu fruto.",
+          "en": "Threatened keystone species, today preserved through sustainable fruit pulp harvesting."
+        },
+        "idealSoil": {
+          "pt": "Subosque úmido e sombreado",
+          "en": "Humid and shaded understory"
+        }
       },
       {
         "name": "Embaúba-Prateada",
         "scientificName": "Cecropia hololeuca",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Folhas prateadas, rápido fechamento de clareiras e atração intensa de fauna dispersora.",
-        "description": "Árvore de transição típica das encostas da serra capixaba.",
-        "idealSoil": "Solos degradados e bordas florestais"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Folhas prateadas, rápido fechamento de clareiras e atração intensa de fauna dispersora.",
+          "en": "Silvery leaves, rapid clearing closure, and intense attraction of seed-dispersing fauna."
+        },
+        "description": {
+          "pt": "Árvore de transição típica das encostas da serra capixaba.",
+          "en": "Typical transition tree of the Espírito Santo mountain slopes."
+        },
+        "idealSoil": {
+          "pt": "Solos degradados e bordas florestais",
+          "en": "Degraded soils and forest edges"
+        }
       }
     ]
   },
   "GO": {
     "code": "GO",
     "name": "Goiás",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Proteção das nascentes do Planalto Central que alimentam o Tocantins, Paraná e São Francisco",
-      "Contenção física e vegetal de voçorocas",
-      "Integração Lavoura-Pecuária-Floresta (ILPF) com essências nativas"
+      {
+        "pt": "Proteção das nascentes do Planalto Central que alimentam o Tocantins, Paraná e São Francisco",
+        "en": "Protection of Central Plateau springs feeding the Tocantins, Paraná, and São Francisco rivers"
+      },
+      {
+        "pt": "Contenção física e vegetal de voçorocas",
+        "en": "Physical and vegetative containment of gullies"
+      },
+      {
+        "pt": "Integração Lavoura-Pecuária-Floresta (ILPF) com essências nativas",
+        "en": "Crop-Livestock-Forest Integration (ILPF) with native species"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Baru",
         "scientificName": "Dipteryx alata",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Castanha nobre comestível, fixação biológica de nitrogênio e enriquecimento de pastos.",
-        "description": "Árvore de copa frondosa que mantém sombra densa nos meses secos.",
-        "idealSoil": "Solos profundos e argilosos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Castanha nobre comestível, fixação biológica de nitrogênio e enriquecimento de pastos.",
+          "en": "Edible noble nut, biological nitrogen fixation, and pasture enrichment."
+        },
+        "description": {
+          "pt": "Árvore de copa frondosa que mantém sombra densa nos meses secos.",
+          "en": "Leafy-crowned tree that maintains dense shade during dry months."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e argilosos",
+          "en": "Deep and clayey soils"
+        }
       },
       {
         "name": "Jatobá-do-Cerrado",
         "scientificName": "Hymenaea stigonocarpa",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Resina nobre, frutos nutritivos para fauna silvestre e raízes profundas.",
-        "description": "Tronco suberoso com incrível resistência ao fogo natural.",
-        "idealSoil": "Solos bem drenados"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Resina nobre, frutos nutritivos para fauna silvestre e raízes profundas.",
+          "en": "Noble resin, nutritious fruits for wildlife, and deep roots."
+        },
+        "description": {
+          "pt": "Tronco suberoso com incrível resistência ao fogo natural.",
+          "en": "Corky trunk with incredible resistance to natural fire."
+        },
+        "idealSoil": {
+          "pt": "Solos bem drenados",
+          "en": "Well-drained soils"
+        }
       },
       {
         "name": "Mutamba",
         "scientificName": "Guazuma ulmifolia",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Pioneira rústica, forragem para animais durante secas e melífera.",
-        "description": "Excelente para iniciar a cobertura verde em solos compactados.",
-        "idealSoil": "Solos degradados e pastagens abandonadas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Pioneira rústica, forragem para animais durante secas e melífera.",
+          "en": "Hardy pioneer, forage for animals during droughts, and melliferous."
+        },
+        "description": {
+          "pt": "Excelente para iniciar a cobertura verde em solos compactados.",
+          "en": "Excellent for initiating green cover on compacted soils."
+        },
+        "idealSoil": {
+          "pt": "Solos degradados e pastagens abandonadas",
+          "en": "Degraded soils and abandoned pastures"
+        }
       }
     ]
   },
   "MA": {
     "code": "MA",
     "name": "Maranhão",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Preservação da Zona dos Cocais como amortecedor ecológico",
-      "Controle do desmatamento no sul do estado",
-      "Recuperação de mangues da Reentrâncias Maranhenses"
+      {
+        "pt": "Preservação da Zona dos Cocais como amortecedor ecológico",
+        "en": "Preservation of the Babassu Palm Zone (Zona dos Cocais) as an ecological buffer"
+      },
+      {
+        "pt": "Controle do desmatamento no sul do estado",
+        "en": "Deforestation control in the south of the state"
+      },
+      {
+        "pt": "Recuperação de mangues da Reentrâncias Maranhenses",
+        "en": "Recovery of mangroves in the Reentrâncias Maranhenses"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Babaçu",
         "scientificName": "Attalea speciosa",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Sustenta comunidades quebradeiras de coco, regenera solos degradados e gera biomassa.",
-        "description": "Palmeira dominante dos cocais maranhenses de alta resiliência.",
-        "idealSoil": "Solos profundos e de transição"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Sustenta comunidades quebradeiras de coco, regenera solos degradados e gera biomassa.",
+          "en": "Supports coconut-breaker communities, regenerates degraded soils, and generates biomass."
+        },
+        "description": {
+          "pt": "Palmeira dominante dos cocais maranhenses de alta resiliência.",
+          "en": "Dominant palm of Maranhão coconut groves with high resilience."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e de transição",
+          "en": "Deep and transitional soils"
+        }
       },
       {
         "name": "Bacuri",
         "scientificName": "Platonia insignis",
-        "type": "Secundária",
-        "growthRate": "Lento",
-        "benefits": "Fruta nobre nativa de alto apreço gastronômico, proteção contra erosão eólica.",
-        "description": "Árvore imponente com raízes gemíferas que brotam vigorosamente após o fogo.",
-        "idealSoil": "Solos arenosos e latossolos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Fruta nobre nativa de alto apreço gastronômico, proteção contra erosão eólica.",
+          "en": "High-value native fruit of great gastronomic acclaim, protection against wind erosion."
+        },
+        "description": {
+          "pt": "Árvore imponente com raízes gemíferas que brotam vigorosamente após o fogo.",
+          "en": "Imposing tree with gemmiferous roots that sprout vigorously after fire."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos e latossolos",
+          "en": "Sandy soils and Oxisols"
+        }
       },
       {
         "name": "Gonçalo-Alves",
         "scientificName": "Astronium fraxinifolium",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Madeira nobre decorativa, retenção de solo em encostas e resistência à seca.",
-        "description": "Árvore vigorosa com folhas compostas e alta rusticidade.",
-        "idealSoil": "Solos pedregosos e bem drenados"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Madeira nobre decorativa, retenção de solo em encostas e resistência à seca.",
+          "en": "Decorative noble wood, soil retention on slopes, and drought resistance."
+        },
+        "description": {
+          "pt": "Árvore vigorosa com folhas compostas e alta rusticidade.",
+          "en": "Vigorous tree with compound leaves and high hardiness."
+        },
+        "idealSoil": {
+          "pt": "Solos pedregosos e bem drenados",
+          "en": "Stony and well-drained soils"
+        }
       }
     ]
   },
   "MT": {
     "code": "MT",
     "name": "Mato Grosso",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Reflorestamento prioritário das cabeceiras dos rios Paraguai, Cuiabá e Teles Pires",
-      "Muvuca de sementes nativas em larga escala (Rede de Sementes do Xingu)",
-      "Restauração de corredores ecológicos de transição Amazônia-Cerrado"
+      {
+        "pt": "Reflorestamento prioritário das cabeceiras dos rios Paraguai, Cuiabá e Teles Pires",
+        "en": "Priority reforestation of the headwaters of the Paraguay, Cuiabá, and Teles Pires rivers"
+      },
+      {
+        "pt": "Muvuca de sementes nativas em larga escala (Rede de Sementes do Xingu)",
+        "en": "Large-scale native seed bombing (\"muvuca\" - Xingu Seed Network)"
+      },
+      {
+        "pt": "Restauração de corredores ecológicos de transição Amazônia-Cerrado",
+        "en": "Restoration of Amazon-Cerrado transition ecological corridors"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Cumaru",
         "scientificName": "Dipteryx odorata",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Semente perfumada (fava tonka), madeira resistente e alta fixação de carbono.",
-        "description": "Árvore majestosa da floresta de transição amazônica.",
-        "idealSoil": "Solos profundos e argilosos"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Semente perfumada (fava tonka), madeira resistente e alta fixação de carbono.",
+          "en": "Fragrant seed (tonka bean), resistant wood, and high carbon fixation."
+        },
+        "description": {
+          "pt": "Árvore majestosa da floresta de transição amazônica.",
+          "en": "Majestic tree of the Amazonian transition forest."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e argilosos",
+          "en": "Deep and clayey soils"
+        }
       },
       {
         "name": "Ipê-Rosa",
         "scientificName": "Handroanthus heptaphyllus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Restauração de matas ciliares e encostas, suporte a abelhas nativas.",
-        "description": "Cresce vigorosamente em vales fluviais e baixadas úmidas.",
-        "idealSoil": "Solos úmidos e férteis"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Restauração de matas ciliares e encostas, suporte a abelhas nativas.",
+          "en": "Restoration of riparian forests and slopes, support for native bees."
+        },
+        "description": {
+          "pt": "Cresce vigorosamente em vales fluviais e baixadas úmidas.",
+          "en": "Grows vigorously in river valleys and humid lowlands."
+        },
+        "idealSoil": {
+          "pt": "Solos úmidos e férteis",
+          "en": "Humid and fertile soils"
+        }
       },
       {
         "name": "Jenipapo",
         "scientificName": "Genipa americana",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Resiste a inundações periódicas do Pantanal, frutos alimentícios e corante azul natural.",
-        "description": "Árvore fundamental na recomposição de várzeas e beiras de corixos pantaneiros.",
-        "idealSoil": "Solos encharcados e várzeas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Resiste a inundações periódicas do Pantanal, frutos alimentícios e corante azul natural.",
+          "en": "Withstands periodic Pantanal floods, edible fruits, and natural blue dye."
+        },
+        "description": {
+          "pt": "Árvore fundamental na recomposição de várzeas e beiras de corixos pantaneiros.",
+          "en": "Fundamental tree in restoring floodplains and Pantanal stream banks."
+        },
+        "idealSoil": {
+          "pt": "Solos encharcados e várzeas",
+          "en": "Waterlogged soils and floodplains"
+        }
       }
     ]
   },
   "MS": {
     "code": "MS",
     "name": "Mato Grosso do Sul",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração das bacias de rios cársticos em Bonito",
-      "Manejo integrado do fogo na planície pantaneira",
-      "Reflorestamento de cordilheiras e capões degradados"
+      {
+        "pt": "Restauração das bacias de rios cársticos em Bonito",
+        "en": "Restoration of karst river basins in Bonito"
+      },
+      {
+        "pt": "Manejo integrado do fogo na planície pantaneira",
+        "en": "Integrated fire management in the Pantanal plain"
+      },
+      {
+        "pt": "Reflorestamento de cordilheiras e capões degradados",
+        "en": "Reforestation of degraded ridges (cordilheiras) and forest islands (capões)"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Piúva (Ipê-Roxo-do-Pantanal)",
         "scientificName": "Handroanthus impetiginosus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Floração icônica nas savanas pantaneiras, suporte para ninhos de tuiuiú.",
-        "description": "Símbolo da paisagem do Pantanal, sobrevive a regimes de cheia e seca.",
-        "idealSoil": "Solos aluviais e cordilheiras arenosas"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Floração icônica nas savanas pantaneiras, suporte para ninhos de tuiuiú.",
+          "en": "Iconic flowering in Pantanal savannas, support for jabiru stork nests."
+        },
+        "description": {
+          "pt": "Símbolo da paisagem do Pantanal, sobrevive a regimes de cheia e seca.",
+          "en": "Symbol of the Pantanal landscape, survives flood and drought regimes."
+        },
+        "idealSoil": {
+          "pt": "Solos aluviais e cordilheiras arenosas",
+          "en": "Alluvial soils and sandy ridges"
+        }
       },
       {
         "name": "Acuri",
         "scientificName": "Attalea phalerata",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Alimento exclusivo da Arara-Azul, resiste a queimadas e regenera capões.",
-        "description": "Palmeira-chave na teia trófica de todo o ecossistema pantaneiro.",
-        "idealSoil": "Capões e solos arenosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Alimento exclusivo da Arara-Azul, resiste a queimadas e regenera capões.",
+          "en": "Exclusive food of the Hyacinth Macaw, resists wildfires, and regenerates forest islands."
+        },
+        "description": {
+          "pt": "Palmeira-chave na teia trófica de todo o ecossistema pantaneiro.",
+          "en": "Keystone palm in the food web of the entire Pantanal ecosystem."
+        },
+        "idealSoil": {
+          "pt": "Capões e solos arenosos",
+          "en": "Forest islands (capões) and sandy soils"
+        }
       },
       {
         "name": "Angico-Vermelho",
         "scientificName": "Anadenanthera colubrina",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Fixação de nitrogênio, alta densidade de madeira e rápida cobertura de clareiras.",
-        "description": "Árvore de casca escura com fissuras, ótima pioneira para solos calcários e secos.",
-        "idealSoil": "Solos calcários e secos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio, alta densidade de madeira e rápida cobertura de clareiras.",
+          "en": "Nitrogen fixation, high wood density, and rapid clearing cover."
+        },
+        "description": {
+          "pt": "Árvore de casca escura com fissuras, ótima pioneira para solos calcários e secos.",
+          "en": "Dark-barked fissured tree, great pioneer for calcareous and dry soils."
+        },
+        "idealSoil": {
+          "pt": "Solos calcários e secos",
+          "en": "Calcareous and dry soils"
+        }
       }
     ]
   },
   "MG": {
     "code": "MG",
     "name": "Minas Gerais",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Restauração das nascentes históricas do Rio São Francisco na Serra da Canastra",
-      "Recuperação de bacias degradadas por rejeitos de mineração",
-      "Implantação de SAFs consorciados no Vale do Jequitinhonha"
+      {
+        "pt": "Restauração das nascentes históricas do Rio São Francisco na Serra da Canastra",
+        "en": "Restoration of the historic springs of the São Francisco River in Serra da Canastra"
+      },
+      {
+        "pt": "Recuperação de bacias degradadas por rejeitos de mineração",
+        "en": "Recovery of basins degraded by mining tailings"
+      },
+      {
+        "pt": "Implantação de SAFs consorciados no Vale do Jequitinhonha",
+        "en": "Implementation of intercropped SAFs in the Jequitinhonha Valley"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Candeia",
         "scientificName": "Eremanthus erythropappus",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Produção de óleo de alfa-bisabolol, regeneração de topos de morro e campos rupestres.",
-        "description": "Pioneira rústica por excelência das serras e espinhaços mineiros.",
-        "idealSoil": "Solos rasos, pedregosos e montanhosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Produção de óleo de alfa-bisabolol, regeneração de topos de morro e campos rupestres.",
+          "en": "Alpha-bisabolol oil production, regeneration of hilltops and rocky grasslands."
+        },
+        "description": {
+          "pt": "Pioneira rústica por excelência das serras e espinhaços mineiros.",
+          "en": "Hardy pioneer par excellence of Minas Gerais mountain ranges."
+        },
+        "idealSoil": {
+          "pt": "Solos rasos, pedregosos e montanhosos",
+          "en": "Shallow, stony, and mountainous soils"
+        }
       },
       {
         "name": "Jequitibá-Branco",
         "scientificName": "Cariniana estrellensis",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Proteção de vertentes íngremes, retenção gigantesca de água e estoques de biomassa.",
-        "description": "Árvore secular emblemática das florestas de encosta de Minas Gerais.",
-        "idealSoil": "Solos férteis de encosta"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Proteção de vertentes íngremes, retenção gigantesca de água e estoques de biomassa.",
+          "en": "Protection of steep slopes, gigantic water retention, and biomass stocks."
+        },
+        "description": {
+          "pt": "Árvore secular emblemática das florestas de encosta de Minas Gerais.",
+          "en": "Emblematic centuries-old tree of Minas Gerais slope forests."
+        },
+        "idealSoil": {
+          "pt": "Solos férteis de encosta",
+          "en": "Fertile slope soils"
+        }
       },
       {
         "name": "Gonçalo-do-Cerrado",
         "scientificName": "Platypodium elegans",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Polinização por abelhas sem ferrão e enriquecimento florestal de pastos degradados.",
-        "description": "Árvore de copa graciosa e flores amarelas muito perfumadas.",
-        "idealSoil": "Latossolos e solos de textura média"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Polinização por abelhas sem ferrão e enriquecimento florestal de pastos degradados.",
+          "en": "Pollination by stingless bees and forest enrichment of degraded pastures."
+        },
+        "description": {
+          "pt": "Árvore de copa graciosa e flores amarelas muito perfumadas.",
+          "en": "Graceful-crowned tree with very fragrant yellow flowers."
+        },
+        "idealSoil": {
+          "pt": "Latossolos e solos de textura média",
+          "en": "Oxisols and medium-textured soils"
+        }
       }
     ]
   },
   "PA": {
     "code": "PA",
     "name": "Pará",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Bioeconomia com Açaí e Cacau consorciados em Sistemas Agroflorestais",
-      "Reflorestamento de faixas de proteção ecológica na BR-163 e Transamazônica",
-      "Regeneração natural assistida sem fogo"
+      {
+        "pt": "Bioeconomia com Açaí e Cacau consorciados em Sistemas Agroflorestais",
+        "en": "Bioeconomy with Açaí and Cocoa intercropped in Agroforestry Systems"
+      },
+      {
+        "pt": "Reflorestamento de faixas de proteção ecológica na BR-163 e Transamazônica",
+        "en": "Reforestation of ecological protection strips along BR-163 and Transamazonian Highway"
+      },
+      {
+        "pt": "Regeneração natural assistida sem fogo",
+        "en": "Assisted natural regeneration without fire"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Cacau Nativo Amazônico",
         "scientificName": "Theobroma cacao",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Restauração produtiva de altíssima rentabilidade econômica e sequestro de carbono.",
-        "description": "Nativo do sub-bosque paraense, prospera sob a sombra de grandes árvores.",
-        "idealSoil": "Solos aluviais e ricos em matéria orgânica"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Restauração produtiva de altíssima rentabilidade econômica e sequestro de carbono.",
+          "en": "Productive restoration with very high economic profitability and carbon sequestration."
+        },
+        "description": {
+          "pt": "Nativo do sub-bosque paraense, prospera sob a sombra de grandes árvores.",
+          "en": "Native to the Pará understory, thrives under the shade of large trees."
+        },
+        "idealSoil": {
+          "pt": "Solos aluviais e ricos em matéria orgânica",
+          "en": "Alluvial soils rich in organic matter"
+        }
       },
       {
         "name": "Mogno-Brasileiro",
         "scientificName": "Swietenia macrophylla",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Espécie nobre criticamente protegida, restaura o estrato superior da floresta.",
-        "description": "O \"ouro verde\" do Pará, símbolo do reflorestamento responsável.",
-        "idealSoil": "Solos profundos e férteis"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Espécie nobre criticamente protegida, restaura o estrato superior da floresta.",
+          "en": "Critically protected noble species, restores the upper forest stratum."
+        },
+        "description": {
+          "pt": "O \"ouro verde\" do Pará, símbolo do reflorestamento responsável.",
+          "en": "The \"green gold\" of Pará, symbol of responsible reforestation."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e férteis",
+          "en": "Deep and fertile soils"
+        }
       },
       {
         "name": "Paricá",
         "scientificName": "Schizolobium parahyba var. amazonicum",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Crescimento de até 4 metros por ano, quebra compactação de solo e dá sombra rápida.",
-        "description": "Excelente para iniciar projetos de restauração em pastagens sujas.",
-        "idealSoil": "Solos arenosos ou argilosos bem drenados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Crescimento de até 4 metros por ano, quebra compactação de solo e dá sombra rápida.",
+          "en": "Growth of up to 4 meters per year, breaks soil compaction, and provides fast shade."
+        },
+        "description": {
+          "pt": "Excelente para iniciar projetos de restauração em pastagens sujas.",
+          "en": "Excellent for starting restoration projects in overgrown pastures."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos ou argilosos bem drenados",
+          "en": "Well-drained sandy or clayey soils"
+        }
       }
     ]
   },
   "PB": {
     "code": "PB",
     "name": "Paraíba",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Barramentos de pedra sucessivos (suvalos) para retenção de água e sedimentos",
-      "Plantio de leguminosas xerófilas para diminuir temperatura do solo",
-      "Manejo rotacionado de caprinos"
+      {
+        "pt": "Barramentos de pedra sucessivos (suvalos) para retenção de água e sedimentos",
+        "en": "Successive stone check dams (suvalos) for water and sediment retention"
+      },
+      {
+        "pt": "Plantio de leguminosas xerófilas para diminuir temperatura do solo",
+        "en": "Planting of xerophilous legumes to lower soil temperature"
+      },
+      {
+        "pt": "Manejo rotacionado de caprinos",
+        "en": "Rotational goat grazing management"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Umbu-Cajá",
         "scientificName": "Spondias bahiensis",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Reserva hídrica radical, segurança alimentar e contenção da aridez extrema.",
-        "description": "Árvore adaptada às piores secas do semiárido nordestino.",
-        "idealSoil": "Solos rasos e pedregosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Reserva hídrica radical, segurança alimentar e contenção da aridez extrema.",
+          "en": "Radical water reserve, food security, and containment of extreme aridity."
+        },
+        "description": {
+          "pt": "Árvore adaptada às piores secas do semiárido nordestino.",
+          "en": "Tree adapted to the worst droughts of the northeastern semi-arid."
+        },
+        "idealSoil": {
+          "pt": "Solos rasos e pedregosos",
+          "en": "Shallow and stony soils"
+        }
       },
       {
         "name": "Catingueira",
         "scientificName": "Cenostigma pyramidale",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Primeira planta a rebrotar na primeira chuva, estabilização de encostas e forragem.",
-        "description": "A árvore mais resiliente e marcante da paisagem paraibana.",
-        "idealSoil": "Solos pedregosos e cristalinos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Primeira planta a rebrotar na primeira chuva, estabilização de encostas e forragem.",
+          "en": "First plant to resprout at the first rain, slope stabilization, and forage."
+        },
+        "description": {
+          "pt": "A árvore mais resiliente e marcante da paisagem paraibana.",
+          "en": "The most resilient and striking tree of the Paraíba landscape."
+        },
+        "idealSoil": {
+          "pt": "Solos pedregosos e cristalinos",
+          "en": "Stony and crystalline soils"
+        }
       },
       {
         "name": "Baraúna",
         "scientificName": "Schinopsis brasiliensis",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Sombra duradoura, madeira densa e ancoragem profunda do lençol freático.",
-        "description": "Árvore majestosa da Caatinga que necessita de proteção urgente.",
-        "idealSoil": "Solos calcários e profundos"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Sombra duradoura, madeira densa e ancoragem profunda do lençol freático.",
+          "en": "Long-lasting shade, dense wood, and deep anchoring of the water table."
+        },
+        "description": {
+          "pt": "Árvore majestosa da Caatinga que necessita de proteção urgente.",
+          "en": "Majestic Caatinga tree that needs urgent protection."
+        },
+        "idealSoil": {
+          "pt": "Solos calcários e profundos",
+          "en": "Calcareous and deep soils"
+        }
       }
     ]
   },
   "PR": {
     "code": "PR",
     "name": "Paraná",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração emergencial da Floresta com Araucária (Mata Ombrófila Mista)",
-      "Criação de corredores ecológicos conectando o Parque Nacional do Iguaçu",
-      "Consórcio com erva-mate sombreada sob o dossel"
+      {
+        "pt": "Restauração emergencial da Floresta com Araucária (Mata Ombrófila Mista)",
+        "en": "Emergency restoration of the Araucaria Forest (Mixed Ombrophilous Forest)"
+      },
+      {
+        "pt": "Criação de corredores ecológicos conectando o Parque Nacional do Iguaçu",
+        "en": "Creation of ecological corridors connecting Iguaçu National Park"
+      },
+      {
+        "pt": "Consórcio com erva-mate sombreada sob o dossel",
+        "en": "Intercropping with yerba mate shaded under the canopy"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Araucária (Pinheiro-do-Paraná)",
         "scientificName": "Araucaria angustifolia",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Produção do pinhão (alimenta a fauna no inverno rigoroso) e estocagem massiva de carbono.",
-        "description": "Árvore monumento do Paraná com formato clássico de taça.",
-        "idealSoil": "Solos profundos, ricos e bem drenados"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Produção do pinhão (alimenta a fauna no inverno rigoroso) e estocagem massiva de carbono.",
+          "en": "Pine nut production (feeds wildlife in harsh winters) and massive carbon storage."
+        },
+        "description": {
+          "pt": "Árvore monumento do Paraná com formato clássico de taça.",
+          "en": "Monumental tree of Paraná with a classic chalice shape."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos, ricos e bem drenados",
+          "en": "Deep, rich, and well-drained soils"
+        }
       },
       {
         "name": "Erva-Mate",
         "scientificName": "Ilex paraguariensis",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Sustentabilidade econômica com manejo sob a sombra da mata nativa.",
-        "description": "Espécie nativa indispensável para a regeneração do sub-bosque paranaense.",
-        "idealSoil": "Solos argilosos e ácidos de altitude"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Sustentabilidade econômica com manejo sob a sombra da mata nativa.",
+          "en": "Economic sustainability with management under the shade of native forest."
+        },
+        "description": {
+          "pt": "Espécie nativa indispensável para a regeneração do sub-bosque paranaense.",
+          "en": "Indispensable native species for the regeneration of Paraná understory."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e ácidos de altitude",
+          "en": "Clayey and acidic highland soils"
+        }
       },
       {
         "name": "Bracatinga",
         "scientificName": "Mimosa scabrella",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Fixação de nitrogênio no solo frio, produção de mel no inverno e rápida biomassa.",
-        "description": "Pioneira com crescimento explosivo em áreas degradadas do planalto.",
-        "idealSoil": "Solos ácidos e empobrecidos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio no solo frio, produção de mel no inverno e rápida biomassa.",
+          "en": "Nitrogen fixation in cold soil, winter honey production, and rapid biomass."
+        },
+        "description": {
+          "pt": "Pioneira com crescimento explosivo em áreas degradadas do planalto.",
+          "en": "Pioneer with explosive growth in degraded plateau areas."
+        },
+        "idealSoil": {
+          "pt": "Solos ácidos e empobrecidos",
+          "en": "Acidic and depleted soils"
+        }
       }
     ]
   },
   "PE": {
     "code": "PE",
     "name": "Pernambuco",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Criação de florestas energéticas dedicadas para o Polo Gesseiro com espécies nativas",
-      "Restauração de matas ciliares do Rio Capibaribe e São Francisco",
-      "Instalação de barraginhas e microbacias de contenção"
+      {
+        "pt": "Criação de florestas energéticas dedicadas para o Polo Gesseiro com espécies nativas",
+        "en": "Creation of dedicated energy forests for the Gypsum Pole using native species"
+      },
+      {
+        "pt": "Restauração de matas ciliares do Rio Capibaribe e São Francisco",
+        "en": "Restoration of riparian forests of the Capibaribe and São Francisco rivers"
+      },
+      {
+        "pt": "Instalação de barraginhas e microbacias de contenção",
+        "en": "Installation of micro-basins and retention ponds"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Angico-de-Bezerro",
         "scientificName": "Piptadenia moniliformis",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Fixação de nitrogênio, alta resiliência à seca e contenção de encostas erodidas.",
-        "description": "Excelente para o restauro inicial de áreas degradadas da Caatinga pernambucana.",
-        "idealSoil": "Solos arenosos e degradados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio, alta resiliência à seca e contenção de encostas erodidas.",
+          "en": "Nitrogen fixation, high drought resilience, and containment of eroded slopes."
+        },
+        "description": {
+          "pt": "Excelente para o restauro inicial de áreas degradadas da Caatinga pernambucana.",
+          "en": "Excellent for initial restoration of degraded areas in Pernambuco Caatinga."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos e degradados",
+          "en": "Sandy and degraded soils"
+        }
       },
       {
         "name": "Mulungu",
         "scientificName": "Erythrina velutina",
-        "type": "Secundária",
-        "growthRate": "Rápido",
-        "benefits": "Floração vermelha que atrai beija-flores, excelente sombra e propriedades medicinais.",
-        "description": "Árvore de tronco espinhoso adaptada a baixadas úmidas do semiárido.",
-        "idealSoil": "Solos aluviais e margens de riachos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Floração vermelha que atrai beija-flores, excelente sombra e propriedades medicinais.",
+          "en": "Red flowering that attracts hummingbirds, excellent shade, and medicinal properties."
+        },
+        "description": {
+          "pt": "Árvore de tronco espinhoso adaptada a baixadas úmidas do semiárido.",
+          "en": "Spiny-trunked tree adapted to humid lowlands of the semi-arid."
+        },
+        "idealSoil": {
+          "pt": "Solos aluviais e margens de riachos",
+          "en": "Alluvial soils and stream banks"
+        }
       },
       {
         "name": "Ipê-Amarelo-da-Serra",
         "scientificName": "Handroanthus chrysotrichus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Restauração de brejos de altitude e fragmentos serranos de Mata Atlântica.",
-        "description": "Floração dourada espetacular que anuncia o início da primavera.",
-        "idealSoil": "Solos bem drenados"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Restauração de brejos de altitude e fragmentos serranos de Mata Atlântica.",
+          "en": "Restoration of highland humid enclaves and mountain fragments of Atlantic Forest."
+        },
+        "description": {
+          "pt": "Floração dourada espetacular que anuncia o início da primavera.",
+          "en": "Spectacular golden flowering that heralds the start of spring."
+        },
+        "idealSoil": {
+          "pt": "Solos bem drenados",
+          "en": "Well-drained soils"
+        }
       }
     ]
   },
   "PI": {
     "code": "PI",
     "name": "Piauí",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Contenção física e biológica das voçorocas de Gilbués com leguminosas profundas",
-      "Preservação estrita das nascentes da bacia do Rio Parnaíba",
-      "Consórcios de SAFs adaptados à seca com cactos e árvores nativas"
+      {
+        "pt": "Contenção física e biológica das voçorocas de Gilbués com leguminosas profundas",
+        "en": "Physical and biological containment of Gilbués gullies with deep-rooted legumes"
+      },
+      {
+        "pt": "Preservação estrita das nascentes da bacia do Rio Parnaíba",
+        "en": "Strict preservation of the Parnaíba River basin springs"
+      },
+      {
+        "pt": "Consórcios de SAFs adaptados à seca com cactos e árvores nativas",
+        "en": "Drought-adapted SAF intercropping with cacti and native trees"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Fava d’Anta",
         "scientificName": "Dimorphandra mollis",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Produção de rutina medicinal, fixação biológica de nitrogênio e fixação de areias soltas.",
-        "description": "Árvore do cerrado piauiense capaz de colonizar areia pura e voçorocas.",
-        "idealSoil": "Solos arenosos e degradados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Produção de rutina medicinal, fixação biológica de nitrogênio e fixação de areias soltas.",
+          "en": "Medicinal rutin production, biological nitrogen fixation, and stabilization of loose sands."
+        },
+        "description": {
+          "pt": "Árvore do cerrado piauiense capaz de colonizar areia pura e voçorocas.",
+          "en": "Piauí Cerrado tree capable of colonizing pure sand and gullies."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos e degradados",
+          "en": "Sandy and degraded soils"
+        }
       },
       {
         "name": "Pau-Ferro",
         "scientificName": "Libidibia ferrea",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Tronco liso escultural, raízes ancoradoras e frutos ricos em tanino para a fauna.",
-        "description": "Árvore de alta dureza nativa da Caatinga e transição.",
-        "idealSoil": "Solos profundos e encostas"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Tronco liso escultural, raízes ancoradoras e frutos ricos em tanino para a fauna.",
+          "en": "Sculptural smooth trunk, anchoring roots, and tannin-rich fruits for wildlife."
+        },
+        "description": {
+          "pt": "Árvore de alta dureza nativa da Caatinga e transição.",
+          "en": "High-hardness tree native to the Caatinga and transition zones."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e encostas",
+          "en": "Deep soils and slopes"
+        }
       },
       {
         "name": "Cajuí",
         "scientificName": "Anacardium humile",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Raízes subterrâneas monumentais que seguram o solo contra a erosão em Gilbués.",
-        "description": "Caju rasteiro com xilopódios subterrâneos de alta resistência térmica.",
-        "idealSoil": "Solos arenosos de voçorocas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Raízes subterrâneas monumentais que seguram o solo contra a erosão em Gilbués.",
+          "en": "Monumental underground roots that hold soil against erosion in Gilbués."
+        },
+        "description": {
+          "pt": "Caju rasteiro com xilopódios subterrâneos de alta resistência térmica.",
+          "en": "Creeping cashew with underground xylopodia of high thermal resistance."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos de voçorocas",
+          "en": "Sandy gully soils"
+        }
       }
     ]
   },
   "RJ": {
     "code": "RJ",
     "name": "Rio de Janeiro",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração de encostas para estabilização geológica na Região Serrana",
-      "Reflorestamento de bacias produtoras de água (Sistema Guandu)",
-      "Proteção e reflorestamento de restingas e mangues da Guanabara"
+      {
+        "pt": "Restauração de encostas para estabilização geológica na Região Serrana",
+        "en": "Slope restoration for geological stabilization in the Mountainous Region"
+      },
+      {
+        "pt": "Reflorestamento de bacias produtoras de água (Sistema Guandu)",
+        "en": "Reforestation of water-producing basins (Guandu System)"
+      },
+      {
+        "pt": "Proteção e reflorestamento de restingas e mangues da Guanabara",
+        "en": "Protection and reforestation of Guanabara restingas and mangroves"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Pau-Formiga",
         "scientificName": "Triplaris americana",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Estabilização veloz de taludes instáveis e floração ornamental avermelhada.",
-        "description": "Pioneira de fuste reto perfeita para contenção de deslizamentos.",
-        "idealSoil": "Encostas e solos úmidos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Estabilização veloz de taludes instáveis e floração ornamental avermelhada.",
+          "en": "Rapid stabilization of unstable slopes and ornamental reddish flowering."
+        },
+        "description": {
+          "pt": "Pioneira de fuste reto perfeita para contenção de deslizamentos.",
+          "en": "Straight-trunked pioneer perfect for landslide containment."
+        },
+        "idealSoil": {
+          "pt": "Encostas e solos úmidos",
+          "en": "Slopes and humid soils"
+        }
       },
       {
         "name": "Guapuruvu",
         "scientificName": "Schizolobium parahyba",
-        "type": "Pioneira",
-        "growthRate": "Extremamente Rápido",
-        "benefits": "Crescimento explosivo inicial, fechamento rápido do dossel e alimento para polinizadores.",
-        "description": "A majestosa pioneira da Serra dos Órgãos e Serra do Mar.",
-        "idealSoil": "Encostas degradadas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Extremamente Rápido",
+          "en": "Extremamente Rápido"
+        },
+        "benefits": {
+          "pt": "Crescimento explosivo inicial, fechamento rápido do dossel e alimento para polinizadores.",
+          "en": "Explosive initial growth, rapid canopy closure, and food for pollinators."
+        },
+        "description": {
+          "pt": "A majestosa pioneira da Serra dos Órgãos e Serra do Mar.",
+          "en": "The majestic pioneer of Serra dos Órgãos and Serra do Mar."
+        },
+        "idealSoil": {
+          "pt": "Encostas degradadas",
+          "en": "Degraded slopes"
+        }
       },
       {
         "name": "Ingá-Feijão",
         "scientificName": "Inga marginata",
-        "type": "Secundária",
-        "growthRate": "Rápido",
-        "benefits": "Fixação de nitrogênio e proteção de matas ciliares na bacia do Guandu.",
-        "description": "Árvore de beira de rio com frutos doces e copa protetora.",
-        "idealSoil": "Margens fluviais"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio e proteção de matas ciliares na bacia do Guandu.",
+          "en": "Nitrogen fixation and protection of riparian forests in the Guandu basin."
+        },
+        "description": {
+          "pt": "Árvore de beira de rio com frutos doces e copa protetora.",
+          "en": "Riverside tree with sweet fruits and protective crown."
+        },
+        "idealSoil": {
+          "pt": "Margens fluviais",
+          "en": "Riverbanks"
+        }
       }
     ]
   },
   "RN": {
     "code": "RN",
     "name": "Rio Grande do Norte",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Recomposição do Seridó com suculentas e leguminosas adaptadas",
-      "Controle de voçorocas e erosão eólica em campos abertos",
-      "Uso de barragens subterrâneas para preservação hídrica do solo"
+      {
+        "pt": "Recomposição do Seridó com suculentas e leguminosas adaptadas",
+        "en": "Restoration of Seridó with adapted succulents and legumes"
+      },
+      {
+        "pt": "Controle de voçorocas e erosão eólica em campos abertos",
+        "en": "Control of gullies and wind erosion in open fields"
+      },
+      {
+        "pt": "Uso de barragens subterrâneas para preservação hídrica do solo",
+        "en": "Use of underground dams for soil water preservation"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Jurema-Preta",
         "scientificName": "Mimosa tenuiflora",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Fixa nitrogênio no solo crestado, resiste às piores estiagens e dá abrigo térmico.",
-        "description": "A rainha da sobrevivência da caatinga potiguar.",
-        "idealSoil": "Solos secos, rasos e degradados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Fixa nitrogênio no solo crestado, resiste às piores estiagens e dá abrigo térmico.",
+          "en": "Fixes nitrogen in scorched soil, withstands the worst droughts, and provides thermal shelter."
+        },
+        "description": {
+          "pt": "A rainha da sobrevivência da caatinga potiguar.",
+          "en": "The survival queen of the Rio Grande do Norte Caatinga."
+        },
+        "idealSoil": {
+          "pt": "Solos secos, rasos e degradados",
+          "en": "Dry, shallow, and degraded soils"
+        }
       },
       {
         "name": "Mororó (Pata-de-Vaca)",
         "scientificName": "Bauhinia cheilantha",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Forragem na seca, propriedades medicinais e ancoragem de solo pedregoso.",
-        "description": "Pequena árvore muito resistente que suporta calor intenso.",
-        "idealSoil": "Solos pedregosos e encostas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Forragem na seca, propriedades medicinais e ancoragem de solo pedregoso.",
+          "en": "Forage in drought, medicinal properties, and anchoring of stony soil."
+        },
+        "description": {
+          "pt": "Pequena árvore muito resistente que suporta calor intenso.",
+          "en": "Very resistant small tree that endures intense heat."
+        },
+        "idealSoil": {
+          "pt": "Solos pedregosos e encostas",
+          "en": "Stony soils and slopes"
+        }
       },
       {
         "name": "Oiticica",
         "scientificName": "Licania rigida",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Copa monumental verde durante todo o ano, protege leitos secos de rios contra a evaporação.",
-        "description": "Árvore sagrada dos sertões que sombreia os leitos dos rios temporários.",
-        "idealSoil": "Várzeas e margens de rios"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Copa monumental verde durante todo o ano, protege leitos secos de rios contra a evaporação.",
+          "en": "Monumental green crown all year round, protects dry riverbeds against evaporation."
+        },
+        "description": {
+          "pt": "Árvore sagrada dos sertões que sombreia os leitos dos rios temporários.",
+          "en": "Sacred tree of the sertão that shades temporary riverbeds."
+        },
+        "idealSoil": {
+          "pt": "Várzeas e margens de rios",
+          "en": "Floodplains and riverbanks"
+        }
       }
     ]
   },
   "RS": {
     "code": "RS",
     "name": "Rio Grande do Sul",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Restauração de Matas Ciliares e bacias de contenção (Taquari, Jacuí) para amortecer enchentes",
-      "Contenção biológica dos areais do Sudoeste com arbustos nativos",
-      "Preservação da vegetação campestre com pastoreio sustentável"
+      {
+        "pt": "Restauração de Matas Ciliares e bacias de contenção (Taquari, Jacuí) para amortecer enchentes",
+        "en": "Restoration of Riparian Forests and containment basins (Taquari, Jacuí) to buffer floods"
+      },
+      {
+        "pt": "Contenção biológica dos areais do Sudoeste com arbustos nativos",
+        "en": "Biological containment of Southwest sandfields with native shrubs"
+      },
+      {
+        "pt": "Preservação da vegetação campestre com pastoreio sustentável",
+        "en": "Preservation of grassland vegetation with sustainable grazing"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Corticeira-do-Banhado",
         "scientificName": "Erythrina crista-galli",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Flor símbolo do RS, resiste a grandes cheias, estabiliza margens e banhados.",
-        "description": "Árvore de tronco rugoso e flores vermelho-carmesim deslumbrantes.",
-        "idealSoil": "Solos encharcados, banhados e margens de arroios"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Flor símbolo do RS, resiste a grandes cheias, estabiliza margens e banhados.",
+          "en": "State flower symbol of RS, withstands major floods, stabilizes banks and wetlands."
+        },
+        "description": {
+          "pt": "Árvore de tronco rugoso e flores vermelho-carmesim deslumbrantes.",
+          "en": "Rough-trunked tree with dazzling crimson-red flowers."
+        },
+        "idealSoil": {
+          "pt": "Solos encharcados, banhados e margens de arroios",
+          "en": "Waterlogged soils, wetlands, and stream banks"
+        }
       },
       {
         "name": "Tarumã",
         "scientificName": "Citharexylum montevidense",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Frutos muito apreciados por peixes e aves aquáticas, retém margens fluviais.",
-        "description": "Árvore típica de matas ciliares dos arroios gaúchos.",
-        "idealSoil": "Solos úmidos de várzea"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Frutos muito apreciados por peixes e aves aquáticas, retém margens fluviais.",
+          "en": "Fruits highly appreciated by fish and waterfowl, retains riverbanks."
+        },
+        "description": {
+          "pt": "Árvore típica de matas ciliares dos arroios gaúchos.",
+          "en": "Typical tree of riparian forests along Rio Grande do Sul streams."
+        },
+        "idealSoil": {
+          "pt": "Solos úmidos de várzea",
+          "en": "Humid floodplain soils"
+        }
       },
       {
         "name": "Guajuvira",
         "scientificName": "Cordia americana",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Madeira nobre e flexível, atrai polinizadores e recompõe matas de encosta.",
-        "description": "Árvore imponente da floresta estacional do Rio Grande do Sul.",
-        "idealSoil": "Solos férteis e encostas"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Madeira nobre e flexível, atrai polinizadores e recompõe matas de encosta.",
+          "en": "Noble and flexible wood, attracts pollinators, and restores slope forests."
+        },
+        "description": {
+          "pt": "Árvore imponente da floresta estacional do Rio Grande do Sul.",
+          "en": "Imposing tree of the seasonal forest of Rio Grande do Sul."
+        },
+        "idealSoil": {
+          "pt": "Solos férteis e encostas",
+          "en": "Fertile soils and slopes"
+        }
       }
     ]
   },
   "RO": {
     "code": "RO",
     "name": "Rondônia",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Recuperação de APPs hídricas na agricultura familiar",
-      "Consórcios de Café Robusta Amazônico em SAFs agroecológicos",
-      "Recomposição da borda de Unidades de Conservação invadidas"
+      {
+        "pt": "Recuperação de APPs hídricas na agricultura familiar",
+        "en": "Recovery of water Permanent Preservation Areas (APPs) in family farming"
+      },
+      {
+        "pt": "Consórcios de Café Robusta Amazônico em SAFs agroecológicos",
+        "en": "Amazonian Robusta Coffee intercropping in agroecological SAFs"
+      },
+      {
+        "pt": "Recomposição da borda de Unidades de Conservação invadidas",
+        "en": "Restoration of invaded Conservation Unit borders"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Cerejeira-da-Amazônia (Amburana)",
         "scientificName": "Amburana acreana",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Sementes aromáticas medicinais, madeira nobre e proteção da fauna florestal.",
-        "description": "Árvore majestosa e rara que necessita de repovoamento prioritário.",
-        "idealSoil": "Solos profundos e bem drenados"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Sementes aromáticas medicinais, madeira nobre e proteção da fauna florestal.",
+          "en": "Aromatic medicinal seeds, noble wood, and forest wildlife protection."
+        },
+        "description": {
+          "pt": "Árvore majestosa e rara que necessita de repovoamento prioritário.",
+          "en": "Majestic and rare tree requiring priority repopulation."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e bem drenados",
+          "en": "Deep, well-drained soils"
+        }
       },
       {
         "name": "Bandarra",
         "scientificName": "Schizolobium amazonicum",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Crescimento hiper-rápido, rápido sombreamento e regeneração do solo.",
-        "description": "Pioneira chave para recuperação expressa de áreas abertas em Rondônia.",
-        "idealSoil": "Solos descompactados"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Crescimento hiper-rápido, rápido sombreamento e regeneração do solo.",
+          "en": "Hyper-fast growth, rapid shading, and soil regeneration."
+        },
+        "description": {
+          "pt": "Pioneira chave para recuperação expressa de áreas abertas em Rondônia.",
+          "en": "Key pioneer for express recovery of open areas in Rondônia."
+        },
+        "idealSoil": {
+          "pt": "Solos descompactados",
+          "en": "Decompacted soils"
+        }
       },
       {
         "name": "Pupunheira",
         "scientificName": "Bactris gasipaes",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Palmito sustentável que perfilha sem matar a planta e frutos nutritivos.",
-        "description": "Palmeira multicaule nativa fundamental para SAFs amazônicos.",
-        "idealSoil": "Solos argilosos e úmidos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Palmito sustentável que perfilha sem matar a planta e frutos nutritivos.",
+          "en": "Sustainable heart of palm that tillers without killing the plant and nutritious fruits."
+        },
+        "description": {
+          "pt": "Palmeira multicaule nativa fundamental para SAFs amazônicos.",
+          "en": "Native multi-stemmed palm fundamental for Amazonian SAFs."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e úmidos",
+          "en": "Clayey and humid soils"
+        }
       }
     ]
   },
   "RR": {
     "code": "RR",
     "name": "Roraima",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Descontaminação e recomposição de matas ciliares degradadas por garimpo",
-      "Manejo integrado do fogo nas savanas do Lavrado",
-      "Plantio de espécies nativas frutíferas para comunidades indígenas"
+      {
+        "pt": "Descontaminação e recomposição de matas ciliares degradadas por garimpo",
+        "en": "Decontamination and restoration of riparian forests degraded by illegal mining"
+      },
+      {
+        "pt": "Manejo integrado do fogo nas savanas do Lavrado",
+        "en": "Integrated fire management in the Lavrado savannas"
+      },
+      {
+        "pt": "Plantio de espécies nativas frutíferas para comunidades indígenas",
+        "en": "Planting of native fruit species for indigenous communities"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Paricarana",
         "scientificName": "Bowdichia virgilioides",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Fixadora de nitrogênio, resistente a queimadas e pioneira na savana do Lavrado.",
-        "description": "Árvore de tronco retorcido e flores arroxeadas muito rústica.",
-        "idealSoil": "Solos arenosos e secos do Lavrado"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Fixadora de nitrogênio, resistente a queimadas e pioneira na savana do Lavrado.",
+          "en": "Nitrogen-fixing, fire-resistant, and pioneer in the Lavrado savanna."
+        },
+        "description": {
+          "pt": "Árvore de tronco retorcido e flores arroxeadas muito rústica.",
+          "en": "Very hardy tree with twisted trunk and purplish flowers."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos e secos do Lavrado",
+          "en": "Sandy and dry Lavrado soils"
+        }
       },
       {
         "name": "Camu-Camu",
         "scientificName": "Myrciaria dubia",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Teor elevadíssimo de vitamina C, excelente para beiras de rios e igapós.",
-        "description": "Arbusto ribeirinho que suporta ficar submerso por meses na cheia.",
-        "idealSoil": "Margens inundáveis de rios amazônicos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Teor elevadíssimo de vitamina C, excelente para beiras de rios e igapós.",
+          "en": "Extremely high vitamin C content, excellent for riverbanks and igapós."
+        },
+        "description": {
+          "pt": "Arbusto ribeirinho que suporta ficar submerso por meses na cheia.",
+          "en": "Riverside shrub that withstands being submerged for months during floods."
+        },
+        "idealSoil": {
+          "pt": "Margens inundáveis de rios amazônicos",
+          "en": "Floodable banks of Amazonian rivers"
+        }
       },
       {
         "name": "Murici-do-Lavrado",
         "scientificName": "Byrsonima crassifolia",
-        "type": "Pioneira",
-        "growthRate": "Médio",
-        "benefits": "Resistência ao fogo, frutos ricos em óleos para a fauna e fixação de areais.",
-        "description": "Árvore adaptada às condições de alta radiação solar de Roraima.",
-        "idealSoil": "Solos ácidos e arenosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Resistência ao fogo, frutos ricos em óleos para a fauna e fixação de areais.",
+          "en": "Fire resistance, oil-rich fruits for wildlife, and sandfield stabilization."
+        },
+        "description": {
+          "pt": "Árvore adaptada às condições de alta radiação solar de Roraima.",
+          "en": "Tree adapted to the high solar radiation conditions of Roraima."
+        },
+        "idealSoil": {
+          "pt": "Solos ácidos e arenosos",
+          "en": "Acidic and sandy soils"
+        }
       }
     ]
   },
   "SC": {
     "code": "SC",
     "name": "Santa Catarina",
-    "priorityLevel": "Média",
+    "priorityLevel": {
+      "pt": "Média",
+      "en": "Medium"
+    },
     "ecologicalGuidelines": [
-      "Restauração de encostas e matas ciliares no Vale do Itajaí para amortecimento de cheias",
-      "Erradicação de pinus exótico invasor nos campos de altitude",
-      "Enriquecimento com espécies nobres da Mata Atlântica"
+      {
+        "pt": "Restauração de encostas e matas ciliares no Vale do Itajaí para amortecimento de cheias",
+        "en": "Restoration of slopes and riparian forests in the Itajaí Valley for flood buffering"
+      },
+      {
+        "pt": "Erradicação de pinus exótico invasor nos campos de altitude",
+        "en": "Eradication of invasive exotic pine in highland grasslands"
+      },
+      {
+        "pt": "Enriquecimento com espécies nobres da Mata Atlântica",
+        "en": "Enrichment with noble Atlantic Forest species"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Canela-Preta",
         "scientificName": "Ocotea catharinensis",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Árvore símbolo da mata catarinense, abrigo de epífitas e aves de grande porte.",
-        "description": "Espécie nobre que foi intensamente explorada no passado e requer repovoamento.",
-        "idealSoil": "Solos profundos e úmidos de encosta"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Árvore símbolo da mata catarinense, abrigo de epífitas e aves de grande porte.",
+          "en": "Symbol tree of Santa Catarina forest, shelter for epiphytes and large birds."
+        },
+        "description": {
+          "pt": "Espécie nobre que foi intensamente explorada no passado e requer repovoamento.",
+          "en": "Noble species heavily exploited in the past that requires repopulation."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e úmidos de encosta",
+          "en": "Deep and humid slope soils"
+        }
       },
       {
         "name": "Imbuia",
         "scientificName": "Ocotea porosa",
-        "type": "Clímax",
-        "growthRate": "Muito Lento",
-        "benefits": "Vive centenas de anos, estoca carbono duradouro e possui altíssimo valor ecológico.",
-        "description": "A rainha das matas do planalto serrano catarinense, protegida por lei.",
-        "idealSoil": "Solos argilosos e úmidos"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Muito Lento",
+          "en": "Muito Lento"
+        },
+        "benefits": {
+          "pt": "Vive centenas de anos, estoca carbono duradouro e possui altíssimo valor ecológico.",
+          "en": "Lives for hundreds of years, stores lasting carbon, and has extremely high ecological value."
+        },
+        "description": {
+          "pt": "A rainha das matas do planalto serrano catarinense, protegida por lei.",
+          "en": "The queen of Santa Catarina highland plateau forests, protected by law."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e úmidos",
+          "en": "Clayey and humid soils"
+        }
       },
       {
         "name": "Guanandi",
         "scientificName": "Calophyllum brasiliense",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Tolerância a solos encharcados, raízes que impedem desbarrancamento fluvial.",
-        "description": "Árvore de fuste reto com látex medicinal amarelado.",
-        "idealSoil": "Solos hidromórficos e planícies litorâneas"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Tolerância a solos encharcados, raízes que impedem desbarrancamento fluvial.",
+          "en": "Tolerance to waterlogged soils, roots that prevent riverbank collapse."
+        },
+        "description": {
+          "pt": "Árvore de fuste reto com látex medicinal amarelado.",
+          "en": "Straight-trunked tree with yellowish medicinal latex."
+        },
+        "idealSoil": {
+          "pt": "Solos hidromórficos e planícies litorâneas",
+          "en": "Hydromorphic soils and coastal plains"
+        }
       }
     ]
   },
   "SP": {
     "code": "SP",
     "name": "São Paulo",
-    "priorityLevel": "Alta",
+    "priorityLevel": {
+      "pt": "Alta",
+      "en": "High"
+    },
     "ecologicalGuidelines": [
-      "Restauração de APPs hídricas do Sistema Cantareira e Bacia do Paraíba do Sul",
-      "Corredores ecológicos conectando a Serra do Mar e o interior paulista",
-      "Muvuca e plantio com alta diversidade (> 60 espécies nativas/hectare)"
+      {
+        "pt": "Restauração de APPs hídricas do Sistema Cantareira e Bacia do Paraíba do Sul",
+        "en": "Restoration of water APPs in the Cantareira System and Paraíba do Sul Basin"
+      },
+      {
+        "pt": "Corredores ecológicos conectando a Serra do Mar e o interior paulista",
+        "en": "Ecological corridors connecting Serra do Mar and the São Paulo interior"
+      },
+      {
+        "pt": "Muvuca e plantio com alta diversidade (> 60 espécies nativas/hectare)",
+        "en": "Seed bombing (\"muvuca\") and high-diversity planting (> 60 native species/hectare)"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Ipê-Amarelo-da-Mata",
         "scientificName": "Handroanthus albus",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Floração dourada no inverno, suporte maciço para insetos e polinizadores.",
-        "description": "Símbolo clássico da flora brasileira.",
-        "idealSoil": "Solos férteis e bem drenados"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Floração dourada no inverno, suporte maciço para insetos e polinizadores.",
+          "en": "Golden winter flowering, massive support for insects and pollinators."
+        },
+        "description": {
+          "pt": "Símbolo clássico da flora brasileira.",
+          "en": "Classic symbol of Brazilian flora."
+        },
+        "idealSoil": {
+          "pt": "Solos férteis e bem drenados",
+          "en": "Fertile and well-drained soils"
+        }
       },
       {
         "name": "Pau-Jacaré",
         "scientificName": "Piptadenia gonoacantha",
-        "type": "Pioneira",
-        "growthRate": "Muito Rápido",
-        "benefits": "Fixa nitrogênio, fecha o dossel em 2 anos e casca resistente.",
-        "description": "Uma das melhores pioneiras para restauração de solos degradados em SP.",
-        "idealSoil": "Solos argilosos e encostas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Muito Rápido",
+          "en": "Very Fast"
+        },
+        "benefits": {
+          "pt": "Fixa nitrogênio, fecha o dossel em 2 anos e casca resistente.",
+          "en": "Fixes nitrogen, closes canopy in 2 years, and has resistant bark."
+        },
+        "description": {
+          "pt": "Uma das melhores pioneiras para restauração de solos degradados em SP.",
+          "en": "One of the best pioneers for restoring degraded soils in SP."
+        },
+        "idealSoil": {
+          "pt": "Solos argilosos e encostas",
+          "en": "Clayey soils and slopes"
+        }
       },
       {
         "name": "Piteira / Guaritá",
         "scientificName": "Astronium graveolens",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Madeira nobre de alta densidade, fixação perene de carbono e abrigo de fauna.",
-        "description": "Árvore de grande porte das florestas estacionais do interior paulista.",
-        "idealSoil": "Solos profundos e terra roxa"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Madeira nobre de alta densidade, fixação perene de carbono e abrigo de fauna.",
+          "en": "High-density noble wood, perennial carbon fixation, and wildlife shelter."
+        },
+        "description": {
+          "pt": "Árvore de grande porte das florestas estacionais do interior paulista.",
+          "en": "Large tree of the seasonal forests of the São Paulo interior."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e terra roxa",
+          "en": "Deep soils and terra roxa"
+        }
       }
     ]
   },
   "SE": {
     "code": "SE",
     "name": "Sergipe",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Reflorestamento emergencial das margens do Baixo São Francisco para conter assoreamento",
-      "Restauração de restingas e mangues na foz dos rios Sergipe e Vaza-Barris",
-      "Implantação de SAFs xerófilos com cactos e árvores nativas"
+      {
+        "pt": "Reflorestamento emergencial das margens do Baixo São Francisco para conter assoreamento",
+        "en": "Emergency reforestation of the Lower São Francisco banks to contain siltation"
+      },
+      {
+        "pt": "Restauração de restingas e mangues na foz dos rios Sergipe e Vaza-Barris",
+        "en": "Restoration of restingas and mangroves at the mouth of the Sergipe and Vaza-Barris rivers"
+      },
+      {
+        "pt": "Implantação de SAFs xerófilos com cactos e árvores nativas",
+        "en": "Implementation of xerophilous SAFs with cacti and native trees"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Quixabeira",
         "scientificName": "Sideroxylon obtusifolium",
-        "type": "Clímax",
-        "growthRate": "Lento",
-        "benefits": "Propriedades medicinais, frutos apreciados pela avifauna e extrema longevidade.",
-        "description": "Árvore de grande porte resistente à aridez sertaneja.",
-        "idealSoil": "Solos aluviais e baixadas secas"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Lento",
+          "en": "Slow"
+        },
+        "benefits": {
+          "pt": "Propriedades medicinais, frutos apreciados pela avifauna e extrema longevidade.",
+          "en": "Medicinal properties, fruits appreciated by birdlife, and extreme longevity."
+        },
+        "description": {
+          "pt": "Árvore de grande porte resistente à aridez sertaneja.",
+          "en": "Large tree resistant to sertão aridity."
+        },
+        "idealSoil": {
+          "pt": "Solos aluviais e baixadas secas",
+          "en": "Alluvial soils and dry lowlands"
+        }
       },
       {
         "name": "Mulungu-do-Litoral",
         "scientificName": "Erythrina speciosa",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Fixação de nitrogênio em solos hidromórficos e atração de beija-flores.",
-        "description": "Árvore adaptada a solos pantanosos e várzeas litorâneas.",
-        "idealSoil": "Solos úmidos e restingas"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Fixação de nitrogênio em solos hidromórficos e atração de beija-flores.",
+          "en": "Nitrogen fixation in hydromorphic soils and hummingbird attraction."
+        },
+        "description": {
+          "pt": "Árvore adaptada a solos pantanosos e várzeas litorâneas.",
+          "en": "Tree adapted to swampy soils and coastal floodplains."
+        },
+        "idealSoil": {
+          "pt": "Solos úmidos e restingas",
+          "en": "Humid soils and restingas"
+        }
       },
       {
         "name": "Pereiro",
         "scientificName": "Aspidosperma pyrifolium",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Pioneira em solos pedregosos e secos, folhas que nutrem o solo após a queda.",
-        "description": "Árvore de casca amargosa resistente a pragas e sol abrasador.",
-        "idealSoil": "Solos rasos e pedregosos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Pioneira em solos pedregosos e secos, folhas que nutrem o solo após a queda.",
+          "en": "Pioneer in stony and dry soils, leaves that nourish the soil after falling."
+        },
+        "description": {
+          "pt": "Árvore de casca amargosa resistente a pragas e sol abrasador.",
+          "en": "Bitter-barked tree resistant to pests and scorching sun."
+        },
+        "idealSoil": {
+          "pt": "Solos rasos e pedregosos",
+          "en": "Shallow and stony soils"
+        }
       }
     ]
   },
   "TO": {
     "code": "TO",
     "name": "Tocantins",
-    "priorityLevel": "Urgente",
+    "priorityLevel": {
+      "pt": "Urgente",
+      "en": "Urgent"
+    },
     "ecologicalGuidelines": [
-      "Manejo Integrado do Fogo (MIF) com queimas preventivas na transição Cerrado-Amazônia",
-      "Preservação rigorosa de veredas e campos de Capim Dourado no Jalapão",
-      "Restauração das matas ciliares da Bacia Araguaia-Tocantins"
+      {
+        "pt": "Manejo Integrado do Fogo (MIF) com queimas preventivas na transição Cerrado-Amazônia",
+        "en": "Integrated Fire Management (MIF) with preventive burns in the Cerrado-Amazon transition"
+      },
+      {
+        "pt": "Preservação rigorosa de veredas e campos de Capim Dourado no Jalapão",
+        "en": "Strict preservation of palm swamps (veredas) and Golden Grass fields in Jalapão"
+      },
+      {
+        "pt": "Restauração das matas ciliares da Bacia Araguaia-Tocantins",
+        "en": "Restoration of riparian forests in the Araguaia-Tocantins Basin"
+      }
     ],
     "recommendedPlants": [
       {
         "name": "Fava-de-Bolota",
         "scientificName": "Parkia pendula",
-        "type": "Clímax",
-        "growthRate": "Médio",
-        "benefits": "Dossel espetacular, atração massiva de polinizadores e alta retenção de umidade.",
-        "description": "Árvore monumental com flores suspensas como pompons vermelhos.",
-        "idealSoil": "Solos profundos e matas de galeria"
+        "type": {
+          "pt": "Clímax",
+          "en": "Climax"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Dossel espetacular, atração massiva de polinizadores e alta retenção de umidade.",
+          "en": "Spectacular canopy, massive pollinator attraction, and high moisture retention."
+        },
+        "description": {
+          "pt": "Árvore monumental com flores suspensas como pompons vermelhos.",
+          "en": "Monumental tree with suspended flowers like red pom-poms."
+        },
+        "idealSoil": {
+          "pt": "Solos profundos e matas de galeria",
+          "en": "Deep soils and gallery forests"
+        }
       },
       {
         "name": "Ipê-Amarelo-Cascudo",
         "scientificName": "Handroanthus serratifolius",
-        "type": "Secundária",
-        "growthRate": "Médio",
-        "benefits": "Resistência térmica extrema, fixação de encostas e floração radiante.",
-        "description": "Uma das madeiras mais duras e resistentes do bioma Cerrado.",
-        "idealSoil": "Solos bem drenados e pedregosos"
+        "type": {
+          "pt": "Secundária",
+          "en": "Secondary"
+        },
+        "growthRate": {
+          "pt": "Médio",
+          "en": "Medium"
+        },
+        "benefits": {
+          "pt": "Resistência térmica extrema, fixação de encostas e floração radiante.",
+          "en": "Extreme thermal resistance, slope stabilization, and radiant flowering."
+        },
+        "description": {
+          "pt": "Uma das madeiras mais duras e resistentes do bioma Cerrado.",
+          "en": "One of the hardest and most resistant woods in the Cerrado biome."
+        },
+        "idealSoil": {
+          "pt": "Solos bem drenados e pedregosos",
+          "en": "Well-drained and stony soils"
+        }
       },
       {
         "name": "Murici-da-Mata",
         "scientificName": "Byrsonima sericea",
-        "type": "Pioneira",
-        "growthRate": "Rápido",
-        "benefits": "Frutos para aves, rápida colonização de pastos abandonados e flores atrativas de abelhas.",
-        "description": "Pioneira vigorosa de flores amarelas essencial para regeneração no Tocantins.",
-        "idealSoil": "Solos arenosos e latossolos"
+        "type": {
+          "pt": "Pioneira",
+          "en": "Pioneer"
+        },
+        "growthRate": {
+          "pt": "Rápido",
+          "en": "Fast"
+        },
+        "benefits": {
+          "pt": "Frutos para aves, rápida colonização de pastos abandonados e flores atrativas de abelhas.",
+          "en": "Fruits for birds, rapid colonization of abandoned pastures, and bee-attracting flowers."
+        },
+        "description": {
+          "pt": "Pioneira vigorosa de flores amarelas essencial para regeneração no Tocantins.",
+          "en": "Vigorous yellow-flowered pioneer essential for regeneration in Tocantins."
+        },
+        "idealSoil": {
+          "pt": "Solos arenosos e latossolos",
+          "en": "Sandy soils and Oxisols"
+        }
       }
     ]
   }

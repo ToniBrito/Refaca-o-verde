@@ -2,328 +2,742 @@
   "AC": {
     "code": "AC",
     "name": "Acre",
-    "level": "Muito Baixo",
+    "level": {
+      "pt": "Muito Baixo",
+      "en": "Very Low"
+    },
     "score": 12,
-    "affectedArea": "< 3% do território",
+    "affectedArea": {
+      "pt": "< 3% do território",
+      "en": "< 3% of territory"
+    },
     "causes": [
-      "Degradação localizada de pastagens",
-      "Erosão em margens fluviais"
+      {
+        "pt": "Degradação localizada de pastagens",
+        "en": "Localized pasture degradation"
+      },
+      {
+        "pt": "Erosão em margens fluviais",
+        "en": "Riverbank erosion"
+      }
     ],
-    "riskSummary": "Baixo risco natural de desertificação, mas sensível à compactação de solo por pecuária extensiva."
+    "riskSummary": {
+      "pt": "Baixo risco natural de desertificação, mas sensível à compactação de solo por pecuária extensiva.",
+      "en": "Low natural risk of desertification, but sensitive to soil compaction from extensive cattle ranching."
+    }
   },
   "AL": {
     "code": "AL",
     "name": "Alagoas",
-    "level": "Alto",
+    "level": {
+      "pt": "Alto",
+      "en": "High"
+    },
     "score": 74,
-    "affectedArea": "~40% (Sertão e Agreste alagoano)",
+    "affectedArea": {
+      "pt": "~40% (Sertão e Agreste alagoano)",
+      "en": "~40% (Alagoas Sertão and Agreste)"
+    },
     "causes": [
-      "Supressão de vegetação nativa",
-      "Superpastejo de caprinos",
-      "Práticas agrícolas inadequadas"
+      {
+        "pt": "Supressão de vegetação nativa",
+        "en": "Native vegetation suppression"
+      },
+      {
+        "pt": "Superpastejo de caprinos",
+        "en": "Goat overgrazing"
+      },
+      {
+        "pt": "Práticas agrícolas inadequadas",
+        "en": "Inappropriate agricultural practices"
+      }
     ],
-    "riskSummary": "Área com núcleos de desertificação ativos no semiárido e perda acentuada de solo fértil."
+    "riskSummary": {
+      "pt": "Área com núcleos de desertificação ativos no semiárido e perda acentuada de solo fértil.",
+      "en": "Area with active desertification nuclei in the semi-arid and severe loss of fertile soil."
+    }
   },
   "AP": {
     "code": "AP",
     "name": "Amapá",
-    "level": "Muito Baixo",
+    "level": {
+      "pt": "Muito Baixo",
+      "en": "Very Low"
+    },
     "score": 5,
-    "affectedArea": "< 1%",
+    "affectedArea": {
+      "pt": "< 1%",
+      "en": "< 1%"
+    },
     "causes": [
-      "Degradação costeira pontual",
-      "Garimpo em igarapés"
+      {
+        "pt": "Degradação costeira pontual",
+        "en": "Localized coastal degradation"
+      },
+      {
+        "pt": "Garimpo em igarapés",
+        "en": "Illegal mining in streams"
+      }
     ],
-    "riskSummary": "Estado mais preservado do Brasil, com cerca de 70% sob unidades de conservação e terras indígenas."
+    "riskSummary": {
+      "pt": "Estado mais preservado do Brasil, com cerca de 70% sob unidades de conservação e terras indígenas.",
+      "en": "Most preserved state in Brazil, with about 70% under conservation units and indigenous lands."
+    }
   },
   "AM": {
     "code": "AM",
     "name": "Amazonas",
-    "level": "Muito Baixo",
+    "level": {
+      "pt": "Muito Baixo",
+      "en": "Very Low"
+    },
     "score": 8,
-    "affectedArea": "< 2%",
+    "affectedArea": {
+      "pt": "< 2%",
+      "en": "< 2%"
+    },
     "causes": [
-      "Incêndios em secas extremas (El Niño)",
-      "Degradação no sul do estado"
+      {
+        "pt": "Incêndios em secas extremas (El Niño)",
+        "en": "Wildfires during extreme droughts (El Niño)"
+      },
+      {
+        "pt": "Degradação no sul do estado",
+        "en": "Degradation in the south of the state"
+      }
     ],
-    "riskSummary": "Sem desertificação clássica, mas sob risco de degradação climática se o desmatamento no sul persistir."
+    "riskSummary": {
+      "pt": "Sem desertificação clássica, mas sob risco de degradação climática se o desmatamento no sul persistir.",
+      "en": "No classic desertification, but at risk of climatic degradation if deforestation in the south persists."
+    }
   },
   "BA": {
     "code": "BA",
     "name": "Bahia",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 86,
-    "affectedArea": "> 60% do semiárido baiano",
+    "affectedArea": {
+      "pt": "> 60% do semiárido baiano",
+      "en": "> 60% of the Bahian semi-arid"
+    },
     "causes": [
-      "Queimadas para pastagem",
-      "Extração de lenha nativa para siderurgia",
-      "Superpastejo"
+      {
+        "pt": "Queimadas para pastagem",
+        "en": "Burnings for pasture"
+      },
+      {
+        "pt": "Extração de lenha nativa para siderurgia",
+        "en": "Extraction of native firewood for steelmaking"
+      },
+      {
+        "pt": "Superpastejo",
+        "en": "Overgrazing"
+      }
     ],
-    "riskSummary": "Possui o Polo de Desertificação de Jeremoabo e núcleos ativos com perda irreversível de solo fértil."
+    "riskSummary": {
+      "pt": "Possui o Polo de Desertificação de Jeremoabo e núcleos ativos com perda irreversível de solo fértil.",
+      "en": "Home to the Jeremoabo Desertification Pole and active nuclei with irreversible loss of fertile soil."
+    }
   },
   "CE": {
     "code": "CE",
     "name": "Ceará",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 91,
-    "affectedArea": "~70% do estado",
+    "affectedArea": {
+      "pt": "~70% do estado",
+      "en": "~70% of the state"
+    },
     "causes": [
-      "Núcleo crítico de Irauçuba",
-      "Salinização por irrigação",
-      "Supressão da mata ciliar"
+      {
+        "pt": "Núcleo crítico de Irauçuba",
+        "en": "Critical Irauçuba nucleus"
+      },
+      {
+        "pt": "Salinização por irrigação",
+        "en": "Salinization from irrigation"
+      },
+      {
+        "pt": "Supressão da mata ciliar",
+        "en": "Riparian forest suppression"
+      }
     ],
-    "riskSummary": "O núcleo de Irauçuba é o ponto mais severo de desertificação do país, com solos transformados em cascalho estéril."
+    "riskSummary": {
+      "pt": "O núcleo de Irauçuba é o ponto mais severo de desertificação do país, com solos transformados em cascalho estéril.",
+      "en": "The Irauçuba nucleus is the most severe desertification point in the country, with soils turned into sterile gravel."
+    }
   },
   "DF": {
     "code": "DF",
     "name": "Distrito Federal",
-    "level": "Baixo",
+    "level": {
+      "pt": "Baixo",
+      "en": "Low"
+    },
     "score": 22,
-    "affectedArea": "< 10%",
+    "affectedArea": {
+      "pt": "< 10%",
+      "en": "< 10%"
+    },
     "causes": [
-      "Impermeabilização do solo",
-      "Rebaixamento do lençol freático por poços"
+      {
+        "pt": "Impermeabilização do solo",
+        "en": "Soil sealing"
+      },
+      {
+        "pt": "Rebaixamento do lençol freático por poços",
+        "en": "Lowering of the water table by wells"
+      }
     ],
-    "riskSummary": "Sem risco de desertificação climática, porém sob forte pressão hídrica sobre os aquíferos locais."
+    "riskSummary": {
+      "pt": "Sem risco de desertificação climática, porém sob forte pressão hídrica sobre os aquíferos locais.",
+      "en": "No risk of climatic desertification, however under strong water pressure on local aquifers."
+    }
   },
   "ES": {
     "code": "ES",
     "name": "Espírito Santo",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 38,
-    "affectedArea": "~25% (Noroeste Capixaba)",
+    "affectedArea": {
+      "pt": "~25% (Noroeste Capixaba)",
+      "en": "~25% (Northwest Capixaba)"
+    },
     "causes": [
-      "Degradação de solos de pastagem antiga",
-      "Secas severas na Bacia do Rio Doce"
+      {
+        "pt": "Degradação de solos de pastagem antiga",
+        "en": "Degradation of old pasture soils"
+      },
+      {
+        "pt": "Secas severas na Bacia do Rio Doce",
+        "en": "Severe droughts in the Doce River Basin"
+      }
     ],
-    "riskSummary": "Noroeste sofre com ressecamento do solo e perda contínua de água em pequenos cursos hídricos."
+    "riskSummary": {
+      "pt": "Noroeste sofre com ressecamento do solo e perda contínua de água em pequenos cursos hídricos.",
+      "en": "Northwest suffers from soil drying and continuous water loss in small watercourses."
+    }
   },
   "GO": {
     "code": "GO",
     "name": "Goiás",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 42,
-    "affectedArea": "~20% (Norte e Bacia do Araguaia)",
+    "affectedArea": {
+      "pt": "~20% (Norte e Bacia do Araguaia)",
+      "en": "~20% (North and Araguaia Basin)"
+    },
     "causes": [
-      "Compactação de pastagens",
-      "Voçorocas em solos arenosos"
+      {
+        "pt": "Compactação de pastagens",
+        "en": "Pasture compaction"
+      },
+      {
+        "pt": "Voçorocas em solos arenosos",
+        "en": "Gullies in sandy soils"
+      }
     ],
-    "riskSummary": "Surgimento de voçorocas de grandes proporções e arenização localizada."
+    "riskSummary": {
+      "pt": "Surgimento de voçorocas de grandes proporções e arenização localizada.",
+      "en": "Emergence of large-scale gullies and localized sandification."
+    }
   },
   "MA": {
     "code": "MA",
     "name": "Maranhão",
-    "level": "Alto",
+    "level": {
+      "pt": "Alto",
+      "en": "High"
+    },
     "score": 68,
-    "affectedArea": "~35% (Leste e Centro)",
+    "affectedArea": {
+      "pt": "~35% (Leste e Centro)",
+      "en": "~35% (East and Center)"
+    },
     "causes": [
-      "Degradação de babaçuais por monoculturas",
-      "Solos arenosos empobrecidos"
+      {
+        "pt": "Degradação de babaçuais por monoculturas",
+        "en": "Degradation of babassu groves by monocultures"
+      },
+      {
+        "pt": "Solos arenosos empobrecidos",
+        "en": "Impoverished sandy soils"
+      }
     ],
-    "riskSummary": "Vulnerabilidade em solos frágeis do Cerrado maranhense sob cultivo intensivo."
+    "riskSummary": {
+      "pt": "Vulnerabilidade em solos frágeis do Cerrado maranhense sob cultivo intensivo.",
+      "en": "Vulnerability in fragile Cerrado soils of Maranhão under intensive cultivation."
+    }
   },
   "MT": {
     "code": "MT",
     "name": "Mato Grosso",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 45,
-    "affectedArea": "~25% (Cabeceiras e transição)",
+    "affectedArea": {
+      "pt": "~25% (Cabeceiras e transição)",
+      "en": "~25% (Headwaters and transition)"
+    },
     "causes": [
-      "Degradação das nascentes do Pantanal",
-      "Arenização de solos no sul"
+      {
+        "pt": "Degradação das nascentes do Pantanal",
+        "en": "Degradation of Pantanal springs"
+      },
+      {
+        "pt": "Arenização de solos no sul",
+        "en": "Soil sandification in the south"
+      }
     ],
-    "riskSummary": "Assoreamento de rios que descem para a planície pantaneira gera estresse hídrico grave."
+    "riskSummary": {
+      "pt": "Assoreamento de rios que descem para a planície pantaneira gera estresse hídrico grave.",
+      "en": "Siltation of rivers flowing down to the Pantanal plain causes severe water stress."
+    }
   },
   "MS": {
     "code": "MS",
     "name": "Mato Grosso do Sul",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 48,
-    "affectedArea": "~28% (Bacia do Taquari e Bodoquena)",
+    "affectedArea": {
+      "pt": "~28% (Bacia do Taquari e Bodoquena)",
+      "en": "~28% (Taquari Basin and Bodoquena)"
+    },
     "causes": [
-      "Mega-assoreamento do Rio Taquari",
-      "Arenização de solos arenosos"
+      {
+        "pt": "Mega-assoreamento do Rio Taquari",
+        "en": "Mega-siltation of the Taquari River"
+      },
+      {
+        "pt": "Arenização de solos arenosos",
+        "en": "Sandification of sandy soils"
+      }
     ],
-    "riskSummary": "O desastre do Taquari soterrou centenas de milhares de hectares de campos férteis com areia."
+    "riskSummary": {
+      "pt": "O desastre do Taquari soterrou centenas de milhares de hectares de campos férteis com areia.",
+      "en": "The Taquari disaster buried hundreds of thousands of hectares of fertile fields under sand."
+    }
   },
   "MG": {
     "code": "MG",
     "name": "Minas Gerais",
-    "level": "Alto",
+    "level": {
+      "pt": "Alto",
+      "en": "High"
+    },
     "score": 72,
-    "affectedArea": "~40% (Norte de Minas e Vale do Jequitinhonha)",
+    "affectedArea": {
+      "pt": "~40% (Norte de Minas e Vale do Jequitinhonha)",
+      "en": "~40% (Northern Minas and Jequitinhonha Valley)"
+    },
     "causes": [
-      "Corte de mata seca para carvão siderúrgico",
-      "Superpastejo bovino",
-      "Erosão severa"
+      {
+        "pt": "Corte de mata seca para carvão siderúrgico",
+        "en": "Cutting of dry forest for steel charcoal"
+      },
+      {
+        "pt": "Superpastejo bovino",
+        "en": "Cattle overgrazing"
+      },
+      {
+        "pt": "Erosão severa",
+        "en": "Severe erosion"
+      }
     ],
-    "riskSummary": "Norte e Jequitinhonha apresentam manchas crescentes de solo esgotado e desertificado."
+    "riskSummary": {
+      "pt": "Norte e Jequitinhonha apresentam manchas crescentes de solo esgotado e desertificado.",
+      "en": "North and Jequitinhonha show growing patches of depleted and desertified soil."
+    }
   },
   "PA": {
     "code": "PA",
     "name": "Pará",
-    "level": "Baixo",
+    "level": {
+      "pt": "Baixo",
+      "en": "Low"
+    },
     "score": 25,
-    "affectedArea": "~15% (Eixo Transamazônica e Sul do Pará)",
+    "affectedArea": {
+      "pt": "~15% (Eixo Transamazônica e Sul do Pará)",
+      "en": "~15% (Transamazonian Axis and Southern Pará)"
+    },
     "causes": [
-      "Degradação severa de pastagens antigas",
-      "Lixiviação com formação de lateritas"
+      {
+        "pt": "Degradação severa de pastagens antigas",
+        "en": "Severe degradation of old pastures"
+      },
+      {
+        "pt": "Lixiviação com formação de lateritas",
+        "en": "Leaching with laterite formation"
+      }
     ],
-    "riskSummary": "Solos degradados transformam-se em laterita estéril e capoeiras finas improdutivas."
+    "riskSummary": {
+      "pt": "Solos degradados transformam-se em laterita estéril e capoeiras finas improdutivas.",
+      "en": "Degraded soils turn into sterile laterite and unproductive thin secondary scrub."
+    }
   },
   "PB": {
     "code": "PB",
     "name": "Paraíba",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 95,
-    "affectedArea": "> 80% do semiárido (Cariri e Seridó)",
+    "affectedArea": {
+      "pt": "> 80% do semiárido (Cariri e Seridó)",
+      "en": "> 80% of the semi-arid (Cariri and Seridó)"
+    },
     "causes": [
-      "Estiagens prolongadas",
-      "Corte indiscriminado de madeira nativa",
-      "Lajedos expostos"
+      {
+        "pt": "Estiagens prolongadas",
+        "en": "Prolonged droughts"
+      },
+      {
+        "pt": "Corte indiscriminado de madeira nativa",
+        "en": "Indiscriminate cutting of native wood"
+      },
+      {
+        "pt": "Lajedos expostos",
+        "en": "Exposed rocky outcrops"
+      }
     ],
-    "riskSummary": "O Cariri paraibano sofre com perda total da camada arável em áreas sobrepastoreadas."
+    "riskSummary": {
+      "pt": "O Cariri paraibano sofre com perda total da camada arável em áreas sobrepastoreadas.",
+      "en": "Paraíba Cariri suffers from total loss of the arable layer in overgrazed areas."
+    }
   },
   "PR": {
     "code": "PR",
     "name": "Paraná",
-    "level": "Muito Baixo",
+    "level": {
+      "pt": "Muito Baixo",
+      "en": "Very Low"
+    },
     "score": 10,
-    "affectedArea": "< 3%",
+    "affectedArea": {
+      "pt": "< 3%",
+      "en": "< 3%"
+    },
     "causes": [
-      "Arenização no Arenito Caiuá (Noroeste)"
+      {
+        "pt": "Arenização no Arenito Caiuá (Noroeste)",
+        "en": "Sandification in the Caiuá Sandstone (Northwest)"
+      }
     ],
-    "riskSummary": "O Noroeste arenoso exige cuidado técnico para evitar voçorocas e erosão laminar."
+    "riskSummary": {
+      "pt": "O Noroeste arenoso exige cuidado técnico para evitar voçorocas e erosão laminar.",
+      "en": "The sandy Northwest requires technical care to avoid gullies and sheet erosion."
+    }
   },
   "PE": {
     "code": "PE",
     "name": "Pernambuco",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 89,
-    "affectedArea": "> 65% (Polo Gesseiro do Araripe e Cabrobó)",
+    "affectedArea": {
+      "pt": "> 65% (Polo Gesseiro do Araripe e Cabrobó)",
+      "en": "> 65% (Araripe Gypsum Pole and Cabrobó)"
+    },
     "causes": [
-      "Fornecimento de lenha para a indústria do gesso",
-      "Sobrepastejo",
-      "Erosão severa"
+      {
+        "pt": "Fornecimento de lenha para a indústria do gesso",
+        "en": "Firewood supply for the gypsum industry"
+      },
+      {
+        "pt": "Sobrepastejo",
+        "en": "Overgrazing"
+      },
+      {
+        "pt": "Erosão severa",
+        "en": "Severe erosion"
+      }
     ],
-    "riskSummary": "O Polo Gesseiro do Araripe consome grande quantidade de biomassa nativa, acelerando a degradação."
+    "riskSummary": {
+      "pt": "O Polo Gesseiro do Araripe consome grande quantidade de biomassa nativa, acelerando a degradação.",
+      "en": "The Araripe Gypsum Pole consumes large amounts of native biomass, accelerating degradation."
+    }
   },
   "PI": {
     "code": "PI",
     "name": "Piauí",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 93,
-    "affectedArea": "> 60% (Polo de Gilbués e Sudeste)",
+    "affectedArea": {
+      "pt": "> 60% (Polo de Gilbués e Sudeste)",
+      "en": "> 60% (Gilbués Pole and Southeast)"
+    },
     "causes": [
-      "Voçorocas monumentais de Gilbués em arenito frágil",
-      "Supressão vegetal"
+      {
+        "pt": "Voçorocas monumentais de Gilbués em arenito frágil",
+        "en": "Monumental gullies of Gilbués in fragile sandstone"
+      },
+      {
+        "pt": "Supressão vegetal",
+        "en": "Vegetation suppression"
+      }
     ],
-    "riskSummary": "Gilbués é internacionalmente conhecido como um dos maiores núcleos de desertificação da América do Sul."
+    "riskSummary": {
+      "pt": "Gilbués é internacionalmente conhecido como um dos maiores núcleos de desertificação da América do Sul.",
+      "en": "Gilbués is internationally known as one of the largest desertification nuclei in South America."
+    }
   },
   "RJ": {
     "code": "RJ",
     "name": "Rio de Janeiro",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 35,
-    "affectedArea": "~20% (Noroeste e Norte Fluminense)",
+    "affectedArea": {
+      "pt": "~20% (Noroeste e Norte Fluminense)",
+      "en": "~20% (Northwest and North Fluminense)"
+    },
     "causes": [
-      "Degradação de pastagens após ciclos do café e cana",
-      "Erosão em topos de morro"
+      {
+        "pt": "Degradação de pastagens após ciclos do café e cana",
+        "en": "Pasture degradation after coffee and sugarcane cycles"
+      },
+      {
+        "pt": "Erosão em topos de morro",
+        "en": "Hilltop erosion"
+      }
     ],
-    "riskSummary": "Noroeste Fluminense (Itaperuna, Cambuci) sofre com compactação de solos e perda de umidade."
+    "riskSummary": {
+      "pt": "Noroeste Fluminense (Itaperuna, Cambuci) sofre com compactação de solos e perda de umidade.",
+      "en": "Northwest Fluminense (Itaperuna, Cambuci) suffers from soil compaction and moisture loss."
+    }
   },
   "RN": {
     "code": "RN",
     "name": "Rio Grande do Norte",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 92,
-    "affectedArea": "> 75% (Seridó Potiguar)",
+    "affectedArea": {
+      "pt": "> 75% (Seridó Potiguar)",
+      "en": "> 75% (Seridó Potiguar)"
+    },
     "causes": [
-      "Extração de lenha para cerâmica",
-      "Mineração e sobrepastejo"
+      {
+        "pt": "Extração de lenha para cerâmica",
+        "en": "Firewood extraction for ceramics"
+      },
+      {
+        "pt": "Mineração e sobrepastejo",
+        "en": "Mining and overgrazing"
+      }
     ],
-    "riskSummary": "O Seridó Potiguar apresenta solos esqueléticos com alto risco de desertificação definitiva."
+    "riskSummary": {
+      "pt": "O Seridó Potiguar apresenta solos esqueléticos com alto risco de desertificação definitiva.",
+      "en": "Seridó Potiguar presents skeletal soils with high risk of permanent desertification."
+    }
   },
   "RS": {
     "code": "RS",
     "name": "Rio Grande do Sul",
-    "level": "Alto (Arenização)",
+    "level": {
+      "pt": "Alto (Arenização)",
+      "en": "High (Sandification)"
+    },
     "score": 70,
-    "affectedArea": "~15% (Sudoeste Gaúcho - Alegrete, Manuel Viana)",
+    "affectedArea": {
+      "pt": "~15% (Sudoeste Gaúcho - Alegrete, Manuel Viana)",
+      "en": "~15% (Southwest Gaúcho - Alegrete, Manuel Viana)"
+    },
     "causes": [
-      "Fragilidade de solos arenosos sobrepastoreados",
-      "Erosão hídrica e eólica"
+      {
+        "pt": "Fragilidade de solos arenosos sobrepastoreados",
+        "en": "Fragility of overgrazed sandy soils"
+      },
+      {
+        "pt": "Erosão hídrica e eólica",
+        "en": "Water and wind erosion"
+      }
     ],
-    "riskSummary": "A \"Arenização\" no Sudoeste cria areais dinâmicos que soterram a vegetação nativa."
+    "riskSummary": {
+      "pt": "A \"Arenização\" no Sudoeste cria areais dinâmicos que soterram a vegetação nativa.",
+      "en": "\"Sandification\" in the Southwest creates dynamic sandfields that bury native vegetation."
+    }
   },
   "RO": {
     "code": "RO",
     "name": "Rondônia",
-    "level": "Moderado",
+    "level": {
+      "pt": "Moderado",
+      "en": "Moderate"
+    },
     "score": 36,
-    "affectedArea": "~20%",
+    "affectedArea": {
+      "pt": "~20%",
+      "en": "~20%"
+    },
     "causes": [
-      "Compactação extrema do solo por pecuária",
-      "Padrão \"espinha de peixe\" histórico"
+      {
+        "pt": "Compactação extrema do solo por pecuária",
+        "en": "Extreme soil compaction from cattle ranching"
+      },
+      {
+        "pt": "Padrão \"espinha de peixe\" histórico",
+        "en": "Historical \"fishbone\" deforestation pattern"
+      }
     ],
-    "riskSummary": "Perda acentuada da fertilidade do solo após décadas de pecuária extensiva contínua."
+    "riskSummary": {
+      "pt": "Perda acentuada da fertilidade do solo após décadas de pecuária extensiva contínua.",
+      "en": "Sharp loss of soil fertility after decades of continuous extensive cattle ranching."
+    }
   },
   "RR": {
     "code": "RR",
     "name": "Roraima",
-    "level": "Baixo",
+    "level": {
+      "pt": "Baixo",
+      "en": "Low"
+    },
     "score": 20,
-    "affectedArea": "< 10%",
+    "affectedArea": {
+      "pt": "< 10%",
+      "en": "< 10%"
+    },
     "causes": [
-      "Megaincêndios no Lavrado em anos de seca do El Niño"
+      {
+        "pt": "Megaincêndios no Lavrado em anos de seca do El Niño",
+        "en": "Megafires in the Lavrado during El Niño drought years"
+      }
     ],
-    "riskSummary": "O bioma Lavrado é suscetível a grandes incêndios florestais no ápice da seca."
+    "riskSummary": {
+      "pt": "O bioma Lavrado é suscetível a grandes incêndios florestais no ápice da seca.",
+      "en": "The Lavrado biome is susceptible to large forest fires at the peak of the dry season."
+    }
   },
   "SC": {
     "code": "SC",
     "name": "Santa Catarina",
-    "level": "Muito Baixo",
+    "level": {
+      "pt": "Muito Baixo",
+      "en": "Very Low"
+    },
     "score": 6,
-    "affectedArea": "< 1%",
+    "affectedArea": {
+      "pt": "< 1%",
+      "en": "< 1%"
+    },
     "causes": [
-      "Erosão em lavouras de fumo e cebola em encostas"
+      {
+        "pt": "Erosão em lavouras de fumo e cebola em encostas",
+        "en": "Erosion in tobacco and onion crops on slopes"
+      }
     ],
-    "riskSummary": "Sem risco climático de desertificação; risco focado em deslizamentos e enxurradas no Vale do Itajaí."
+    "riskSummary": {
+      "pt": "Sem risco climático de desertificação; risco focado em deslizamentos e enxurradas no Vale do Itajaí.",
+      "en": "No climatic risk of desertification; risk focused on landslides and flash floods in the Itajaí Valley."
+    }
   },
   "SP": {
     "code": "SP",
     "name": "São Paulo",
-    "level": "Baixo",
+    "level": {
+      "pt": "Baixo",
+      "en": "Low"
+    },
     "score": 28,
-    "affectedArea": "~10% (Pontal do Paranapanema e Oeste)",
+    "affectedArea": {
+      "pt": "~10% (Pontal do Paranapanema e Oeste)",
+      "en": "~10% (Pontal do Paranapanema and West)"
+    },
     "causes": [
-      "Arenização em solos de arenito do interior",
-      "Lavouras históricas intensivas"
+      {
+        "pt": "Arenização em solos de arenito do interior",
+        "en": "Sandification in inland sandstone soils"
+      },
+      {
+        "pt": "Lavouras históricas intensivas",
+        "en": "Intensive historical crops"
+      }
     ],
-    "riskSummary": "Oeste paulista possui faixas de solo arenoso com suscetibilidade à erosão se desprovido de mata."
+    "riskSummary": {
+      "pt": "Oeste paulista possui faixas de solo arenoso com suscetibilidade à erosão se desprovido de mata.",
+      "en": "Western São Paulo has strips of sandy soil susceptible to erosion if devoid of forest."
+    }
   },
   "SE": {
     "code": "SE",
     "name": "Sergipe",
-    "level": "Muito Alto / Crítico",
+    "level": {
+      "pt": "Muito Alto / Crítico",
+      "en": "Very High / Critical"
+    },
     "score": 88,
-    "affectedArea": "> 60% (Sertão do São Francisco)",
+    "affectedArea": {
+      "pt": "> 60% (Sertão do São Francisco)",
+      "en": "> 60% (São Francisco Sertão)"
+    },
     "causes": [
-      "Pastagens de bacia leiteira",
-      "Assoreamento do Rio São Francisco"
+      {
+        "pt": "Pastagens de bacia leiteira",
+        "en": "Dairy basin pastures"
+      },
+      {
+        "pt": "Assoreamento do Rio São Francisco",
+        "en": "Siltation of the São Francisco River"
+      }
     ],
-    "riskSummary": "Canindé de São Francisco e Poço Redondo sofrem com perda acentuada de cobertura vegetal e solos pedregosos."
+    "riskSummary": {
+      "pt": "Canindé de São Francisco e Poço Redondo sofrem com perda acentuada de cobertura vegetal e solos pedregosos.",
+      "en": "Canindé de São Francisco and Poço Redondo suffer from sharp loss of vegetation cover and stony soils."
+    }
   },
   "TO": {
     "code": "TO",
     "name": "Tocantins",
-    "level": "Alto",
+    "level": {
+      "pt": "Alto",
+      "en": "High"
+    },
     "score": 64,
-    "affectedArea": "~30% (Jalapão e Leste)",
+    "affectedArea": {
+      "pt": "~30% (Jalapão e Leste)",
+      "en": "~30% (Jalapão and East)"
+    },
     "causes": [
-      "Fragilidade das areias do Jalapão",
-      "Incêndios descontrolados na seca"
+      {
+        "pt": "Fragilidade das areias do Jalapão",
+        "en": "Fragility of Jalapão sands"
+      },
+      {
+        "pt": "Incêndios descontrolados na seca",
+        "en": "Uncontrolled fires in the dry season"
+      }
     ],
-    "riskSummary": "O Jalapão tem altíssima vulnerabilidade e fragilidade eólica em dunas e campos."
+    "riskSummary": {
+      "pt": "O Jalapão tem altíssima vulnerabilidade e fragilidade eólica em dunas e campos.",
+      "en": "Jalapão has very high vulnerability and wind fragility in dunes and grasslands."
+    }
   }
 }

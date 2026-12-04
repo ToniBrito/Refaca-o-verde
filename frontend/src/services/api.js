@@ -1,12 +1,19 @@
 // Serviço cliente para consumir a API Python/FastAPI
+import i18n from '../i18n';
+
 const API_BASE_URL = 'http://127.0.0.1:8000/api';
+
+function getCurrentLang() {
+  const lang = i18n.language || 'pt';
+  return lang.toLowerCase().startsWith('en') ? 'en' : 'pt';
+}
 
 /**
  * Busca todos os estados e indicadores agregados via backend FastAPI
  */
 export async function fetchAllStatesFromBackend() {
   try {
-    const res = await fetch(`${API_BASE_URL}/states`);
+    const res = await fetch(`${API_BASE_URL}/states?lang=${getCurrentLang()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
   } catch (error) {
@@ -20,7 +27,7 @@ export async function fetchAllStatesFromBackend() {
  */
 export async function fetchStateDetails(stateCode) {
   try {
-    const res = await fetch(`${API_BASE_URL}/states/${stateCode.toUpperCase()}`);
+    const res = await fetch(`${API_BASE_URL}/states/${stateCode.toUpperCase()}?lang=${getCurrentLang()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
   } catch (error) {
